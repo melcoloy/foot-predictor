@@ -1817,7 +1817,7 @@
   {
     "id": 558513,
     "date": "2026-11-28T14:00:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 13,
     "phase": "REGULAR_SEASON",
     "dom": "Frosinone Calcio",
@@ -1826,13 +1826,13 @@
     "court_ext": "Parma",
     "logo_dom": "https://crests.football-data.org/470.png",
     "logo_ext": "https://crests.football-data.org/112.png",
-    "buts_dom": 0,
+    "buts_dom": 3,
     "buts_ext": 0
   },
   {
     "id": 558514,
     "date": "2026-11-28T17:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 13,
     "phase": "REGULAR_SEASON",
     "dom": "Torino FC",
@@ -1841,13 +1841,13 @@
     "court_ext": "Lazio",
     "logo_dom": "https://crests.football-data.org/586.png",
     "logo_ext": "https://crests.football-data.org/110.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 2
   },
   {
     "id": 558518,
     "date": "2026-11-28T19:45:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 13,
     "phase": "REGULAR_SEASON",
     "dom": "FC Internazionale Milano",
@@ -1856,13 +1856,13 @@
     "court_ext": "Genoa",
     "logo_dom": "https://crests.football-data.org/108.png",
     "logo_ext": "https://crests.football-data.org/107.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 4,
+    "buts_ext": 0
   },
   {
     "id": 558517,
     "date": "2026-11-29T11:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 13,
     "phase": "REGULAR_SEASON",
     "dom": "Udinese Calcio",
@@ -1871,13 +1871,13 @@
     "court_ext": "Fiorentina",
     "logo_dom": "https://crests.football-data.org/115.png",
     "logo_ext": "https://crests.football-data.org/99.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 0
   },
   {
     "id": 558509,
     "date": "2026-11-29T14:00:00Z",
-    "statut": "TIMED",
+    "statut": "IN_PLAY",
     "journee": 13,
     "phase": "REGULAR_SEASON",
     "dom": "US Sassuolo Calcio",
@@ -1886,8 +1886,8 @@
     "court_ext": "Napoli",
     "logo_dom": "https://crests.football-data.org/471.png",
     "logo_ext": "https://crests.football-data.org/113.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 0
   },
   {
     "id": 558512,

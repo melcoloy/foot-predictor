@@ -15,13 +15,20 @@
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "1995-07-04",
-        "buts": 4
+        "buts": 5
       },
       {
         "nom": "Iñaki Williams",
         "poste": "Offence",
         "nationalite": "Ghana",
         "naissance": "1994-06-15",
+        "buts": 3
+      },
+      {
+        "nom": "Nico Williams",
+        "poste": "Offence",
+        "nationalite": "Spain",
+        "naissance": "2002-07-12",
         "buts": 3
       },
       {
@@ -32,25 +39,18 @@
         "buts": 2
       },
       {
+        "nom": "Oihan Sancet",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "2000-04-25",
+        "buts": 2
+      },
+      {
         "nom": "Roberto Navarro",
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "2002-04-12",
         "buts": 2
-      },
-      {
-        "nom": "Nico Williams",
-        "poste": "Offence",
-        "nationalite": "Spain",
-        "naissance": "2002-07-12",
-        "buts": 2
-      },
-      {
-        "nom": "Oihan Sancet",
-        "poste": "Midfield",
-        "nationalite": "Spain",
-        "naissance": "2000-04-25",
-        "buts": 1
       },
       {
         "nom": "Unai Simón",
@@ -210,7 +210,7 @@
         "poste": "Defence",
         "nationalite": "Spain",
         "naissance": "1995-09-20",
-        "buts": 5
+        "buts": 6
       },
       {
         "nom": "Giuliano Simeone",
@@ -220,6 +220,13 @@
         "buts": 4
       },
       {
+        "nom": "Kang-in Lee",
+        "poste": "Midfield",
+        "nationalite": "South Korea",
+        "naissance": "2001-02-19",
+        "buts": 3
+      },
+      {
         "nom": "Jonathan David",
         "poste": "Offence",
         "nationalite": "Canada",
@@ -227,10 +234,10 @@
         "buts": 3
       },
       {
-        "nom": "Kang-in Lee",
-        "poste": "Midfield",
-        "nationalite": "South Korea",
-        "naissance": "2001-02-19",
+        "nom": "Julián Álvarez",
+        "poste": "Offence",
+        "nationalite": "Argentina",
+        "naissance": "2000-01-31",
         "buts": 2
       },
       {
@@ -350,13 +357,6 @@
         "poste": "Offence",
         "nationalite": "Norway",
         "naissance": "1995-12-05",
-        "buts": 0
-      },
-      {
-        "nom": "Julián Álvarez",
-        "poste": "Offence",
-        "nationalite": "Argentina",
-        "naissance": "2000-01-31",
         "buts": 0
       },
       {
@@ -767,7 +767,7 @@
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "2007-07-13",
-        "buts": 10
+        "buts": 11
       },
       {
         "nom": "Fermín López",
@@ -1394,7 +1394,7 @@
         "poste": "Offence",
         "nationalite": "France",
         "naissance": "1998-12-20",
-        "buts": 13
+        "buts": 14
       },
       {
         "nom": "Jude Bellingham",
@@ -2219,13 +2219,6 @@
         "buts": 2
       },
       {
-        "nom": "Yangel Herrera",
-        "poste": "Midfield",
-        "nationalite": "Venezuela",
-        "naissance": "1998-01-07",
-        "buts": 1
-      },
-      {
         "nom": "Ochieng",
         "poste": "Offence",
         "nationalite": "Kenya",
@@ -2314,6 +2307,13 @@
         "poste": "Midfield",
         "nationalite": "Spain",
         "naissance": "1997-01-02",
+        "buts": 0
+      },
+      {
+        "nom": "Yangel Herrera",
+        "poste": "Midfield",
+        "nationalite": "Venezuela",
+        "naissance": "1998-01-07",
         "buts": 0
       },
       {
@@ -2776,6 +2776,13 @@
         "buts": 4
       },
       {
+        "nom": "Ángel Pérez",
+        "poste": "Offence",
+        "nationalite": "Spain",
+        "naissance": "2002-06-08",
+        "buts": 2
+      },
+      {
         "nom": "Nahuel Tenaglia",
         "poste": "Defence",
         "nationalite": "Argentina",
@@ -2928,13 +2935,6 @@
         "nationalite": "Spain",
         "naissance": "2003-01-05",
         "buts": 0
-      },
-      {
-        "nom": "Ángel Pérez",
-        "poste": "Offence",
-        "nationalite": "Spain",
-        "naissance": "2002-06-08",
-        "buts": 0
       }
     ]
   },
@@ -2950,25 +2950,18 @@
     "entraineur": "Martin Anselmi",
     "effectif": [
       {
+        "nom": "Buba",
+        "poste": "Defence",
+        "nationalite": "Spain",
+        "naissance": "2007-08-06",
+        "buts": 2
+      },
+      {
         "nom": "Germán Valera",
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "2002-03-16",
         "buts": 2
-      },
-      {
-        "nom": "Buba",
-        "poste": "Defence",
-        "nationalite": "Spain",
-        "naissance": "2007-08-06",
-        "buts": 1
-      },
-      {
-        "nom": "Thomas Lemar",
-        "poste": "Midfield",
-        "nationalite": "Guadeloupe",
-        "naissance": "1995-11-12",
-        "buts": 1
       },
       {
         "nom": "Marc Aguado",
@@ -3031,6 +3024,13 @@
         "poste": "Defence",
         "nationalite": "Croatia",
         "naissance": "2004-05-31",
+        "buts": 0
+      },
+      {
+        "nom": "Thomas Lemar",
+        "poste": "Midfield",
+        "nationalite": "Guadeloupe",
+        "naissance": "1995-11-12",
         "buts": 0
       },
       {

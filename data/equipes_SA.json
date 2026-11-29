@@ -1457,7 +1457,7 @@
         "poste": "Offence",
         "nationalite": "France",
         "naissance": "1997-08-06",
-        "buts": 6
+        "buts": 8
       },
       {
         "nom": "Francesco Esposito",
@@ -1471,7 +1471,7 @@
         "poste": "Offence",
         "nationalite": "Argentina",
         "naissance": "1997-08-22",
-        "buts": 4
+        "buts": 5
       },
       {
         "nom": "Hakan Çalhanoğlu",
@@ -1481,17 +1481,17 @@
         "buts": 3
       },
       {
-        "nom": "Piotr Zieliński",
-        "poste": "Midfield",
-        "nationalite": "Poland",
-        "naissance": "1994-05-20",
-        "buts": 2
-      },
-      {
         "nom": "Petar Sucic",
         "poste": "Midfield",
         "nationalite": "Croatia",
         "naissance": "2003-10-25",
+        "buts": 3
+      },
+      {
+        "nom": "Piotr Zieliński",
+        "poste": "Midfield",
+        "nationalite": "Poland",
+        "naissance": "1994-05-20",
         "buts": 2
       },
       {
@@ -1861,7 +1861,14 @@
         "poste": "Offence",
         "nationalite": "Denmark",
         "naissance": "2001-04-19",
-        "buts": 4
+        "buts": 5
+      },
+      {
+        "nom": "Oliver Nielsen",
+        "poste": "Defence",
+        "nationalite": "Denmark",
+        "naissance": "2003-06-04",
+        "buts": 2
       },
       {
         "nom": "Kenneth Taylor",
@@ -1987,13 +1994,6 @@
         "poste": "Defence",
         "nationalite": "Italy",
         "naissance": "2003-01-27",
-        "buts": 0
-      },
-      {
-        "nom": "Oliver Nielsen",
-        "poste": "Defence",
-        "nationalite": "Denmark",
-        "naissance": "2003-06-04",
         "buts": 0
       },
       {
@@ -3028,6 +3028,13 @@
         "buts": 5
       },
       {
+        "nom": "Tomáš Bobček",
+        "poste": "Offence",
+        "nationalite": "Slovakia",
+        "naissance": "2001-09-08",
+        "buts": 3
+      },
+      {
         "nom": "Giorgi Kvernadze",
         "poste": "Offence",
         "nationalite": "Georgia",
@@ -3039,13 +3046,6 @@
         "poste": "Midfield",
         "nationalite": "Austria",
         "naissance": "2000-01-27",
-        "buts": 2
-      },
-      {
-        "nom": "Tomáš Bobček",
-        "poste": "Offence",
-        "nationalite": "Slovakia",
-        "naissance": "2001-09-08",
         "buts": 2
       },
       {
@@ -3499,7 +3499,7 @@
         "poste": "Offence",
         "nationalite": "Scotland",
         "naissance": "1996-07-13",
-        "buts": 4
+        "buts": 5
       },
       {
         "nom": "Giovanni Simeone",
@@ -3520,13 +3520,6 @@
         "poste": "Defence",
         "nationalite": "Italy",
         "naissance": "2005-02-20",
-        "buts": 1
-      },
-      {
-        "nom": "Rolando Mandragora",
-        "poste": "Midfield",
-        "nationalite": "Italy",
-        "naissance": "1997-06-29",
         "buts": 1
       },
       {
@@ -3611,6 +3604,13 @@
         "poste": "Defence",
         "nationalite": "Italy",
         "naissance": "2006-02-13",
+        "buts": 0
+      },
+      {
+        "nom": "Rolando Mandragora",
+        "poste": "Midfield",
+        "nationalite": "Italy",
+        "naissance": "1997-06-29",
         "buts": 0
       },
       {
