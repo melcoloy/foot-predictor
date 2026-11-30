@@ -454,7 +454,7 @@
         "poste": "Offence",
         "nationalite": "Czech Republic",
         "naissance": "1996-01-24",
-        "buts": 9
+        "buts": 10
       },
       {
         "nom": "Ibrahim Maza",
@@ -670,7 +670,7 @@
         "poste": "Midfield",
         "nationalite": "Germany",
         "naissance": "2000-10-10",
-        "buts": 5
+        "buts": 6
       },
       {
         "nom": "Sehrou Guirassy",
@@ -1983,13 +1983,6 @@
         "buts": 1
       },
       {
-        "nom": "Danny da Costa",
-        "poste": "Defence",
-        "nationalite": "Germany",
-        "naissance": "1993-07-13",
-        "buts": 1
-      },
-      {
         "nom": "Eric Martel",
         "poste": "Midfield",
         "nationalite": "Germany",
@@ -2043,6 +2036,13 @@
         "poste": "Defence",
         "nationalite": "Germany",
         "naissance": "1991-08-24",
+        "buts": 0
+      },
+      {
+        "nom": "Danny da Costa",
+        "poste": "Defence",
+        "nationalite": "Germany",
+        "naissance": "1993-07-13",
         "buts": 0
       },
       {
@@ -2168,7 +2168,7 @@
         "poste": "Midfield",
         "nationalite": "Switzerland",
         "naissance": "2002-02-16",
-        "buts": 2
+        "buts": 3
       },
       {
         "nom": "Anton Kade",
@@ -3662,18 +3662,18 @@
     "entraineur": "Martín Demichelis",
     "effectif": [
       {
+        "nom": "Christopher Nkunku",
+        "poste": "Offence",
+        "nationalite": "France",
+        "naissance": "1997-11-14",
+        "buts": 6
+      },
+      {
         "nom": "Romulo Cruz",
         "poste": "Offence",
         "nationalite": "Brazil",
         "naissance": "2002-02-08",
         "buts": 6
-      },
-      {
-        "nom": "Christopher Nkunku",
-        "poste": "Offence",
-        "nationalite": "France",
-        "naissance": "1997-11-14",
-        "buts": 5
       },
       {
         "nom": "Antonio Nusa",
@@ -3690,18 +3690,18 @@
         "buts": 3
       },
       {
+        "nom": "Christoph Baumgartner",
+        "poste": "Midfield",
+        "nationalite": "Austria",
+        "naissance": "1999-08-01",
+        "buts": 3
+      },
+      {
         "nom": "Tidiam Gomis",
         "poste": "Offence",
         "nationalite": "France",
         "naissance": "2006-08-08",
         "buts": 3
-      },
-      {
-        "nom": "Christoph Baumgartner",
-        "poste": "Midfield",
-        "nationalite": "Austria",
-        "naissance": "1999-08-01",
-        "buts": 2
       },
       {
         "nom": "Rocco Reitz",

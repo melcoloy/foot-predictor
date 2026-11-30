@@ -12,6 +12,18 @@
     "bc": 10
   },
   {
+    "equipe": "AS Roma",
+    "court": "Roma",
+    "logo": "https://crests.football-data.org/100.png",
+    "j": 13,
+    "g": 10,
+    "n": 3,
+    "p": 0,
+    "pts": 33,
+    "bp": 40,
+    "bc": 11
+  },
+  {
     "equipe": "FC Internazionale Milano",
     "court": "Inter",
     "logo": "https://crests.football-data.org/108.png",
@@ -24,16 +36,16 @@
     "bc": 17
   },
   {
-    "equipe": "AS Roma",
-    "court": "Roma",
-    "logo": "https://crests.football-data.org/100.png",
-    "j": 12,
+    "equipe": "Como 1907",
+    "court": "Como 1907",
+    "logo": "https://crests.football-data.org/7397.png",
+    "j": 13,
     "g": 9,
-    "n": 3,
-    "p": 0,
-    "pts": 30,
-    "bp": 36,
-    "bc": 11
+    "n": 2,
+    "p": 2,
+    "pts": 29,
+    "bp": 23,
+    "bc": 10
   },
   {
     "equipe": "AC Milan",
@@ -46,18 +58,6 @@
     "pts": 27,
     "bp": 28,
     "bc": 14
-  },
-  {
-    "equipe": "Como 1907",
-    "court": "Como 1907",
-    "logo": "https://crests.football-data.org/7397.png",
-    "j": 12,
-    "g": 8,
-    "n": 2,
-    "p": 2,
-    "pts": 26,
-    "bp": 20,
-    "bc": 10
   },
   {
     "equipe": "Frosinone Calcio",
@@ -75,13 +75,25 @@
     "equipe": "Juventus FC",
     "court": "Juventus",
     "logo": "https://crests.football-data.org/109.png",
-    "j": 12,
+    "j": 13,
     "g": 6,
     "n": 3,
-    "p": 3,
+    "p": 4,
     "pts": 21,
     "bp": 19,
-    "bc": 12
+    "bc": 15
+  },
+  {
+    "equipe": "SSC Napoli",
+    "court": "Napoli",
+    "logo": "https://crests.football-data.org/113.png",
+    "j": 13,
+    "g": 5,
+    "n": 4,
+    "p": 4,
+    "pts": 19,
+    "bp": 19,
+    "bc": 14
   },
   {
     "equipe": "Bologna FC 1909",
@@ -94,18 +106,6 @@
     "pts": 19,
     "bp": 17,
     "bc": 15
-  },
-  {
-    "equipe": "SSC Napoli",
-    "court": "Napoli",
-    "logo": "https://crests.football-data.org/113.png",
-    "j": 12,
-    "g": 5,
-    "n": 3,
-    "p": 4,
-    "pts": 18,
-    "bp": 19,
-    "bc": 14
   },
   {
     "equipe": "Genoa CFC",
@@ -159,13 +159,13 @@
     "equipe": "AC Monza",
     "court": "Monza",
     "logo": "https://crests.football-data.org/5911.png",
-    "j": 12,
+    "j": 13,
     "g": 3,
     "n": 1,
-    "p": 8,
+    "p": 9,
     "pts": 10,
     "bp": 20,
-    "bc": 25
+    "bc": 29
   },
   {
     "equipe": "US Lecce",
@@ -207,11 +207,11 @@
     "equipe": "US Sassuolo Calcio",
     "court": "Sassuolo",
     "logo": "https://crests.football-data.org/471.png",
-    "j": 12,
+    "j": 13,
     "g": 2,
-    "n": 2,
+    "n": 3,
     "p": 8,
-    "pts": 8,
+    "pts": 9,
     "bp": 16,
     "bc": 31
   },

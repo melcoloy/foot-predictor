@@ -1877,7 +1877,7 @@
   {
     "id": 558509,
     "date": "2026-11-29T14:00:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 13,
     "phase": "REGULAR_SEASON",
     "dom": "US Sassuolo Calcio",
@@ -1892,7 +1892,7 @@
   {
     "id": 558512,
     "date": "2026-11-29T17:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 13,
     "phase": "REGULAR_SEASON",
     "dom": "AS Roma",
@@ -1901,13 +1901,13 @@
     "court_ext": "Monza",
     "logo_dom": "https://crests.football-data.org/100.png",
     "logo_ext": "https://crests.football-data.org/5911.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 4,
+    "buts_ext": 0
   },
   {
     "id": 558511,
     "date": "2026-11-29T19:45:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 13,
     "phase": "REGULAR_SEASON",
     "dom": "Como 1907",
@@ -1916,13 +1916,13 @@
     "court_ext": "Juventus",
     "logo_dom": "https://crests.football-data.org/7397.png",
     "logo_ext": "https://crests.football-data.org/109.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 3,
+    "buts_ext": 0
   },
   {
     "id": 558516,
     "date": "2026-11-30T17:30:00Z",
-    "statut": "TIMED",
+    "statut": "IN_PLAY",
     "journee": 13,
     "phase": "REGULAR_SEASON",
     "dom": "US Lecce",
@@ -1931,8 +1931,8 @@
     "court_ext": "Atalanta",
     "logo_dom": "https://crests.football-data.org/5890.png",
     "logo_ext": "https://crests.football-data.org/102.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 2
   },
   {
     "id": 558510,

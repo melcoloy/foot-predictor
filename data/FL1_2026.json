@@ -1577,7 +1577,7 @@
   {
     "id": 559619,
     "date": "2026-11-29T14:00:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 12,
     "phase": "REGULAR_SEASON",
     "dom": "AJ Auxerre",
@@ -1592,7 +1592,7 @@
   {
     "id": 559618,
     "date": "2026-11-29T16:15:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 12,
     "phase": "REGULAR_SEASON",
     "dom": "Toulouse FC",
@@ -1601,13 +1601,13 @@
     "court_ext": "Stade Rennais",
     "logo_dom": "https://crests.football-data.org/511.png",
     "logo_ext": "https://crests.football-data.org/529.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 3,
+    "buts_ext": 2
   },
   {
     "id": 559615,
     "date": "2026-11-29T19:45:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 12,
     "phase": "REGULAR_SEASON",
     "dom": "Olympique Lyonnais",
@@ -1616,8 +1616,8 @@
     "court_ext": "Monaco",
     "logo_dom": "https://crests.football-data.org/523.png",
     "logo_ext": "https://crests.football-data.org/548.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 3
   },
   {
     "id": 559609,

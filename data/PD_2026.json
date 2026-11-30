@@ -2027,7 +2027,7 @@
   {
     "id": 564766,
     "date": "2026-11-29T15:15:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "RC Deportivo La Coruña",
@@ -2036,13 +2036,13 @@
     "court_ext": "Barça",
     "logo_dom": "https://crests.football-data.org/560.png",
     "logo_ext": "https://crests.football-data.org/81.png",
-    "buts_dom": 0,
-    "buts_ext": 0
+    "buts_dom": 1,
+    "buts_ext": 5
   },
   {
     "id": 564758,
     "date": "2026-11-29T17:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "RC Celta de Vigo",
@@ -2051,13 +2051,13 @@
     "court_ext": "Villarreal",
     "logo_dom": "https://crests.football-data.org/558.png",
     "logo_ext": "https://crests.football-data.org/94.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 2
   },
   {
     "id": 564764,
     "date": "2026-11-29T20:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Real Sociedad de Fútbol",
@@ -2066,8 +2066,8 @@
     "court_ext": "Sevilla FC",
     "logo_dom": "https://crests.football-data.org/92.png",
     "logo_ext": "https://crests.football-data.org/559.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 2,
+    "buts_ext": 4
   },
   {
     "id": 564763,

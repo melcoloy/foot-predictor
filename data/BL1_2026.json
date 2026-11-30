@@ -1442,7 +1442,7 @@
   {
     "id": 565873,
     "date": "2026-11-29T14:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 11,
     "phase": "REGULAR_SEASON",
     "dom": "SC Freiburg",
@@ -1451,13 +1451,13 @@
     "court_ext": "RB Leipzig",
     "logo_dom": "https://crests.football-data.org/17.png",
     "logo_ext": "https://crests.football-data.org/721.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 2,
+    "buts_ext": 2
   },
   {
     "id": 565871,
     "date": "2026-11-29T16:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 11,
     "phase": "REGULAR_SEASON",
     "dom": "TSG 1899 Hoffenheim",
@@ -1466,13 +1466,13 @@
     "court_ext": "Augsburg",
     "logo_dom": "https://crests.football-data.org/2.png",
     "logo_ext": "https://crests.football-data.org/16.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 4
   },
   {
     "id": 565872,
     "date": "2026-11-29T18:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 11,
     "phase": "REGULAR_SEASON",
     "dom": "Borussia Dortmund",
@@ -1481,8 +1481,8 @@
     "court_ext": "Leverkusen",
     "logo_dom": "https://crests.football-data.org/4.png",
     "logo_ext": "https://crests.football-data.org/3.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 2
   },
   {
     "id": 565882,

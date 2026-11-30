@@ -3,37 +3,37 @@
     "equipe": "Arsenal FC",
     "court": "Arsenal",
     "logo": "https://crests.football-data.org/57.png",
-    "j": 11,
+    "j": 12,
     "g": 9,
-    "n": 1,
+    "n": 2,
     "p": 1,
-    "pts": 28,
-    "bp": 17,
-    "bc": 7
-  },
-  {
-    "equipe": "Brighton & Hove Albion FC",
-    "court": "Brighton Hove",
-    "logo": "https://crests.football-data.org/397.png",
-    "j": 11,
-    "g": 7,
-    "n": 1,
-    "p": 3,
-    "pts": 22,
-    "bp": 26,
+    "pts": 29,
+    "bp": 19,
     "bc": 9
   },
   {
     "equipe": "Manchester City FC",
     "court": "Man City",
     "logo": "https://crests.football-data.org/65.png",
-    "j": 11,
+    "j": 12,
+    "g": 7,
+    "n": 2,
+    "p": 3,
+    "pts": 23,
+    "bp": 24,
+    "bc": 16
+  },
+  {
+    "equipe": "Brighton & Hove Albion FC",
+    "court": "Brighton Hove",
+    "logo": "https://crests.football-data.org/397.png",
+    "j": 12,
     "g": 7,
     "n": 1,
-    "p": 3,
+    "p": 4,
     "pts": 22,
-    "bp": 22,
-    "bc": 14
+    "bp": 26,
+    "bc": 10
   },
   {
     "equipe": "Liverpool FC",
@@ -46,6 +46,18 @@
     "pts": 22,
     "bp": 19,
     "bc": 11
+  },
+  {
+    "equipe": "AFC Bournemouth",
+    "court": "Bournemouth",
+    "logo": "https://crests.football-data.org/bournemouth.png",
+    "j": 12,
+    "g": 6,
+    "n": 3,
+    "p": 3,
+    "pts": 21,
+    "bp": 20,
+    "bc": 15
   },
   {
     "equipe": "Brentford FC",
@@ -72,16 +84,28 @@
     "bc": 9
   },
   {
-    "equipe": "AFC Bournemouth",
-    "court": "Bournemouth",
-    "logo": "https://crests.football-data.org/bournemouth.png",
-    "j": 11,
+    "equipe": "Tottenham Hotspur FC",
+    "court": "Tottenham",
+    "logo": "https://crests.football-data.org/73.png",
+    "j": 12,
     "g": 5,
     "n": 3,
-    "p": 3,
+    "p": 4,
     "pts": 18,
-    "bp": 18,
-    "bc": 14
+    "bp": 14,
+    "bc": 11
+  },
+  {
+    "equipe": "Hull City AFC",
+    "court": "Hull City",
+    "logo": "https://crests.football-data.org/322.png",
+    "j": 12,
+    "g": 4,
+    "n": 5,
+    "p": 3,
+    "pts": 17,
+    "bp": 16,
+    "bc": 13
   },
   {
     "equipe": "Everton FC",
@@ -108,16 +132,16 @@
     "bc": 23
   },
   {
-    "equipe": "Tottenham Hotspur FC",
-    "court": "Tottenham",
-    "logo": "https://crests.football-data.org/73.png",
-    "j": 11,
+    "equipe": "Newcastle United FC",
+    "court": "Newcastle",
+    "logo": "https://crests.football-data.org/67.png",
+    "j": 12,
     "g": 4,
-    "n": 3,
+    "n": 4,
     "p": 4,
-    "pts": 15,
-    "bp": 12,
-    "bc": 11
+    "pts": 16,
+    "bp": 16,
+    "bc": 18
   },
   {
     "equipe": "Aston Villa FC",
@@ -130,30 +154,6 @@
     "pts": 15,
     "bp": 16,
     "bc": 19
-  },
-  {
-    "equipe": "Hull City AFC",
-    "court": "Hull City",
-    "logo": "https://crests.football-data.org/322.png",
-    "j": 11,
-    "g": 3,
-    "n": 5,
-    "p": 3,
-    "pts": 14,
-    "bp": 13,
-    "bc": 11
-  },
-  {
-    "equipe": "Newcastle United FC",
-    "court": "Newcastle",
-    "logo": "https://crests.football-data.org/67.png",
-    "j": 11,
-    "g": 3,
-    "n": 4,
-    "p": 4,
-    "pts": 13,
-    "bp": 15,
-    "bc": 18
   },
   {
     "equipe": "Nottingham Forest FC",
@@ -195,25 +195,25 @@
     "equipe": "Fulham FC",
     "court": "Fulham",
     "logo": "https://crests.football-data.org/63.png",
-    "j": 11,
+    "j": 12,
     "g": 2,
     "n": 5,
-    "p": 4,
+    "p": 5,
     "pts": 11,
-    "bp": 11,
-    "bc": 13
+    "bp": 12,
+    "bc": 15
   },
   {
     "equipe": "Sunderland AFC",
     "court": "Sunderland",
     "logo": "https://crests.football-data.org/71.png",
-    "j": 11,
+    "j": 12,
     "g": 2,
     "n": 3,
-    "p": 6,
+    "p": 7,
     "pts": 9,
     "bp": 8,
-    "bc": 17
+    "bc": 19
   },
   {
     "equipe": "Manchester United FC",
@@ -231,12 +231,12 @@
     "equipe": "Crystal Palace FC",
     "court": "Crystal Palace",
     "logo": "https://crests.football-data.org/354.png",
-    "j": 11,
+    "j": 12,
     "g": 2,
     "n": 1,
-    "p": 8,
+    "p": 9,
     "pts": 7,
-    "bp": 12,
-    "bc": 27
+    "bp": 14,
+    "bc": 30
   }
 ]

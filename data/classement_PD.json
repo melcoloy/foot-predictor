@@ -3,13 +3,13 @@
     "equipe": "FC Barcelona",
     "court": "Barça",
     "logo": "https://crests.football-data.org/81.png",
-    "j": 13,
-    "g": 12,
+    "j": 14,
+    "g": 13,
     "n": 0,
     "p": 1,
-    "pts": 36,
-    "bp": 51,
-    "bc": 15
+    "pts": 39,
+    "bp": 56,
+    "bc": 16
   },
   {
     "equipe": "Club Atlético de Madrid",
@@ -48,16 +48,28 @@
     "bc": 17
   },
   {
+    "equipe": "Sevilla FC",
+    "court": "Sevilla FC",
+    "logo": "https://crests.football-data.org/559.png",
+    "j": 14,
+    "g": 6,
+    "n": 4,
+    "p": 4,
+    "pts": 22,
+    "bp": 22,
+    "bc": 22
+  },
+  {
     "equipe": "Real Sociedad de Fútbol",
     "court": "Real Sociedad",
     "logo": "https://crests.football-data.org/92.png",
-    "j": 13,
+    "j": 14,
     "g": 7,
     "n": 1,
-    "p": 5,
+    "p": 6,
     "pts": 22,
-    "bp": 23,
-    "bc": 23
+    "bp": 25,
+    "bc": 27
   },
   {
     "equipe": "Real Racing Club de Santander",
@@ -96,16 +108,16 @@
     "bc": 19
   },
   {
-    "equipe": "Sevilla FC",
-    "court": "Sevilla FC",
-    "logo": "https://crests.football-data.org/559.png",
-    "j": 13,
+    "equipe": "Villarreal CF",
+    "court": "Villarreal",
+    "logo": "https://crests.football-data.org/94.png",
+    "j": 14,
     "g": 5,
-    "n": 4,
-    "p": 4,
-    "pts": 19,
-    "bp": 18,
-    "bc": 20
+    "n": 3,
+    "p": 6,
+    "pts": 18,
+    "bp": 21,
+    "bc": 19
   },
   {
     "equipe": "CA Osasuna",
@@ -118,18 +130,6 @@
     "pts": 16,
     "bp": 14,
     "bc": 24
-  },
-  {
-    "equipe": "Villarreal CF",
-    "court": "Villarreal",
-    "logo": "https://crests.football-data.org/94.png",
-    "j": 13,
-    "g": 4,
-    "n": 3,
-    "p": 6,
-    "pts": 15,
-    "bp": 19,
-    "bc": 18
   },
   {
     "equipe": "RCD Espanyol de Barcelona",
@@ -147,13 +147,13 @@
     "equipe": "RC Deportivo La Coruña",
     "court": "Deportivo",
     "logo": "https://crests.football-data.org/560.png",
-    "j": 13,
+    "j": 14,
     "g": 3,
     "n": 6,
-    "p": 4,
+    "p": 5,
     "pts": 15,
-    "bp": 16,
-    "bc": 17
+    "bp": 17,
+    "bc": 22
   },
   {
     "equipe": "Rayo Vallecano de Madrid",
@@ -171,13 +171,13 @@
     "equipe": "RC Celta de Vigo",
     "court": "Celta",
     "logo": "https://crests.football-data.org/558.png",
-    "j": 13,
+    "j": 14,
     "g": 2,
     "n": 7,
-    "p": 4,
+    "p": 5,
     "pts": 13,
-    "bp": 11,
-    "bc": 12
+    "bp": 12,
+    "bc": 14
   },
   {
     "equipe": "Valencia CF",

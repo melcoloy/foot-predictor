@@ -760,7 +760,7 @@
         "poste": "Offence",
         "nationalite": "Brazil",
         "naissance": "1996-12-14",
-        "buts": 15
+        "buts": 18
       },
       {
         "nom": "Lamine Yamal",
@@ -782,6 +782,13 @@
         "nationalite": "Brazil",
         "naissance": "1997-04-03",
         "buts": 3
+      },
+      {
+        "nom": "Dani Olmo",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "1998-05-07",
+        "buts": 2
       },
       {
         "nom": "Anthony Gordon",
@@ -893,13 +900,6 @@
         "poste": "Midfield",
         "nationalite": "Netherlands",
         "naissance": "1997-05-12",
-        "buts": 0
-      },
-      {
-        "nom": "Dani Olmo",
-        "poste": "Midfield",
-        "nationalite": "Spain",
-        "naissance": "1998-05-07",
         "buts": 0
       },
       {
@@ -2195,7 +2195,7 @@
         "poste": "Midfield",
         "nationalite": "Croatia",
         "naissance": "2002-09-08",
-        "buts": 4
+        "buts": 5
       },
       {
         "nom": "Gonçalo Guedes",
@@ -2217,13 +2217,6 @@
         "nationalite": "Spain",
         "naissance": "2001-12-27",
         "buts": 2
-      },
-      {
-        "nom": "Ochieng",
-        "poste": "Offence",
-        "nationalite": "Kenya",
-        "naissance": "2003-01-17",
-        "buts": 1
       },
       {
         "nom": "Álex Remiro",
@@ -2357,6 +2350,13 @@
         "nationalite": "Iceland",
         "naissance": "2004-08-29",
         "buts": 0
+      },
+      {
+        "nom": "Ochieng",
+        "poste": "Offence",
+        "nationalite": "Kenya",
+        "naissance": "2003-01-17",
+        "buts": 0
       }
     ]
   },
@@ -2372,17 +2372,17 @@
     "entraineur": "Inigo Perez",
     "effectif": [
       {
-        "nom": "Pape Gueye",
-        "poste": "Midfield",
-        "nationalite": "Senegal",
-        "naissance": "1999-01-24",
-        "buts": 3
-      },
-      {
         "nom": "Georges Mikautadze",
         "poste": "Offence",
         "nationalite": "Georgia",
         "naissance": "2000-10-31",
+        "buts": 5
+      },
+      {
+        "nom": "Pape Gueye",
+        "poste": "Midfield",
+        "nationalite": "Senegal",
+        "naissance": "1999-01-24",
         "buts": 3
       },
       {
@@ -2537,6 +2537,13 @@
         "poste": "Offence",
         "nationalite": "Canada",
         "naissance": "2000-05-15",
+        "buts": 0
+      },
+      {
+        "nom": "Sergio Barrera",
+        "poste": null,
+        "nationalite": "Spain",
+        "naissance": "2007-01-17",
         "buts": 0
       }
     ]
@@ -3159,25 +3166,18 @@
     "entraineur": "Claudio",
     "effectif": [
       {
+        "nom": "Ferran Jutglà",
+        "poste": "Offence",
+        "nationalite": "Spain",
+        "naissance": "1999-02-01",
+        "buts": 3
+      },
+      {
         "nom": "Pablo Duran",
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "2001-05-25",
         "buts": 3
-      },
-      {
-        "nom": "Ferran Jutglà",
-        "poste": "Offence",
-        "nationalite": "Spain",
-        "naissance": "1999-02-01",
-        "buts": 2
-      },
-      {
-        "nom": "Carl Starfelt",
-        "poste": "Defence",
-        "nationalite": "Sweden",
-        "naissance": "1995-06-01",
-        "buts": 1
       },
       {
         "nom": "Iago Aspas",
@@ -3219,6 +3219,13 @@
         "poste": "Defence",
         "nationalite": "Uruguay",
         "naissance": "1999-08-18",
+        "buts": 0
+      },
+      {
+        "nom": "Carl Starfelt",
+        "poste": "Defence",
+        "nationalite": "Sweden",
+        "naissance": "1995-06-01",
         "buts": 0
       },
       {
@@ -3351,6 +3358,13 @@
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "2000-05-18",
+        "buts": 4
+      },
+      {
+        "nom": "Félix Correia",
+        "poste": "Offence",
+        "nationalite": "Portugal",
+        "naissance": "2001-01-22",
         "buts": 3
       },
       {
@@ -3361,10 +3375,10 @@
         "buts": 2
       },
       {
-        "nom": "Félix Correia",
-        "poste": "Offence",
-        "nationalite": "Portugal",
-        "naissance": "2001-01-22",
+        "nom": "Youssouf Fofana",
+        "poste": "Midfield",
+        "nationalite": "France",
+        "naissance": "1999-01-10",
         "buts": 2
       },
       {
@@ -3473,13 +3487,6 @@
         "buts": 0
       },
       {
-        "nom": "Youssouf Fofana",
-        "poste": "Midfield",
-        "nationalite": "France",
-        "naissance": "1999-01-10",
-        "buts": 0
-      },
-      {
         "nom": "Lucien Agoume",
         "poste": "Midfield",
         "nationalite": "France",
@@ -3529,6 +3536,13 @@
         "buts": 0
       },
       {
+        "nom": "Adrián Pérez",
+        "poste": null,
+        "nationalite": "Spain",
+        "naissance": "2007-09-05",
+        "buts": 0
+      },
+      {
         "nom": "Marc Scuri",
         "poste": null,
         "nationalite": "Spain",
@@ -3567,7 +3581,7 @@
         "poste": "Offence",
         "nationalite": "Gabon",
         "naissance": "1989-06-18",
-        "buts": 5
+        "buts": 6
       },
       {
         "nom": "Mario Soriano",
