@@ -120,6 +120,18 @@
     "bc": 19
   },
   {
+    "equipe": "RCD Espanyol de Barcelona",
+    "court": "Espanyol",
+    "logo": "https://crests.football-data.org/80.png",
+    "j": 14,
+    "g": 4,
+    "n": 4,
+    "p": 6,
+    "pts": 16,
+    "bp": 14,
+    "bc": 14
+  },
+  {
     "equipe": "CA Osasuna",
     "court": "Osasuna",
     "logo": "https://crests.football-data.org/79.png",
@@ -130,18 +142,6 @@
     "pts": 16,
     "bp": 14,
     "bc": 24
-  },
-  {
-    "equipe": "RCD Espanyol de Barcelona",
-    "court": "Espanyol",
-    "logo": "https://crests.football-data.org/80.png",
-    "j": 13,
-    "g": 4,
-    "n": 3,
-    "p": 6,
-    "pts": 15,
-    "bp": 14,
-    "bc": 14
   },
   {
     "equipe": "RC Deportivo La Coruña",
@@ -192,6 +192,18 @@
     "bc": 21
   },
   {
+    "equipe": "Getafe CF",
+    "court": "Getafe",
+    "logo": "https://crests.football-data.org/82.png",
+    "j": 14,
+    "g": 3,
+    "n": 4,
+    "p": 7,
+    "pts": 13,
+    "bp": 8,
+    "bc": 21
+  },
+  {
     "equipe": "Levante UD",
     "court": "Levante",
     "logo": "https://crests.football-data.org/88.png",
@@ -202,18 +214,6 @@
     "pts": 12,
     "bp": 18,
     "bc": 25
-  },
-  {
-    "equipe": "Getafe CF",
-    "court": "Getafe",
-    "logo": "https://crests.football-data.org/82.png",
-    "j": 13,
-    "g": 3,
-    "n": 3,
-    "p": 7,
-    "pts": 12,
-    "bp": 8,
-    "bc": 21
   },
   {
     "equipe": "Elche CF",

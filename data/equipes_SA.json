@@ -11,18 +11,18 @@
     "entraineur": "Ruben Amorim",
     "effectif": [
       {
+        "nom": "Adrien Rabiot",
+        "poste": "Midfield",
+        "nationalite": "France",
+        "naissance": "1995-04-03",
+        "buts": 6
+      },
+      {
         "nom": "Alphadjo Cisse",
         "poste": "Midfield",
         "nationalite": "Italy",
         "naissance": "2006-10-22",
         "buts": 6
-      },
-      {
-        "nom": "Adrien Rabiot",
-        "poste": "Midfield",
-        "nationalite": "France",
-        "naissance": "1995-04-03",
-        "buts": 5
       },
       {
         "nom": "Christian Pulisic",
@@ -197,6 +197,13 @@
         "poste": "Offence",
         "nationalite": "Italy",
         "naissance": "2008-03-10",
+        "buts": 0
+      },
+      {
+        "nom": "Fabio Pandolfi",
+        "poste": null,
+        "nationalite": "Italy",
+        "naissance": "2008-05-24",
         "buts": 0
       },
       {

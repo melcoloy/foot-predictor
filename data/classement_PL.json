@@ -156,6 +156,18 @@
     "bc": 19
   },
   {
+    "equipe": "Coventry City FC",
+    "court": "Coventry City",
+    "logo": "https://crests.football-data.org/1076.png",
+    "j": 13,
+    "g": 5,
+    "n": 0,
+    "p": 8,
+    "pts": 15,
+    "bp": 15,
+    "bc": 24
+  },
+  {
     "equipe": "Nottingham Forest FC",
     "court": "Nottingham",
     "logo": "https://crests.football-data.org/351.png",
@@ -171,25 +183,13 @@
     "equipe": "Ipswich Town FC",
     "court": "Ipswich Town",
     "logo": "https://crests.football-data.org/349.png",
-    "j": 12,
+    "j": 13,
     "g": 3,
     "n": 3,
-    "p": 6,
+    "p": 7,
     "pts": 12,
     "bp": 17,
-    "bc": 24
-  },
-  {
-    "equipe": "Coventry City FC",
-    "court": "Coventry City",
-    "logo": "https://crests.football-data.org/1076.png",
-    "j": 12,
-    "g": 4,
-    "n": 0,
-    "p": 8,
-    "pts": 12,
-    "bp": 13,
-    "bc": 24
+    "bc": 26
   },
   {
     "equipe": "Fulham FC",

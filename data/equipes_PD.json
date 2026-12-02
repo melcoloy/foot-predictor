@@ -186,6 +186,13 @@
         "buts": 0
       },
       {
+        "nom": "Beñat Larrea",
+        "poste": null,
+        "nationalite": "Spain",
+        "naissance": "2006-02-12",
+        "buts": 0
+      },
+      {
         "nom": "Christian Imga",
         "poste": null,
         "nationalite": "Spain",
@@ -2942,6 +2949,13 @@
         "nationalite": "Spain",
         "naissance": "2003-01-05",
         "buts": 0
+      },
+      {
+        "nom": "Ibón Martínez",
+        "poste": null,
+        "nationalite": "Spain",
+        "naissance": null,
+        "buts": 0
       }
     ]
   },
@@ -3143,6 +3157,13 @@
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "2005-10-13",
+        "buts": 0
+      },
+      {
+        "nom": "Mínguez",
+        "poste": null,
+        "nationalite": "Spain",
+        "naissance": null,
         "buts": 0
       },
       {

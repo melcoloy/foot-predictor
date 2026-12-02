@@ -60,7 +60,7 @@
     "lambda_ext": 0.79,
     "p1": 0.737,
     "pN": 0.164,
-    "p2": 0.098,
+    "p2": 0.099,
     "score_probable": "2-0"
   },
   {
@@ -138,7 +138,7 @@
     "logo_ext": "https://crests.football-data.org/522.png",
     "lambda_dom": 2.29,
     "lambda_ext": 1.15,
-    "p1": 0.627,
+    "p1": 0.626,
     "pN": 0.196,
     "p2": 0.178,
     "score_probable": "2-1"
@@ -314,7 +314,7 @@
     "logo_ext": "https://crests.football-data.org/529.png",
     "lambda_dom": 1.44,
     "lambda_ext": 1.98,
-    "p1": 0.279,
+    "p1": 0.28,
     "pN": 0.223,
     "p2": 0.498,
     "score_probable": "1-1"
@@ -347,7 +347,7 @@
     "lambda_dom": 2.05,
     "lambda_ext": 1.15,
     "p1": 0.579,
-    "pN": 0.215,
+    "pN": 0.216,
     "p2": 0.206,
     "score_probable": "2-1"
   },
@@ -362,7 +362,7 @@
     "logo_ext": "https://crests.football-data.org/519.png",
     "lambda_dom": 1.46,
     "lambda_ext": 0.86,
-    "p1": 0.51,
+    "p1": 0.509,
     "pN": 0.272,
     "p2": 0.218,
     "score_probable": "1-0"
@@ -618,7 +618,7 @@
     "logo_ext": "https://crests.football-data.org/512.png",
     "lambda_dom": 2.06,
     "lambda_ext": 1.11,
-    "p1": 0.591,
+    "p1": 0.59,
     "pN": 0.214,
     "p2": 0.195,
     "score_probable": "2-1"
@@ -635,7 +635,7 @@
     "lambda_dom": 2.57,
     "lambda_ext": 0.66,
     "p1": 0.784,
-    "pN": 0.144,
+    "pN": 0.145,
     "p2": 0.072,
     "score_probable": "2-0"
   },
@@ -649,10 +649,10 @@
     "logo_dom": "https://crests.football-data.org/535.png",
     "logo_ext": "https://crests.football-data.org/532.png",
     "lambda_dom": 1.78,
-    "lambda_ext": 0.96,
+    "lambda_ext": 0.97,
     "p1": 0.563,
     "pN": 0.238,
-    "p2": 0.199,
+    "p2": 0.2,
     "score_probable": "1-1"
   },
   {
@@ -682,7 +682,7 @@
     "logo_ext": "https://crests.football-data.org/529.png",
     "lambda_dom": 1.31,
     "lambda_ext": 1.91,
-    "p1": 0.26,
+    "p1": 0.261,
     "pN": 0.228,
     "p2": 0.512,
     "score_probable": "1-1"
@@ -1132,7 +1132,7 @@
     "lambda_ext": 0.83,
     "p1": 0.57,
     "pN": 0.248,
-    "p2": 0.182,
+    "p2": 0.183,
     "score_probable": "1-0"
   },
   {
@@ -1164,7 +1164,7 @@
     "lambda_ext": 1.64,
     "p1": 0.201,
     "pN": 0.252,
-    "p2": 0.548,
+    "p2": 0.547,
     "score_probable": "0-1"
   },
   {
@@ -1450,7 +1450,7 @@
     "logo_ext": "https://crests.football-data.org/522.png",
     "lambda_dom": 1.23,
     "lambda_ext": 1.38,
-    "p1": 0.331,
+    "p1": 0.332,
     "pN": 0.268,
     "p2": 0.4,
     "score_probable": "1-1"
@@ -1628,7 +1628,7 @@
     "lambda_ext": 0.91,
     "p1": 0.692,
     "pN": 0.181,
-    "p2": 0.127,
+    "p2": 0.128,
     "score_probable": "2-0"
   },
   {
@@ -1881,10 +1881,10 @@
     "logo_dom": "https://crests.football-data.org/533.png",
     "logo_ext": "https://crests.football-data.org/531.png",
     "lambda_dom": 1.33,
-    "lambda_ext": 1.13,
+    "lambda_ext": 1.14,
     "p1": 0.408,
     "pN": 0.277,
-    "p2": 0.314,
+    "p2": 0.315,
     "score_probable": "1-1"
   },
   {
@@ -2264,8 +2264,8 @@
     "court_ext": "Marseille",
     "logo_dom": "https://crests.football-data.org/533.png",
     "logo_ext": "https://crests.football-data.org/516.png",
-    "lambda_dom": 1.07,
-    "lambda_ext": 1.92,
+    "lambda_dom": 1.08,
+    "lambda_ext": 1.91,
     "p1": 0.207,
     "pN": 0.226,
     "p2": 0.567,
@@ -2376,7 +2376,7 @@
     "court_ext": "Toulouse",
     "logo_dom": "https://crests.football-data.org/531.png",
     "logo_ext": "https://crests.football-data.org/511.png",
-    "lambda_dom": 1.17,
+    "lambda_dom": 1.18,
     "lambda_ext": 1.57,
     "p1": 0.283,
     "pN": 0.256,
@@ -2634,7 +2634,7 @@
     "logo_ext": "https://crests.football-data.org/519.png",
     "lambda_dom": 1.7,
     "lambda_ext": 0.96,
-    "p1": 0.546,
+    "p1": 0.545,
     "pN": 0.246,
     "p2": 0.209,
     "score_probable": "1-1"
@@ -2714,7 +2714,7 @@
     "logo_ext": "https://crests.football-data.org/516.png",
     "lambda_dom": 1.44,
     "lambda_ext": 1.84,
-    "p1": 0.3,
+    "p1": 0.301,
     "pN": 0.232,
     "p2": 0.468,
     "score_probable": "1-1"
@@ -2728,7 +2728,7 @@
     "court_ext": "PSG",
     "logo_dom": "https://crests.football-data.org/523.png",
     "logo_ext": "https://crests.football-data.org/524.png",
-    "lambda_dom": 1.1,
+    "lambda_dom": 1.11,
     "lambda_ext": 1.53,
     "p1": 0.272,
     "pN": 0.262,
@@ -2779,7 +2779,7 @@
     "lambda_dom": 2.62,
     "lambda_ext": 0.8,
     "p1": 0.761,
-    "pN": 0.15,
+    "pN": 0.151,
     "p2": 0.089,
     "score_probable": "2-0"
   },
@@ -2954,7 +2954,7 @@
     "logo_ext": "https://crests.football-data.org/576.png",
     "lambda_dom": 1.6,
     "lambda_ext": 1.79,
-    "p1": 0.346,
+    "p1": 0.345,
     "pN": 0.231,
     "p2": 0.424,
     "score_probable": "1-1"

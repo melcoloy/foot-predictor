@@ -3306,13 +3306,6 @@
         "buts": 2
       },
       {
-        "nom": "Lewis Dunk",
-        "poste": "Defence",
-        "nationalite": "England",
-        "naissance": "1991-11-21",
-        "buts": 1
-      },
-      {
         "nom": "Luka Vušković",
         "poste": "Defence",
         "nationalite": "Croatia",
@@ -3352,6 +3345,13 @@
         "poste": "Defence",
         "nationalite": "Netherlands",
         "naissance": "1999-08-11",
+        "buts": 0
+      },
+      {
+        "nom": "Lewis Dunk",
+        "poste": "Defence",
+        "nationalite": "England",
+        "naissance": "1991-11-21",
         "buts": 0
       },
       {
@@ -3912,6 +3912,13 @@
         "buts": 3
       },
       {
+        "nom": "Brandon Thomas-Asante",
+        "poste": "Offence",
+        "nationalite": "Ghana",
+        "naissance": "1998-12-29",
+        "buts": 2
+      },
+      {
         "nom": "Taiwo Awoniyi",
         "poste": "Offence",
         "nationalite": "Nigeria",
@@ -4063,13 +4070,6 @@
         "poste": "Offence",
         "nationalite": "England",
         "naissance": "1999-08-25",
-        "buts": 0
-      },
-      {
-        "nom": "Brandon Thomas-Asante",
-        "poste": "Offence",
-        "nationalite": "Ghana",
-        "naissance": "1998-12-29",
         "buts": 0
       },
       {
