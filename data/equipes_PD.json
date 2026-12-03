@@ -220,6 +220,13 @@
         "buts": 6
       },
       {
+        "nom": "Jonathan David",
+        "poste": "Offence",
+        "nationalite": "Canada",
+        "naissance": "2000-01-14",
+        "buts": 4
+      },
+      {
         "nom": "Giuliano Simeone",
         "poste": "Offence",
         "nationalite": "Argentina",
@@ -231,13 +238,6 @@
         "poste": "Midfield",
         "nationalite": "South Korea",
         "naissance": "2001-02-19",
-        "buts": 3
-      },
-      {
-        "nom": "Jonathan David",
-        "poste": "Offence",
-        "nationalite": "Canada",
-        "naissance": "2000-01-14",
         "buts": 3
       },
       {
@@ -603,13 +603,6 @@
         "buts": 1
       },
       {
-        "nom": "Marcos Fernández",
-        "poste": "Offence",
-        "nationalite": "Spain",
-        "naissance": "2003-05-17",
-        "buts": 1
-      },
-      {
         "nom": "Marko Dmitrović",
         "poste": "Goalkeeper",
         "nationalite": "Serbia",
@@ -729,6 +722,13 @@
         "buts": 0
       },
       {
+        "nom": "Marcos Fernández",
+        "poste": "Offence",
+        "nationalite": "Spain",
+        "naissance": "2003-05-17",
+        "buts": 0
+      },
+      {
         "nom": "Makar Kotovshchikov",
         "poste": null,
         "nationalite": "Russia",
@@ -767,14 +767,14 @@
         "poste": "Offence",
         "nationalite": "Brazil",
         "naissance": "1996-12-14",
-        "buts": 18
+        "buts": 19
       },
       {
         "nom": "Lamine Yamal",
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "2007-07-13",
-        "buts": 11
+        "buts": 12
       },
       {
         "nom": "Fermín López",
@@ -1415,7 +1415,7 @@
         "poste": "Midfield",
         "nationalite": "Turkey",
         "naissance": "2005-02-25",
-        "buts": 3
+        "buts": 4
       },
       {
         "nom": "Carlos Espí",
@@ -1432,11 +1432,18 @@
         "buts": 3
       },
       {
+        "nom": "Antonio Rüdiger",
+        "poste": "Defence",
+        "nationalite": "Germany",
+        "naissance": "1993-03-03",
+        "buts": 2
+      },
+      {
         "nom": "Vinicius Junior",
         "poste": "Offence",
         "nationalite": "Brazil",
         "naissance": "2000-07-12",
-        "buts": 1
+        "buts": 2
       },
       {
         "nom": "Thibaut Courtois",
@@ -1457,13 +1464,6 @@
         "poste": "Defence",
         "nationalite": "Brazil",
         "naissance": "1998-01-18",
-        "buts": 0
-      },
-      {
-        "nom": "Antonio Rüdiger",
-        "poste": "Defence",
-        "nationalite": "Germany",
-        "naissance": "1993-03-03",
         "buts": 0
       },
       {

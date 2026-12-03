@@ -2087,7 +2087,7 @@
   {
     "id": 564855,
     "date": "2026-12-02T18:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 23,
     "phase": "REGULAR_SEASON",
     "dom": "Real Sociedad de Fútbol",
@@ -2096,13 +2096,13 @@
     "court_ext": "Real Madrid",
     "logo_dom": "https://crests.football-data.org/92.png",
     "logo_ext": "https://crests.football-data.org/86.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 4
   },
   {
     "id": 564857,
     "date": "2026-12-02T20:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 23,
     "phase": "REGULAR_SEASON",
     "dom": "FC Barcelona",
@@ -2111,8 +2111,8 @@
     "court_ext": "Atleti",
     "logo_dom": "https://crests.football-data.org/81.png",
     "logo_ext": "https://crests.football-data.org/78.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 2,
+    "buts_ext": 1
   },
   {
     "id": 564770,
