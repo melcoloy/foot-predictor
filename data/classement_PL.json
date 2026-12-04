@@ -84,6 +84,18 @@
     "bc": 11
   },
   {
+    "equipe": "Tottenham Hotspur FC",
+    "court": "Tottenham",
+    "logo": "https://crests.football-data.org/73.png",
+    "j": 13,
+    "g": 5,
+    "n": 4,
+    "p": 4,
+    "pts": 19,
+    "bp": 15,
+    "bc": 12
+  },
+  {
     "equipe": "Chelsea FC",
     "court": "Chelsea",
     "logo": "https://crests.football-data.org/61.png",
@@ -118,18 +130,6 @@
     "pts": 18,
     "bp": 17,
     "bc": 14
-  },
-  {
-    "equipe": "Tottenham Hotspur FC",
-    "court": "Tottenham",
-    "logo": "https://crests.football-data.org/73.png",
-    "j": 12,
-    "g": 5,
-    "n": 3,
-    "p": 4,
-    "pts": 18,
-    "bp": 14,
-    "bc": 11
   },
   {
     "equipe": "Aston Villa FC",
@@ -180,6 +180,18 @@
     "bc": 18
   },
   {
+    "equipe": "Fulham FC",
+    "court": "Fulham",
+    "logo": "https://crests.football-data.org/63.png",
+    "j": 13,
+    "g": 2,
+    "n": 6,
+    "p": 5,
+    "pts": 12,
+    "bp": 13,
+    "bc": 16
+  },
+  {
     "equipe": "Ipswich Town FC",
     "court": "Ipswich Town",
     "logo": "https://crests.football-data.org/349.png",
@@ -190,18 +202,6 @@
     "pts": 12,
     "bp": 17,
     "bc": 26
-  },
-  {
-    "equipe": "Fulham FC",
-    "court": "Fulham",
-    "logo": "https://crests.football-data.org/63.png",
-    "j": 12,
-    "g": 2,
-    "n": 5,
-    "p": 5,
-    "pts": 11,
-    "bp": 12,
-    "bc": 15
   },
   {
     "equipe": "Sunderland AFC",

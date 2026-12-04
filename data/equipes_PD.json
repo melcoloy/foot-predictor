@@ -1168,6 +1168,20 @@
         "buts": 0
       },
       {
+        "nom": "Bafode Gassama",
+        "poste": null,
+        "nationalite": "Spain",
+        "naissance": "2008-01-25",
+        "buts": 0
+      },
+      {
+        "nom": "Mady",
+        "poste": null,
+        "nationalite": "Spain",
+        "naissance": "2007-01-01",
+        "buts": 0
+      },
+      {
         "nom": "Ibra Danfakha",
         "poste": null,
         "nationalite": "Spain",
@@ -1994,6 +2008,13 @@
         "poste": "Offence",
         "nationalite": "Belgium",
         "naissance": "2007-06-26",
+        "buts": 0
+      },
+      {
+        "nom": "Aldiyar Nurgali",
+        "poste": null,
+        "nationalite": "Kazakhstan",
+        "naissance": "2008-03-11",
         "buts": 0
       }
     ]

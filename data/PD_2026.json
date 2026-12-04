@@ -2490,21 +2490,6 @@
     "buts_ext": null
   },
   {
-    "id": 564789,
-    "date": "2026-12-20T00:00:00Z",
-    "statut": "SCHEDULED",
-    "journee": 17,
-    "phase": "REGULAR_SEASON",
-    "dom": "Getafe CF",
-    "ext": "Levante UD",
-    "court_dom": "Getafe",
-    "court_ext": "Levante",
-    "logo_dom": "https://crests.football-data.org/82.png",
-    "logo_ext": "https://crests.football-data.org/88.png",
-    "buts_dom": null,
-    "buts_ext": null
-  },
-  {
     "id": 564795,
     "date": "2026-12-20T13:00:00Z",
     "statut": "TIMED",
@@ -2531,6 +2516,21 @@
     "court_ext": "Atleti",
     "logo_dom": "https://crests.football-data.org/558.png",
     "logo_ext": "https://crests.football-data.org/78.png",
+    "buts_dom": null,
+    "buts_ext": null
+  },
+  {
+    "id": 564789,
+    "date": "2026-12-20T17:30:00Z",
+    "statut": "TIMED",
+    "journee": 17,
+    "phase": "REGULAR_SEASON",
+    "dom": "Getafe CF",
+    "ext": "Levante UD",
+    "court_dom": "Getafe",
+    "court_ext": "Levante",
+    "logo_dom": "https://crests.football-data.org/82.png",
+    "logo_ext": "https://crests.football-data.org/88.png",
     "buts_dom": null,
     "buts_ext": null
   },
