@@ -27,13 +27,13 @@
     "equipe": "Liverpool FC",
     "court": "Liverpool",
     "logo": "https://crests.football-data.org/64.png",
-    "j": 13,
+    "j": 14,
     "g": 7,
     "n": 4,
-    "p": 2,
+    "p": 3,
     "pts": 25,
     "bp": 21,
-    "bc": 12
+    "bc": 15
   },
   {
     "equipe": "Brighton & Hove Albion FC",
@@ -58,6 +58,18 @@
     "pts": 22,
     "bp": 20,
     "bc": 15
+  },
+  {
+    "equipe": "Chelsea FC",
+    "court": "Chelsea",
+    "logo": "https://crests.football-data.org/61.png",
+    "j": 14,
+    "g": 7,
+    "n": 1,
+    "p": 6,
+    "pts": 22,
+    "bp": 27,
+    "bc": 24
   },
   {
     "equipe": "Brentford FC",
@@ -94,18 +106,6 @@
     "pts": 19,
     "bp": 15,
     "bc": 12
-  },
-  {
-    "equipe": "Chelsea FC",
-    "court": "Chelsea",
-    "logo": "https://crests.football-data.org/61.png",
-    "j": 13,
-    "g": 6,
-    "n": 1,
-    "p": 6,
-    "pts": 19,
-    "bp": 24,
-    "bc": 24
   },
   {
     "equipe": "Newcastle United FC",

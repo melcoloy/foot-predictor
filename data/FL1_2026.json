@@ -1622,7 +1622,7 @@
   {
     "id": 559609,
     "date": "2026-12-04T19:45:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 13,
     "phase": "REGULAR_SEASON",
     "dom": "Toulouse FC",
@@ -1631,8 +1631,8 @@
     "court_ext": "PSG",
     "logo_dom": "https://crests.football-data.org/511.png",
     "logo_ext": "https://crests.football-data.org/524.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 2
   },
   {
     "id": 559606,

@@ -1487,7 +1487,7 @@
   {
     "id": 565882,
     "date": "2026-12-04T19:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 12,
     "phase": "REGULAR_SEASON",
     "dom": "FC Bayern München",
@@ -1496,8 +1496,8 @@
     "court_ext": "SC Paderborn",
     "logo_dom": "https://crests.football-data.org/5.png",
     "logo_ext": "https://crests.football-data.org/29.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 0
   },
   {
     "id": 565875,

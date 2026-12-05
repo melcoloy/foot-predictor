@@ -241,6 +241,13 @@
     "entraineur": "Christian Ilzer",
     "effectif": [
       {
+        "nom": "Adam Daghim",
+        "poste": "Offence",
+        "nationalite": "Denmark",
+        "naissance": "2005-09-28",
+        "buts": 3
+      },
+      {
         "nom": "Alexander Prass",
         "poste": "Midfield",
         "nationalite": "Austria",
@@ -266,13 +273,6 @@
         "poste": "Offence",
         "nationalite": "Germany",
         "naissance": "2002-02-05",
-        "buts": 2
-      },
-      {
-        "nom": "Adam Daghim",
-        "poste": "Offence",
-        "nationalite": "Denmark",
-        "naissance": "2005-09-28",
         "buts": 2
       },
       {
@@ -886,7 +886,7 @@
         "poste": "Offence",
         "nationalite": "France",
         "naissance": "2001-12-12",
-        "buts": 6
+        "buts": 7
       },
       {
         "nom": "Harry Kane",
@@ -1945,7 +1945,7 @@
         "poste": "Offence",
         "nationalite": "Germany",
         "naissance": "1997-07-09",
-        "buts": 7
+        "buts": 8
       },
       {
         "nom": "Anthony Caci",
@@ -2579,7 +2579,7 @@
         "poste": "Midfield",
         "nationalite": "Germany",
         "naissance": "2008-12-31",
-        "buts": 2
+        "buts": 3
       },
       {
         "nom": "Franck Honorat",
@@ -3697,18 +3697,18 @@
         "buts": 3
       },
       {
+        "nom": "Rocco Reitz",
+        "poste": "Midfield",
+        "nationalite": "Germany",
+        "naissance": "2002-05-29",
+        "buts": 3
+      },
+      {
         "nom": "Tidiam Gomis",
         "poste": "Offence",
         "nationalite": "France",
         "naissance": "2006-08-08",
         "buts": 3
-      },
-      {
-        "nom": "Rocco Reitz",
-        "poste": "Midfield",
-        "nationalite": "Germany",
-        "naissance": "2002-05-29",
-        "buts": 2
       },
       {
         "nom": "Ezechiel Banzuzi",

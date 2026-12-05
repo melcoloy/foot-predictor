@@ -1952,7 +1952,7 @@
   {
     "id": 560676,
     "date": "2026-12-05T12:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Chelsea FC",
@@ -1961,13 +1961,13 @@
     "court_ext": "Liverpool",
     "logo_dom": "https://crests.football-data.org/61.png",
     "logo_ext": "https://crests.football-data.org/64.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 3,
+    "buts_ext": 0
   },
   {
     "id": 560673,
     "date": "2026-12-05T15:00:00Z",
-    "statut": "TIMED",
+    "statut": "IN_PLAY",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Manchester United FC",
@@ -1976,13 +1976,13 @@
     "court_ext": "Coventry City",
     "logo_dom": "https://crests.football-data.org/66.png",
     "logo_ext": "https://crests.football-data.org/1076.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 0
   },
   {
     "id": 560674,
     "date": "2026-12-05T15:00:00Z",
-    "statut": "TIMED",
+    "statut": "IN_PLAY",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Leeds United FC",
@@ -1991,13 +1991,13 @@
     "court_ext": "Ipswich Town",
     "logo_dom": "https://crests.football-data.org/341.png",
     "logo_ext": "https://crests.football-data.org/349.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 0
   },
   {
     "id": 560678,
     "date": "2026-12-05T15:00:00Z",
-    "statut": "TIMED",
+    "statut": "IN_PLAY",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "AFC Bournemouth",
@@ -2006,13 +2006,13 @@
     "court_ext": "Hull City",
     "logo_dom": "https://crests.football-data.org/bournemouth.png",
     "logo_ext": "https://crests.football-data.org/322.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 0
   },
   {
     "id": 560679,
     "date": "2026-12-05T15:00:00Z",
-    "statut": "TIMED",
+    "statut": "IN_PLAY",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Aston Villa FC",
@@ -2021,8 +2021,8 @@
     "court_ext": "Crystal Palace",
     "logo_dom": "https://crests.football-data.org/58.png",
     "logo_ext": "https://crests.football-data.org/354.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 1
   },
   {
     "id": 560680,

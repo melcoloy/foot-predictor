@@ -72,6 +72,18 @@
     "bc": 31
   },
   {
+    "equipe": "Deportivo Alavés",
+    "court": "Alavés",
+    "logo": "https://crests.football-data.org/263.png",
+    "j": 15,
+    "g": 5,
+    "n": 5,
+    "p": 5,
+    "pts": 20,
+    "bp": 22,
+    "bc": 21
+  },
+  {
     "equipe": "Real Racing Club de Santander",
     "court": "Santander",
     "logo": "https://crests.football-data.org/5335.png",
@@ -96,18 +108,6 @@
     "bc": 15
   },
   {
-    "equipe": "Deportivo Alavés",
-    "court": "Alavés",
-    "logo": "https://crests.football-data.org/263.png",
-    "j": 14,
-    "g": 5,
-    "n": 4,
-    "p": 5,
-    "pts": 19,
-    "bp": 20,
-    "bc": 19
-  },
-  {
     "equipe": "Villarreal CF",
     "court": "Villarreal",
     "logo": "https://crests.football-data.org/94.png",
@@ -123,13 +123,13 @@
     "equipe": "RCD Espanyol de Barcelona",
     "court": "Espanyol",
     "logo": "https://crests.football-data.org/80.png",
-    "j": 14,
+    "j": 15,
     "g": 4,
-    "n": 4,
+    "n": 5,
     "p": 6,
-    "pts": 16,
-    "bp": 14,
-    "bc": 14
+    "pts": 17,
+    "bp": 16,
+    "bc": 16
   },
   {
     "equipe": "CA Osasuna",
