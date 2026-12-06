@@ -1965,24 +1965,9 @@
     "buts_ext": 0
   },
   {
-    "id": 560673,
-    "date": "2026-12-05T15:00:00Z",
-    "statut": "IN_PLAY",
-    "journee": 14,
-    "phase": "REGULAR_SEASON",
-    "dom": "Manchester United FC",
-    "ext": "Coventry City FC",
-    "court_dom": "Man United",
-    "court_ext": "Coventry City",
-    "logo_dom": "https://crests.football-data.org/66.png",
-    "logo_ext": "https://crests.football-data.org/1076.png",
-    "buts_dom": 0,
-    "buts_ext": 0
-  },
-  {
     "id": 560674,
     "date": "2026-12-05T15:00:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Leeds United FC",
@@ -1991,13 +1976,13 @@
     "court_ext": "Ipswich Town",
     "logo_dom": "https://crests.football-data.org/341.png",
     "logo_ext": "https://crests.football-data.org/349.png",
-    "buts_dom": 1,
-    "buts_ext": 0
+    "buts_dom": 2,
+    "buts_ext": 1
   },
   {
     "id": 560678,
     "date": "2026-12-05T15:00:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "AFC Bournemouth",
@@ -2007,12 +1992,12 @@
     "logo_dom": "https://crests.football-data.org/bournemouth.png",
     "logo_ext": "https://crests.football-data.org/322.png",
     "buts_dom": 0,
-    "buts_ext": 0
+    "buts_ext": 2
   },
   {
     "id": 560679,
     "date": "2026-12-05T15:00:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Aston Villa FC",
@@ -2021,13 +2006,28 @@
     "court_ext": "Crystal Palace",
     "logo_dom": "https://crests.football-data.org/58.png",
     "logo_ext": "https://crests.football-data.org/354.png",
-    "buts_dom": 0,
+    "buts_dom": 3,
+    "buts_ext": 3
+  },
+  {
+    "id": 560673,
+    "date": "2026-12-05T16:35:00Z",
+    "statut": "FINISHED",
+    "journee": 14,
+    "phase": "REGULAR_SEASON",
+    "dom": "Manchester United FC",
+    "ext": "Coventry City FC",
+    "court_dom": "Man United",
+    "court_ext": "Coventry City",
+    "logo_dom": "https://crests.football-data.org/66.png",
+    "logo_ext": "https://crests.football-data.org/1076.png",
+    "buts_dom": 3,
     "buts_ext": 1
   },
   {
     "id": 560680,
     "date": "2026-12-05T17:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Nottingham Forest FC",
@@ -2036,13 +2036,13 @@
     "court_ext": "Brighton Hove",
     "logo_dom": "https://crests.football-data.org/351.png",
     "logo_ext": "https://crests.football-data.org/397.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 0
   },
   {
     "id": 560677,
     "date": "2026-12-05T20:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Brentford FC",
@@ -2051,13 +2051,13 @@
     "court_ext": "Man City",
     "logo_dom": "https://crests.football-data.org/402.png",
     "logo_ext": "https://crests.football-data.org/65.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 1
   },
   {
     "id": 560675,
     "date": "2026-12-06T14:00:00Z",
-    "statut": "TIMED",
+    "statut": "IN_PLAY",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Newcastle United FC",
@@ -2066,13 +2066,13 @@
     "court_ext": "Sunderland",
     "logo_dom": "https://crests.football-data.org/67.png",
     "logo_ext": "https://crests.football-data.org/71.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 1
   },
   {
     "id": 560681,
     "date": "2026-12-06T14:00:00Z",
-    "statut": "TIMED",
+    "statut": "IN_PLAY",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Everton FC",
@@ -2081,8 +2081,8 @@
     "court_ext": "Fulham",
     "logo_dom": "https://crests.football-data.org/62.png",
     "logo_ext": "https://crests.football-data.org/63.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 1
   },
   {
     "id": 560672,

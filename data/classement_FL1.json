@@ -15,12 +15,36 @@
     "equipe": "Paris FC",
     "court": "Paris FC",
     "logo": "https://crests.football-data.org/1045.png",
-    "j": 12,
+    "j": 13,
     "g": 7,
-    "n": 2,
+    "n": 3,
     "p": 3,
-    "pts": 23,
+    "pts": 24,
     "bp": 21,
+    "bc": 11
+  },
+  {
+    "equipe": "AS Monaco FC",
+    "court": "Monaco",
+    "logo": "https://crests.football-data.org/548.png",
+    "j": 13,
+    "g": 6,
+    "n": 5,
+    "p": 2,
+    "pts": 23,
+    "bp": 19,
+    "bc": 14
+  },
+  {
+    "equipe": "Lille OSC",
+    "court": "Lille",
+    "logo": "https://crests.football-data.org/521.png",
+    "j": 13,
+    "g": 6,
+    "n": 4,
+    "p": 3,
+    "pts": 22,
+    "bp": 16,
     "bc": 11
   },
   {
@@ -48,18 +72,6 @@
     "bc": 12
   },
   {
-    "equipe": "Lille OSC",
-    "court": "Lille",
-    "logo": "https://crests.football-data.org/521.png",
-    "j": 12,
-    "g": 6,
-    "n": 3,
-    "p": 3,
-    "pts": 21,
-    "bp": 15,
-    "bc": 10
-  },
-  {
     "equipe": "OGC Nice",
     "court": "Nice",
     "logo": "https://crests.football-data.org/522.png",
@@ -84,28 +96,28 @@
     "bc": 12
   },
   {
-    "equipe": "AS Monaco FC",
-    "court": "Monaco",
-    "logo": "https://crests.football-data.org/548.png",
-    "j": 12,
+    "equipe": "FC Lorient",
+    "court": "Lorient",
+    "logo": "https://crests.football-data.org/525.png",
+    "j": 13,
     "g": 5,
-    "n": 5,
-    "p": 2,
-    "pts": 20,
-    "bp": 17,
-    "bc": 13
+    "n": 4,
+    "p": 4,
+    "pts": 19,
+    "bp": 12,
+    "bc": 11
   },
   {
     "equipe": "Racing Club de Lens",
     "court": "RC Lens",
     "logo": "https://crests.football-data.org/546.png",
-    "j": 12,
+    "j": 13,
     "g": 5,
     "n": 2,
-    "p": 5,
+    "p": 6,
     "pts": 17,
     "bp": 23,
-    "bc": 18
+    "bc": 19
   },
   {
     "equipe": "Toulouse FC",
@@ -132,26 +144,14 @@
     "bc": 25
   },
   {
-    "equipe": "FC Lorient",
-    "court": "Lorient",
-    "logo": "https://crests.football-data.org/525.png",
-    "j": 12,
-    "g": 4,
-    "n": 4,
-    "p": 4,
-    "pts": 16,
-    "bp": 10,
-    "bc": 11
-  },
-  {
     "equipe": "Le Mans FC",
     "court": "Le Mans",
     "logo": "https://crests.football-data.org/535.png",
-    "j": 12,
+    "j": 13,
     "g": 3,
-    "n": 5,
+    "n": 6,
     "p": 4,
-    "pts": 14,
+    "pts": 15,
     "bp": 17,
     "bc": 22
   },
@@ -159,13 +159,25 @@
     "equipe": "RC Strasbourg Alsace",
     "court": "Strasbourg",
     "logo": "https://crests.football-data.org/576.png",
-    "j": 12,
+    "j": 13,
     "g": 4,
     "n": 1,
-    "p": 7,
+    "p": 8,
     "pts": 13,
     "bp": 21,
-    "bc": 24
+    "bc": 26
+  },
+  {
+    "equipe": "AJ Auxerre",
+    "court": "Auxerre",
+    "logo": "https://crests.football-data.org/519.png",
+    "j": 13,
+    "g": 3,
+    "n": 3,
+    "p": 7,
+    "pts": 12,
+    "bp": 15,
+    "bc": 28
   },
   {
     "equipe": "ES Troyes AC",
@@ -180,39 +192,27 @@
     "bc": 22
   },
   {
-    "equipe": "AJ Auxerre",
-    "court": "Auxerre",
-    "logo": "https://crests.football-data.org/519.png",
-    "j": 12,
-    "g": 3,
-    "n": 2,
-    "p": 7,
-    "pts": 11,
-    "bp": 14,
-    "bc": 27
-  },
-  {
     "equipe": "Angers SCO",
     "court": "Angers SCO",
     "logo": "https://crests.football-data.org/532.png",
-    "j": 12,
+    "j": 13,
     "g": 2,
     "n": 2,
-    "p": 8,
+    "p": 9,
     "pts": 8,
-    "bp": 11,
-    "bc": 28
+    "bp": 12,
+    "bc": 30
   },
   {
     "equipe": "Le Havre AC",
     "court": "Le Havre",
     "logo": "https://crests.football-data.org/533.png",
-    "j": 12,
-    "g": 0,
+    "j": 13,
+    "g": 1,
     "n": 2,
     "p": 10,
-    "pts": 2,
-    "bp": 11,
+    "pts": 5,
+    "bp": 12,
     "bc": 28
   }
 ]

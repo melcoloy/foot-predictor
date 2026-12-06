@@ -1967,7 +1967,7 @@
   {
     "id": 558507,
     "date": "2026-12-05T14:00:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "AC Monza",
@@ -1982,7 +1982,7 @@
   {
     "id": 558501,
     "date": "2026-12-05T17:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Frosinone Calcio",
@@ -1991,13 +1991,13 @@
     "court_ext": "Inter",
     "logo_dom": "https://crests.football-data.org/470.png",
     "logo_ext": "https://crests.football-data.org/108.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 4,
+    "buts_ext": 4
   },
   {
     "id": 558508,
     "date": "2026-12-05T19:45:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "SSC Napoli",
@@ -2006,13 +2006,13 @@
     "court_ext": "Lecce",
     "logo_dom": "https://crests.football-data.org/113.png",
     "logo_ext": "https://crests.football-data.org/5890.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 1
   },
   {
     "id": 558499,
     "date": "2026-12-06T11:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Genoa CFC",
@@ -2021,13 +2021,13 @@
     "court_ext": "Torino",
     "logo_dom": "https://crests.football-data.org/107.png",
     "logo_ext": "https://crests.football-data.org/586.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 2,
+    "buts_ext": 2
   },
   {
     "id": 558504,
     "date": "2026-12-06T14:00:00Z",
-    "statut": "TIMED",
+    "statut": "IN_PLAY",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "SS Lazio",
@@ -2036,8 +2036,8 @@
     "court_ext": "Atalanta",
     "logo_dom": "https://crests.football-data.org/110.png",
     "logo_ext": "https://crests.football-data.org/102.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 2,
+    "buts_ext": 2
   },
   {
     "id": 558500,

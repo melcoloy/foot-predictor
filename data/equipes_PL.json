@@ -210,7 +210,7 @@
         "poste": "Offence",
         "nationalite": "Brazil",
         "naissance": "2006-05-05",
-        "buts": 3
+        "buts": 4
       },
       {
         "nom": "John McGinn",
@@ -231,6 +231,13 @@
         "poste": "Midfield",
         "nationalite": "Switzerland",
         "naissance": "2005-10-14",
+        "buts": 2
+      },
+      {
+        "nom": "Brian Madjo",
+        "poste": "Offence",
+        "nationalite": "Luxembourg",
+        "naissance": "2009-01-12",
         "buts": 2
       },
       {
@@ -378,13 +385,6 @@
         "poste": "Offence",
         "nationalite": "Senegal",
         "naissance": "2008-01-24",
-        "buts": 0
-      },
-      {
-        "nom": "Brian Madjo",
-        "poste": "Offence",
-        "nationalite": "Luxembourg",
-        "naissance": "2009-01-12",
         "buts": 0
       },
       {
@@ -621,14 +621,14 @@
         "poste": "Offence",
         "nationalite": "France",
         "naissance": "2000-01-12",
-        "buts": 6
+        "buts": 7
       },
       {
         "nom": "Kiernan Dewsbury Hall",
         "poste": "Midfield",
         "nationalite": "England",
         "naissance": "1998-09-06",
-        "buts": 3
+        "buts": 4
       },
       {
         "nom": "James Tarkowski",
@@ -798,13 +798,6 @@
         "buts": 2
       },
       {
-        "nom": "César Palacios",
-        "poste": "Midfield",
-        "nationalite": "Spain",
-        "naissance": "2004-11-11",
-        "buts": 1
-      },
-      {
         "nom": "Gonzalo García",
         "poste": "Offence",
         "nationalite": "Spain",
@@ -935,6 +928,13 @@
         "poste": "Midfield",
         "nationalite": "Northern Ireland",
         "naissance": "2003-11-05",
+        "buts": 0
+      },
+      {
+        "nom": "César Palacios",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "2004-11-11",
         "buts": 0
       },
       {
@@ -1213,7 +1213,7 @@
         "poste": "Offence",
         "nationalite": "Norway",
         "naissance": "2000-07-21",
-        "buts": 11
+        "buts": 12
       },
       {
         "nom": "Rayan Cherki",
@@ -1394,7 +1394,7 @@
         "poste": "Midfield",
         "nationalite": "Portugal",
         "naissance": "1994-09-08",
-        "buts": 4
+        "buts": 5
       },
       {
         "nom": "Bryan Mbeumo",
@@ -1402,6 +1402,13 @@
         "nationalite": "Cameroon",
         "naissance": "1999-08-07",
         "buts": 4
+      },
+      {
+        "nom": "Matheus Cunha",
+        "poste": "Offence",
+        "nationalite": "Brazil",
+        "naissance": "1999-05-27",
+        "buts": 3
       },
       {
         "nom": "Karl Darlow",
@@ -1551,13 +1558,6 @@
         "buts": 0
       },
       {
-        "nom": "Matheus Cunha",
-        "poste": "Offence",
-        "nationalite": "Brazil",
-        "naissance": "1999-05-27",
-        "buts": 0
-      },
-      {
         "nom": "Joshua Zirkzee",
         "poste": "Offence",
         "nationalite": "Netherlands",
@@ -1632,13 +1632,6 @@
         "nationalite": "Sweden",
         "naissance": "2002-04-27",
         "buts": 2
-      },
-      {
-        "nom": "Jacob Ramsey",
-        "poste": "Midfield",
-        "nationalite": "England",
-        "naissance": "2001-05-28",
-        "buts": 1
       },
       {
         "nom": "Yoane Wissa",
@@ -1729,6 +1722,13 @@
         "poste": "Midfield",
         "nationalite": "Brazil",
         "naissance": "1996-08-14",
+        "buts": 0
+      },
+      {
+        "nom": "Jacob Ramsey",
+        "poste": "Midfield",
+        "nationalite": "England",
+        "naissance": "2001-05-28",
         "buts": 0
       },
       {
@@ -2244,7 +2244,7 @@
         "poste": "Offence",
         "nationalite": "Algeria",
         "naissance": "2002-06-01",
-        "buts": 3
+        "buts": 4
       },
       {
         "nom": "Semi Ajayi",
@@ -2474,7 +2474,7 @@
         "poste": "Offence",
         "nationalite": "England",
         "naissance": "1997-03-16",
-        "buts": 6
+        "buts": 7
       },
       {
         "nom": "Noah Okafor",
@@ -2665,6 +2665,13 @@
         "buts": 3
       },
       {
+        "nom": "Florentino",
+        "poste": "Midfield",
+        "nationalite": "Portugal",
+        "naissance": "1999-08-19",
+        "buts": 2
+      },
+      {
         "nom": "Julio Enciso",
         "poste": "Midfield",
         "nationalite": "Paraguay",
@@ -2788,13 +2795,6 @@
         "poste": "Midfield",
         "nationalite": "Serbia",
         "naissance": "1996-08-13",
-        "buts": 0
-      },
-      {
-        "nom": "Florentino",
-        "poste": "Midfield",
-        "nationalite": "Portugal",
-        "naissance": "1999-08-19",
         "buts": 0
       },
       {
@@ -3019,6 +3019,13 @@
         "nationalite": "France",
         "naissance": "2002-01-20",
         "buts": 0
+      },
+      {
+        "nom": "Grady McDonnell",
+        "poste": null,
+        "nationalite": "Ireland",
+        "naissance": "2008-02-17",
+        "buts": 0
       }
     ]
   },
@@ -3034,6 +3041,20 @@
     "entraineur": "Pierre Sage",
     "effectif": [
       {
+        "nom": "Jean-Philippe Mateta",
+        "poste": "Offence",
+        "nationalite": "France",
+        "naissance": "1997-06-28",
+        "buts": 3
+      },
+      {
+        "nom": "Yeremi Pino",
+        "poste": "Offence",
+        "nationalite": "Spain",
+        "naissance": "2002-10-20",
+        "buts": 3
+      },
+      {
         "nom": "Jørgen Strand Larsen",
         "poste": "Offence",
         "nationalite": "Norway",
@@ -3045,20 +3066,6 @@
         "poste": "Defence",
         "nationalite": "England",
         "naissance": "1999-09-01",
-        "buts": 2
-      },
-      {
-        "nom": "Jean-Philippe Mateta",
-        "poste": "Offence",
-        "nationalite": "France",
-        "naissance": "1997-06-28",
-        "buts": 2
-      },
-      {
-        "nom": "Yeremi Pino",
-        "poste": "Offence",
-        "nationalite": "Spain",
-        "naissance": "2002-10-20",
         "buts": 2
       },
       {
@@ -3306,13 +3313,6 @@
         "buts": 2
       },
       {
-        "nom": "Luka Vušković",
-        "poste": "Defence",
-        "nationalite": "Croatia",
-        "naissance": "2007-02-24",
-        "buts": 1
-      },
-      {
         "nom": "Jason Steele",
         "poste": "Goalkeeper",
         "nationalite": "England",
@@ -3387,6 +3387,13 @@
         "poste": "Defence",
         "nationalite": "Portugal",
         "naissance": "2000-03-26",
+        "buts": 0
+      },
+      {
+        "nom": "Luka Vušković",
+        "poste": "Defence",
+        "nationalite": "Croatia",
+        "naissance": "2007-02-24",
         "buts": 0
       },
       {
@@ -3501,6 +3508,13 @@
         "buts": 3
       },
       {
+        "nom": "Thiago",
+        "poste": "Offence",
+        "nationalite": "Brazil",
+        "naissance": "2001-06-26",
+        "buts": 3
+      },
+      {
         "nom": "Kristoffer Ajer",
         "poste": "Defence",
         "nationalite": "Norway",
@@ -3519,13 +3533,6 @@
         "poste": "Offence",
         "nationalite": "England",
         "naissance": "1992-02-27",
-        "buts": 2
-      },
-      {
-        "nom": "Thiago",
-        "poste": "Offence",
-        "nationalite": "Brazil",
-        "naissance": "2001-06-26",
         "buts": 2
       },
       {
@@ -3909,7 +3916,7 @@
         "poste": "Midfield",
         "nationalite": "England",
         "naissance": "2001-06-14",
-        "buts": 3
+        "buts": 4
       },
       {
         "nom": "Brandon Thomas-Asante",

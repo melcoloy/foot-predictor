@@ -544,7 +544,7 @@
         "poste": "Offence",
         "nationalite": "England",
         "naissance": "2001-07-21",
-        "buts": 6
+        "buts": 7
       },
       {
         "nom": "Daniel Namaso",
@@ -798,17 +798,17 @@
     "entraineur": "Davide Ancelotti",
     "effectif": [
       {
-        "nom": "Olivier Giroud",
-        "poste": "Offence",
-        "nationalite": "France",
-        "naissance": "1986-09-30",
-        "buts": 3
-      },
-      {
         "nom": "Ayase Ueda",
         "poste": "Offence",
         "nationalite": "Japan",
         "naissance": "1998-08-28",
+        "buts": 4
+      },
+      {
+        "nom": "Olivier Giroud",
+        "poste": "Offence",
+        "nationalite": "France",
+        "naissance": "1986-09-30",
         "buts": 3
       },
       {
@@ -2223,7 +2223,7 @@
         "poste": "Offence",
         "nationalite": "France",
         "naissance": "2001-07-15",
-        "buts": 4
+        "buts": 5
       },
       {
         "nom": "Prosper Peter",
@@ -3048,6 +3048,13 @@
     "entraineur": "Filipe Luis",
     "effectif": [
       {
+        "nom": "Matthis Abline",
+        "poste": "Offence",
+        "nationalite": "France",
+        "naissance": "2003-03-28",
+        "buts": 4
+      },
+      {
         "nom": "Paris Brunner",
         "poste": "Offence",
         "nationalite": "Germany",
@@ -3066,13 +3073,6 @@
         "poste": "Offence",
         "nationalite": "USA",
         "naissance": "2001-07-03",
-        "buts": 2
-      },
-      {
-        "nom": "Matthis Abline",
-        "poste": "Offence",
-        "nationalite": "France",
-        "naissance": "2003-03-28",
         "buts": 2
       },
       {

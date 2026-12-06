@@ -405,7 +405,7 @@
         "poste": "Offence",
         "nationalite": "Croatia",
         "naissance": "1991-07-22",
-        "buts": 9
+        "buts": 10
       },
       {
         "nom": "Kike Barja",
@@ -767,7 +767,7 @@
         "poste": "Offence",
         "nationalite": "Brazil",
         "naissance": "1996-12-14",
-        "buts": 19
+        "buts": 21
       },
       {
         "nom": "Lamine Yamal",
@@ -791,17 +791,17 @@
         "buts": 3
       },
       {
-        "nom": "Dani Olmo",
-        "poste": "Midfield",
-        "nationalite": "Spain",
-        "naissance": "1998-05-07",
-        "buts": 2
-      },
-      {
         "nom": "Anthony Gordon",
         "poste": "Offence",
         "nationalite": "England",
         "naissance": "2001-02-24",
+        "buts": 3
+      },
+      {
+        "nom": "Dani Olmo",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "1998-05-07",
         "buts": 2
       },
       {
@@ -810,13 +810,6 @@
         "nationalite": "Germany",
         "naissance": "2002-01-18",
         "buts": 2
-      },
-      {
-        "nom": "Pedri",
-        "poste": "Midfield",
-        "nationalite": "Spain",
-        "naissance": "2002-11-25",
-        "buts": 1
       },
       {
         "nom": "Wojciech Szczęsny",
@@ -907,6 +900,13 @@
         "poste": "Midfield",
         "nationalite": "Netherlands",
         "naissance": "1997-05-12",
+        "buts": 0
+      },
+      {
+        "nom": "Pedri",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "2002-11-25",
         "buts": 0
       },
       {
@@ -1631,14 +1631,14 @@
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "1992-10-27",
-        "buts": 3
+        "buts": 4
       },
       {
         "nom": "Jorge de Frutos",
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "1997-02-20",
-        "buts": 3
+        "buts": 4
       },
       {
         "nom": "Andrei Rațiu",
@@ -1843,6 +1843,13 @@
         "buts": 2
       },
       {
+        "nom": "Karl Etta Eyong",
+        "poste": "Offence",
+        "nationalite": "Cameroon",
+        "naissance": "2003-10-14",
+        "buts": 2
+      },
+      {
         "nom": "Jon Olasagasti",
         "poste": "Midfield",
         "nationalite": "Spain",
@@ -1980,13 +1987,6 @@
         "poste": "Offence",
         "nationalite": "Argentina",
         "naissance": "2004-04-03",
-        "buts": 0
-      },
-      {
-        "nom": "Karl Etta Eyong",
-        "poste": "Offence",
-        "nationalite": "Cameroon",
-        "naissance": "2003-10-14",
         "buts": 0
       },
       {
@@ -2223,7 +2223,7 @@
         "poste": "Midfield",
         "nationalite": "Croatia",
         "naissance": "2002-09-08",
-        "buts": 5
+        "buts": 6
       },
       {
         "nom": "Gonçalo Guedes",
@@ -2404,7 +2404,7 @@
         "poste": "Offence",
         "nationalite": "Georgia",
         "naissance": "2000-10-31",
-        "buts": 5
+        "buts": 6
       },
       {
         "nom": "Pape Gueye",
@@ -2412,6 +2412,20 @@
         "nationalite": "Senegal",
         "naissance": "1999-01-24",
         "buts": 3
+      },
+      {
+        "nom": "Carlos Romero",
+        "poste": "Defence",
+        "nationalite": "Spain",
+        "naissance": "2001-10-29",
+        "buts": 2
+      },
+      {
+        "nom": "Ayoze Pérez",
+        "poste": "Offence",
+        "nationalite": "Spain",
+        "naissance": "1993-07-29",
+        "buts": 2
       },
       {
         "nom": "Nicolas Pépé",
@@ -2498,13 +2512,6 @@
         "buts": 0
       },
       {
-        "nom": "Carlos Romero",
-        "poste": "Defence",
-        "nationalite": "Spain",
-        "naissance": "2001-10-29",
-        "buts": 0
-      },
-      {
         "nom": "Santiago Mouriño",
         "poste": "Defence",
         "nationalite": "Uruguay",
@@ -2544,13 +2551,6 @@
         "poste": "Midfield",
         "nationalite": "Spain",
         "naissance": "2008-09-01",
-        "buts": 0
-      },
-      {
-        "nom": "Ayoze Pérez",
-        "poste": "Offence",
-        "nationalite": "Spain",
-        "naissance": "1993-07-29",
         "buts": 0
       },
       {
@@ -2832,13 +2832,6 @@
         "buts": 1
       },
       {
-        "nom": "Pablo Ibáñez Tébar",
-        "poste": "Midfield",
-        "nationalite": "Spain",
-        "naissance": "1998-09-20",
-        "buts": 1
-      },
-      {
         "nom": "Mikel Rodríguez",
         "poste": "Midfield",
         "nationalite": "Spain",
@@ -2934,6 +2927,13 @@
         "poste": "Midfield",
         "nationalite": "Spain",
         "naissance": "2000-07-23",
+        "buts": 0
+      },
+      {
+        "nom": "Pablo Ibáñez Tébar",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "1998-09-20",
         "buts": 0
       },
       {
@@ -3640,13 +3640,6 @@
         "buts": 2
       },
       {
-        "nom": "Zakaria Eddahchouri",
-        "poste": "Offence",
-        "nationalite": "Netherlands",
-        "naissance": "2000-05-11",
-        "buts": 1
-      },
-      {
         "nom": "Luismi Cruz",
         "poste": "Offence",
         "nationalite": "Spain",
@@ -3798,6 +3791,13 @@
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "1996-01-25",
+        "buts": 0
+      },
+      {
+        "nom": "Zakaria Eddahchouri",
+        "poste": "Offence",
+        "nationalite": "Netherlands",
+        "naissance": "2000-05-11",
         "buts": 0
       },
       {

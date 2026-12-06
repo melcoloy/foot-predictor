@@ -3,13 +3,13 @@
     "equipe": "FC Barcelona",
     "court": "Barça",
     "logo": "https://crests.football-data.org/81.png",
-    "j": 15,
-    "g": 14,
+    "j": 16,
+    "g": 15,
     "n": 0,
     "p": 1,
-    "pts": 42,
-    "bp": 58,
-    "bc": 17
+    "pts": 45,
+    "bp": 62,
+    "bc": 18
   },
   {
     "equipe": "Real Madrid CF",
@@ -63,13 +63,25 @@
     "equipe": "Real Sociedad de Fútbol",
     "court": "Real Sociedad",
     "logo": "https://crests.football-data.org/92.png",
-    "j": 15,
+    "j": 16,
     "g": 7,
     "n": 1,
-    "p": 7,
+    "p": 8,
     "pts": 22,
-    "bp": 25,
-    "bc": 31
+    "bp": 26,
+    "bc": 34
+  },
+  {
+    "equipe": "Villarreal CF",
+    "court": "Villarreal",
+    "logo": "https://crests.football-data.org/94.png",
+    "j": 15,
+    "g": 6,
+    "n": 3,
+    "p": 6,
+    "pts": 21,
+    "bp": 24,
+    "bc": 20
   },
   {
     "equipe": "Deportivo Alavés",
@@ -87,13 +99,13 @@
     "equipe": "Real Racing Club de Santander",
     "court": "Santander",
     "logo": "https://crests.football-data.org/5335.png",
-    "j": 14,
+    "j": 15,
     "g": 6,
     "n": 2,
-    "p": 6,
+    "p": 7,
     "pts": 20,
-    "bp": 23,
-    "bc": 33
+    "bp": 24,
+    "bc": 35
   },
   {
     "equipe": "Athletic Club",
@@ -108,16 +120,40 @@
     "bc": 15
   },
   {
-    "equipe": "Villarreal CF",
-    "court": "Villarreal",
-    "logo": "https://crests.football-data.org/94.png",
+    "equipe": "CA Osasuna",
+    "court": "Osasuna",
+    "logo": "https://crests.football-data.org/79.png",
+    "j": 15,
+    "g": 5,
+    "n": 4,
+    "p": 6,
+    "pts": 19,
+    "bp": 16,
+    "bc": 24
+  },
+  {
+    "equipe": "RC Deportivo La Coruña",
+    "court": "Deportivo",
+    "logo": "https://crests.football-data.org/560.png",
+    "j": 15,
+    "g": 4,
+    "n": 6,
+    "p": 5,
+    "pts": 18,
+    "bp": 19,
+    "bc": 23
+  },
+  {
+    "equipe": "Rayo Vallecano de Madrid",
+    "court": "Rayo Vallecano",
+    "logo": "https://crests.football-data.org/87.png",
     "j": 14,
     "g": 5,
     "n": 3,
     "p": 6,
     "pts": 18,
-    "bp": 21,
-    "bc": 19
+    "bp": 18,
+    "bc": 23
   },
   {
     "equipe": "RCD Espanyol de Barcelona",
@@ -132,52 +168,16 @@
     "bc": 16
   },
   {
-    "equipe": "CA Osasuna",
-    "court": "Osasuna",
-    "logo": "https://crests.football-data.org/79.png",
-    "j": 14,
-    "g": 4,
-    "n": 4,
-    "p": 6,
-    "pts": 16,
-    "bp": 14,
-    "bc": 24
-  },
-  {
-    "equipe": "RC Deportivo La Coruña",
-    "court": "Deportivo",
-    "logo": "https://crests.football-data.org/560.png",
-    "j": 14,
-    "g": 3,
-    "n": 6,
-    "p": 5,
-    "pts": 15,
-    "bp": 17,
-    "bc": 22
-  },
-  {
-    "equipe": "Rayo Vallecano de Madrid",
-    "court": "Rayo Vallecano",
-    "logo": "https://crests.football-data.org/87.png",
-    "j": 13,
-    "g": 4,
-    "n": 3,
-    "p": 6,
-    "pts": 15,
-    "bp": 16,
-    "bc": 22
-  },
-  {
     "equipe": "RC Celta de Vigo",
     "court": "Celta",
     "logo": "https://crests.football-data.org/558.png",
-    "j": 14,
+    "j": 15,
     "g": 2,
     "n": 7,
-    "p": 5,
+    "p": 6,
     "pts": 13,
-    "bp": 12,
-    "bc": 14
+    "bp": 13,
+    "bc": 18
   },
   {
     "equipe": "Valencia CF",
@@ -207,25 +207,25 @@
     "equipe": "Levante UD",
     "court": "Levante",
     "logo": "https://crests.football-data.org/88.png",
-    "j": 14,
+    "j": 15,
     "g": 2,
     "n": 6,
-    "p": 6,
+    "p": 7,
     "pts": 12,
-    "bp": 18,
-    "bc": 25
+    "bp": 19,
+    "bc": 27
   },
   {
     "equipe": "Elche CF",
     "court": "Elche",
     "logo": "https://crests.football-data.org/285.png",
-    "j": 14,
+    "j": 15,
     "g": 2,
     "n": 5,
-    "p": 7,
+    "p": 8,
     "pts": 11,
     "bp": 17,
-    "bc": 24
+    "bc": 26
   },
   {
     "equipe": "Málaga CF",

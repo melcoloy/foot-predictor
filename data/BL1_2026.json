@@ -1502,7 +1502,7 @@
   {
     "id": 565875,
     "date": "2026-12-05T14:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 12,
     "phase": "REGULAR_SEASON",
     "dom": "1. FC Union Berlin",
@@ -1511,13 +1511,13 @@
     "court_ext": "HSV",
     "logo_dom": "https://crests.football-data.org/28.png",
     "logo_ext": "https://crests.football-data.org/7.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 2
   },
   {
     "id": 565877,
     "date": "2026-12-05T14:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 12,
     "phase": "REGULAR_SEASON",
     "dom": "Bayer 04 Leverkusen",
@@ -1526,13 +1526,13 @@
     "court_ext": "M'gladbach",
     "logo_dom": "https://crests.football-data.org/3.png",
     "logo_ext": "https://crests.football-data.org/18.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 3,
+    "buts_ext": 1
   },
   {
     "id": 565879,
     "date": "2026-12-05T14:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 12,
     "phase": "REGULAR_SEASON",
     "dom": "RB Leipzig",
@@ -1541,13 +1541,13 @@
     "court_ext": "Mainz",
     "logo_dom": "https://crests.football-data.org/721.png",
     "logo_ext": "https://crests.football-data.org/15.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 3
   },
   {
     "id": 565881,
     "date": "2026-12-05T14:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 12,
     "phase": "REGULAR_SEASON",
     "dom": "SC Freiburg",
@@ -1556,13 +1556,13 @@
     "court_ext": "Hoffenheim",
     "logo_dom": "https://crests.football-data.org/17.png",
     "logo_ext": "https://crests.football-data.org/2.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 1
   },
   {
     "id": 565883,
     "date": "2026-12-05T14:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 12,
     "phase": "REGULAR_SEASON",
     "dom": "FC Augsburg",
@@ -1571,13 +1571,13 @@
     "court_ext": "1. FC Köln",
     "logo_dom": "https://crests.football-data.org/16.png",
     "logo_ext": "https://crests.football-data.org/1.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 2,
+    "buts_ext": 0
   },
   {
     "id": 565878,
     "date": "2026-12-05T17:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 12,
     "phase": "REGULAR_SEASON",
     "dom": "Eintracht Frankfurt",
@@ -1586,13 +1586,13 @@
     "court_ext": "Bremen",
     "logo_dom": "https://crests.football-data.org/19.png",
     "logo_ext": "https://crests.football-data.org/12.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 2,
+    "buts_ext": 1
   },
   {
     "id": 565876,
     "date": "2026-12-06T14:30:00Z",
-    "statut": "TIMED",
+    "statut": "IN_PLAY",
     "journee": 12,
     "phase": "REGULAR_SEASON",
     "dom": "FC Schalke 04",
@@ -1601,13 +1601,13 @@
     "court_ext": "Dortmund",
     "logo_dom": "https://crests.football-data.org/6.png",
     "logo_ext": "https://crests.football-data.org/4.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 1
   },
   {
     "id": 565880,
     "date": "2026-12-06T16:30:00Z",
-    "statut": "TIMED",
+    "statut": "SCHEDULED",
     "journee": 12,
     "phase": "REGULAR_SEASON",
     "dom": "SV 07 Elversberg",

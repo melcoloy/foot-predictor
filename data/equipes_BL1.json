@@ -454,7 +454,7 @@
         "poste": "Offence",
         "nationalite": "Czech Republic",
         "naissance": "1996-01-24",
-        "buts": 10
+        "buts": 13
       },
       {
         "nom": "Ibrahim Maza",
@@ -677,7 +677,7 @@
         "poste": "Offence",
         "nationalite": "Guinea",
         "naissance": "1996-03-12",
-        "buts": 3
+        "buts": 4
       },
       {
         "nom": "Fábio Silva",
@@ -1279,6 +1279,13 @@
         "buts": 3
       },
       {
+        "nom": "Nicolás Capaldo",
+        "poste": "Defence",
+        "nationalite": "Argentina",
+        "naissance": "1997-09-14",
+        "buts": 2
+      },
+      {
         "nom": "Yussuf Poulsen",
         "poste": "Offence",
         "nationalite": "Denmark",
@@ -1291,13 +1298,6 @@
         "nationalite": "Nigeria",
         "naissance": "1999-05-25",
         "buts": 2
-      },
-      {
-        "nom": "Nicolás Capaldo",
-        "poste": "Defence",
-        "nationalite": "Argentina",
-        "naissance": "1997-09-14",
-        "buts": 1
       },
       {
         "nom": "Daniel Fernandes",
@@ -1983,13 +1983,6 @@
         "buts": 1
       },
       {
-        "nom": "Eric Martel",
-        "poste": "Midfield",
-        "nationalite": "Germany",
-        "naissance": "2002-04-29",
-        "buts": 1
-      },
-      {
         "nom": "Robin Zentner",
         "poste": "Goalkeeper",
         "nationalite": "Germany",
@@ -2109,6 +2102,13 @@
         "buts": 0
       },
       {
+        "nom": "Eric Martel",
+        "poste": "Midfield",
+        "nationalite": "Germany",
+        "naissance": "2002-04-29",
+        "buts": 0
+      },
+      {
         "nom": "Hyun-seok Hong",
         "poste": "Midfield",
         "nationalite": "South Korea",
@@ -2175,6 +2175,13 @@
         "poste": "Midfield",
         "nationalite": "Germany",
         "naissance": "2004-01-17",
+        "buts": 2
+      },
+      {
+        "nom": "Mert Kömür",
+        "poste": "Midfield",
+        "nationalite": "Germany",
+        "naissance": "2005-07-17",
         "buts": 2
       },
       {
@@ -2301,13 +2308,6 @@
         "poste": "Midfield",
         "nationalite": "Germany",
         "naissance": "2002-02-07",
-        "buts": 0
-      },
-      {
-        "nom": "Mert Kömür",
-        "poste": "Midfield",
-        "nationalite": "Germany",
-        "naissance": "2005-07-17",
         "buts": 0
       },
       {
@@ -2610,13 +2610,6 @@
         "buts": 1
       },
       {
-        "nom": "Isac Lidberg",
-        "poste": "Offence",
-        "nationalite": "Sweden",
-        "naissance": "1998-09-08",
-        "buts": 1
-      },
-      {
         "nom": "Tobias Sippel",
         "poste": "Goalkeeper",
         "nationalite": "Germany",
@@ -2761,6 +2754,13 @@
         "poste": "Offence",
         "nationalite": "Germany",
         "naissance": "1995-08-31",
+        "buts": 0
+      },
+      {
+        "nom": "Isac Lidberg",
+        "poste": "Offence",
+        "nationalite": "Sweden",
+        "naissance": "1998-09-08",
         "buts": 0
       },
       {
