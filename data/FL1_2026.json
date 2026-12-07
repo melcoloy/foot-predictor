@@ -1712,7 +1712,7 @@
   {
     "id": 559603,
     "date": "2026-12-06T14:00:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 13,
     "phase": "REGULAR_SEASON",
     "dom": "ES Troyes AC",
@@ -1721,13 +1721,13 @@
     "court_ext": "Olympique Lyon",
     "logo_dom": "https://crests.football-data.org/531.png",
     "logo_ext": "https://crests.football-data.org/523.png",
-    "buts_dom": 0,
+    "buts_dom": 1,
     "buts_ext": 2
   },
   {
     "id": 559608,
     "date": "2026-12-06T16:15:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 13,
     "phase": "REGULAR_SEASON",
     "dom": "Stade Rennais FC 1901",
@@ -1736,13 +1736,13 @@
     "court_ext": "Brest",
     "logo_dom": "https://crests.football-data.org/529.png",
     "logo_ext": "https://crests.football-data.org/512.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 4,
+    "buts_ext": 3
   },
   {
     "id": 559607,
     "date": "2026-12-06T19:45:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 13,
     "phase": "REGULAR_SEASON",
     "dom": "Olympique de Marseille",
@@ -1751,8 +1751,8 @@
     "court_ext": "Nice",
     "logo_dom": "https://crests.football-data.org/516.png",
     "logo_ext": "https://crests.football-data.org/522.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 0
   },
   {
     "id": 559602,

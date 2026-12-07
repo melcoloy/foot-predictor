@@ -2207,7 +2207,7 @@
   {
     "id": 564775,
     "date": "2026-12-06T15:15:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 15,
     "phase": "REGULAR_SEASON",
     "dom": "Athletic Club",
@@ -2216,13 +2216,13 @@
     "court_ext": "Real Madrid",
     "logo_dom": "https://crests.football-data.org/77.png",
     "logo_ext": "https://crests.football-data.org/86.png",
-    "buts_dom": 0,
-    "buts_ext": 0
+    "buts_dom": 1,
+    "buts_ext": 1
   },
   {
     "id": 564774,
     "date": "2026-12-06T17:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 15,
     "phase": "REGULAR_SEASON",
     "dom": "Getafe CF",
@@ -2231,13 +2231,13 @@
     "court_ext": "Valencia",
     "logo_dom": "https://crests.football-data.org/82.png",
     "logo_ext": "https://crests.football-data.org/95.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 3
   },
   {
     "id": 564771,
     "date": "2026-12-06T20:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 15,
     "phase": "REGULAR_SEASON",
     "dom": "Club Atlético de Madrid",
@@ -2246,8 +2246,8 @@
     "court_ext": "Real Betis",
     "logo_dom": "https://crests.football-data.org/78.png",
     "logo_ext": "https://crests.football-data.org/90.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 5,
+    "buts_ext": 6
   },
   {
     "id": 564769,

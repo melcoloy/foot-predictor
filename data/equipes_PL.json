@@ -32,6 +32,13 @@
         "buts": 3
       },
       {
+        "nom": "Gabriel Magalhães",
+        "poste": "Defence",
+        "nationalite": "Brazil",
+        "naissance": "1997-12-19",
+        "buts": 2
+      },
+      {
         "nom": "Bruno Guimarães",
         "poste": "Midfield",
         "nationalite": "Brazil",
@@ -85,13 +92,6 @@
         "poste": "Defence",
         "nationalite": "England",
         "naissance": "1997-10-23",
-        "buts": 0
-      },
-      {
-        "nom": "Gabriel Magalhães",
-        "poste": "Defence",
-        "nationalite": "Brazil",
-        "naissance": "1997-12-19",
         "buts": 0
       },
       {
@@ -2693,13 +2693,6 @@
         "buts": 2
       },
       {
-        "nom": "Chuba Akpom",
-        "poste": "Offence",
-        "nationalite": "England",
-        "naissance": "1995-10-09",
-        "buts": 1
-      },
-      {
         "nom": "David Button",
         "poste": "Goalkeeper",
         "nationalite": "England",
@@ -2809,6 +2802,13 @@
         "poste": "Midfield",
         "nationalite": "Albania",
         "naissance": "2001-01-09",
+        "buts": 0
+      },
+      {
+        "nom": "Chuba Akpom",
+        "poste": "Offence",
+        "nationalite": "England",
+        "naissance": "1995-10-09",
         "buts": 0
       },
       {

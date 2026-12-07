@@ -3,13 +3,13 @@
     "equipe": "SS Lazio",
     "court": "Lazio",
     "logo": "https://crests.football-data.org/110.png",
-    "j": 13,
+    "j": 14,
     "g": 11,
-    "n": 2,
+    "n": 3,
     "p": 0,
-    "pts": 35,
-    "bp": 30,
-    "bc": 10
+    "pts": 36,
+    "bp": 32,
+    "bc": 12
   },
   {
     "equipe": "AS Roma",
@@ -39,12 +39,12 @@
     "equipe": "AC Milan",
     "court": "Milan",
     "logo": "https://crests.football-data.org/98.png",
-    "j": 13,
-    "g": 9,
+    "j": 14,
+    "g": 10,
     "n": 3,
     "p": 1,
-    "pts": 30,
-    "bp": 29,
+    "pts": 33,
+    "bp": 30,
     "bc": 14
   },
   {
@@ -72,6 +72,18 @@
     "bc": 24
   },
   {
+    "equipe": "Juventus FC",
+    "court": "Juventus",
+    "logo": "https://crests.football-data.org/109.png",
+    "j": 14,
+    "g": 7,
+    "n": 3,
+    "p": 4,
+    "pts": 24,
+    "bp": 23,
+    "bc": 15
+  },
+  {
     "equipe": "Bologna FC 1909",
     "court": "Bologna",
     "logo": "https://crests.football-data.org/103.png",
@@ -81,18 +93,6 @@
     "p": 4,
     "pts": 22,
     "bp": 18,
-    "bc": 15
-  },
-  {
-    "equipe": "Juventus FC",
-    "court": "Juventus",
-    "logo": "https://crests.football-data.org/109.png",
-    "j": 13,
-    "g": 6,
-    "n": 3,
-    "p": 4,
-    "pts": 21,
-    "bp": 19,
     "bc": 15
   },
   {
@@ -111,13 +111,13 @@
     "equipe": "Atalanta BC",
     "court": "Atalanta",
     "logo": "https://crests.football-data.org/102.png",
-    "j": 13,
+    "j": 14,
     "g": 5,
-    "n": 3,
+    "n": 4,
     "p": 5,
-    "pts": 18,
-    "bp": 23,
-    "bc": 25
+    "pts": 19,
+    "bp": 25,
+    "bc": 27
   },
   {
     "equipe": "Genoa CFC",
@@ -192,18 +192,6 @@
     "bc": 29
   },
   {
-    "equipe": "Udinese Calcio",
-    "court": "Udinese",
-    "logo": "https://crests.football-data.org/115.png",
-    "j": 13,
-    "g": 2,
-    "n": 3,
-    "p": 8,
-    "pts": 9,
-    "bp": 14,
-    "bc": 26
-  },
-  {
     "equipe": "US Sassuolo Calcio",
     "court": "Sassuolo",
     "logo": "https://crests.football-data.org/471.png",
@@ -216,16 +204,28 @@
     "bc": 31
   },
   {
+    "equipe": "Udinese Calcio",
+    "court": "Udinese",
+    "logo": "https://crests.football-data.org/115.png",
+    "j": 14,
+    "g": 2,
+    "n": 3,
+    "p": 9,
+    "pts": 9,
+    "bp": 14,
+    "bc": 30
+  },
+  {
     "equipe": "Parma Calcio 1913",
     "court": "Parma",
     "logo": "https://crests.football-data.org/112.png",
-    "j": 13,
+    "j": 14,
     "g": 2,
     "n": 2,
-    "p": 9,
+    "p": 10,
     "pts": 8,
     "bp": 10,
-    "bc": 25
+    "bc": 26
   },
   {
     "equipe": "Venezia FC",

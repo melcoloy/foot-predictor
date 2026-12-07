@@ -1592,7 +1592,7 @@
   {
     "id": 565876,
     "date": "2026-12-06T14:30:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 12,
     "phase": "REGULAR_SEASON",
     "dom": "FC Schalke 04",
@@ -1607,7 +1607,7 @@
   {
     "id": 565880,
     "date": "2026-12-06T16:30:00Z",
-    "statut": "SCHEDULED",
+    "statut": "FINISHED",
     "journee": 12,
     "phase": "REGULAR_SEASON",
     "dom": "SV 07 Elversberg",
@@ -1616,8 +1616,8 @@
     "court_ext": "Stuttgart",
     "logo_dom": "https://crests.football-data.org/719.png",
     "logo_ext": "https://crests.football-data.org/10.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 5,
+    "buts_ext": 2
   },
   {
     "id": 565888,

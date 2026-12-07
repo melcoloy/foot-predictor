@@ -12,6 +12,18 @@
     "bc": 12
   },
   {
+    "equipe": "Olympique de Marseille",
+    "court": "Marseille",
+    "logo": "https://crests.football-data.org/516.png",
+    "j": 13,
+    "g": 8,
+    "n": 0,
+    "p": 5,
+    "pts": 24,
+    "bp": 27,
+    "bc": 17
+  },
+  {
     "equipe": "Paris FC",
     "court": "Paris FC",
     "logo": "https://crests.football-data.org/1045.png",
@@ -22,6 +34,18 @@
     "pts": 24,
     "bp": 21,
     "bc": 11
+  },
+  {
+    "equipe": "Olympique Lyonnais",
+    "court": "Olympique Lyon",
+    "logo": "https://crests.football-data.org/523.png",
+    "j": 13,
+    "g": 7,
+    "n": 2,
+    "p": 4,
+    "pts": 23,
+    "bp": 19,
+    "bc": 13
   },
   {
     "equipe": "AS Monaco FC",
@@ -48,52 +72,40 @@
     "bc": 11
   },
   {
-    "equipe": "Olympique de Marseille",
-    "court": "Marseille",
-    "logo": "https://crests.football-data.org/516.png",
-    "j": 12,
-    "g": 7,
-    "n": 0,
-    "p": 5,
-    "pts": 21,
-    "bp": 26,
-    "bc": 17
-  },
-  {
     "equipe": "Stade Brestois 29",
     "court": "Brest",
     "logo": "https://crests.football-data.org/512.png",
-    "j": 12,
+    "j": 13,
     "g": 6,
     "n": 3,
-    "p": 3,
+    "p": 4,
     "pts": 21,
-    "bp": 20,
-    "bc": 12
+    "bp": 23,
+    "bc": 16
   },
   {
     "equipe": "OGC Nice",
     "court": "Nice",
     "logo": "https://crests.football-data.org/522.png",
-    "j": 12,
+    "j": 13,
     "g": 6,
     "n": 2,
-    "p": 4,
+    "p": 5,
     "pts": 20,
     "bp": 21,
-    "bc": 16
+    "bc": 17
   },
   {
-    "equipe": "Olympique Lyonnais",
-    "court": "Olympique Lyon",
-    "logo": "https://crests.football-data.org/523.png",
-    "j": 12,
+    "equipe": "Stade Rennais FC 1901",
+    "court": "Stade Rennais",
+    "logo": "https://crests.football-data.org/529.png",
+    "j": 13,
     "g": 6,
     "n": 2,
-    "p": 4,
+    "p": 5,
     "pts": 20,
-    "bp": 17,
-    "bc": 12
+    "bp": 28,
+    "bc": 28
   },
   {
     "equipe": "FC Lorient",
@@ -130,18 +142,6 @@
     "pts": 17,
     "bp": 19,
     "bc": 19
-  },
-  {
-    "equipe": "Stade Rennais FC 1901",
-    "court": "Stade Rennais",
-    "logo": "https://crests.football-data.org/529.png",
-    "j": 12,
-    "g": 5,
-    "n": 2,
-    "p": 5,
-    "pts": 17,
-    "bp": 24,
-    "bc": 25
   },
   {
     "equipe": "Le Mans FC",
@@ -183,13 +183,13 @@
     "equipe": "ES Troyes AC",
     "court": "Troyes",
     "logo": "https://crests.football-data.org/531.png",
-    "j": 12,
+    "j": 13,
     "g": 3,
     "n": 2,
-    "p": 7,
+    "p": 8,
     "pts": 11,
-    "bp": 11,
-    "bc": 22
+    "bp": 12,
+    "bc": 24
   },
   {
     "equipe": "Angers SCO",

@@ -46,6 +46,13 @@
         "buts": 3
       },
       {
+        "nom": "Ardon Jasari",
+        "poste": "Midfield",
+        "nationalite": "Switzerland",
+        "naissance": "2002-07-30",
+        "buts": 2
+      },
+      {
         "nom": "Pietro Terracciano",
         "poste": "Goalkeeper",
         "nationalite": "Italy",
@@ -148,13 +155,6 @@
         "poste": "Midfield",
         "nationalite": "Belgium",
         "naissance": "1999-06-27",
-        "buts": 0
-      },
-      {
-        "nom": "Ardon Jasari",
-        "poste": "Midfield",
-        "nationalite": "Switzerland",
-        "naissance": "2002-07-30",
         "buts": 0
       },
       {
@@ -673,13 +673,6 @@
         "buts": 2
       },
       {
-        "nom": "Giacomo Raspadori",
-        "poste": "Offence",
-        "nationalite": "Italy",
-        "naissance": "2000-02-18",
-        "buts": 1
-      },
-      {
         "nom": "Marco Sportiello",
         "poste": "Goalkeeper",
         "nationalite": "Italy",
@@ -796,6 +789,13 @@
         "poste": "Offence",
         "nationalite": "Italy",
         "naissance": "1999-01-01",
+        "buts": 0
+      },
+      {
+        "nom": "Giacomo Raspadori",
+        "poste": "Offence",
+        "nationalite": "Italy",
+        "naissance": "2000-02-18",
         "buts": 0
       },
       {
@@ -1648,10 +1648,24 @@
         "buts": 3
       },
       {
+        "nom": "Nick Woltemade",
+        "poste": "Offence",
+        "nationalite": "Germany",
+        "naissance": "2002-02-14",
+        "buts": 3
+      },
+      {
         "nom": "Teun Koopmeiners",
         "poste": "Midfield",
         "nationalite": "Netherlands",
         "naissance": "1998-02-28",
+        "buts": 2
+      },
+      {
+        "nom": "Jérémie Boga",
+        "poste": "Offence",
+        "nationalite": "Ivory Coast",
+        "naissance": "1997-01-03",
         "buts": 2
       },
       {
@@ -1669,10 +1683,10 @@
         "buts": 2
       },
       {
-        "nom": "Nick Woltemade",
+        "nom": "Kerim Alajbegović",
         "poste": "Offence",
-        "nationalite": "Germany",
-        "naissance": "2002-02-14",
+        "nationalite": "Bosnia-Herzegovina",
+        "naissance": "2007-09-21",
         "buts": 2
       },
       {
@@ -1795,13 +1809,6 @@
         "buts": 0
       },
       {
-        "nom": "Jérémie Boga",
-        "poste": "Offence",
-        "nationalite": "Ivory Coast",
-        "naissance": "1997-01-03",
-        "buts": 0
-      },
-      {
         "nom": "Nicolás González",
         "poste": "Offence",
         "nationalite": "Argentina",
@@ -1827,13 +1834,6 @@
         "poste": "Offence",
         "nationalite": "Italy",
         "naissance": "2006-11-11",
-        "buts": 0
-      },
-      {
-        "nom": "Kerim Alajbegović",
-        "poste": "Offence",
-        "nationalite": "Bosnia-Herzegovina",
-        "naissance": "2007-09-21",
         "buts": 0
       }
     ]
@@ -2547,13 +2547,6 @@
         "buts": 2
       },
       {
-        "nom": "Jakub Piotrowski",
-        "poste": "Midfield",
-        "nationalite": "Poland",
-        "naissance": "1997-10-04",
-        "buts": 1
-      },
-      {
         "nom": "Daniele Padelli",
         "poste": "Goalkeeper",
         "nationalite": "Italy",
@@ -2656,6 +2649,13 @@
         "poste": "Midfield",
         "nationalite": "Sweden",
         "naissance": "1995-06-21",
+        "buts": 0
+      },
+      {
+        "nom": "Jakub Piotrowski",
+        "poste": "Midfield",
+        "nationalite": "Poland",
+        "naissance": "1997-10-04",
         "buts": 0
       },
       {
@@ -3293,6 +3293,13 @@
         "buts": 2
       },
       {
+        "nom": "Kieron Bowie",
+        "poste": "Offence",
+        "nationalite": "Scotland",
+        "naissance": "2002-09-21",
+        "buts": 2
+      },
+      {
         "nom": "Sebastiano Esposito",
         "poste": "Offence",
         "nationalite": "Italy",
@@ -3468,13 +3475,6 @@
         "buts": 0
       },
       {
-        "nom": "Kieron Bowie",
-        "poste": "Offence",
-        "nationalite": "Scotland",
-        "naissance": "2002-09-21",
-        "buts": 0
-      },
-      {
         "nom": "Benjamín Domínguez",
         "poste": "Offence",
         "nationalite": "Argentina",
@@ -3521,13 +3521,6 @@
         "nationalite": "Croatia",
         "naissance": "1999-12-04",
         "buts": 2
-      },
-      {
-        "nom": "Pietro Comuzzo",
-        "poste": "Defence",
-        "nationalite": "Italy",
-        "naissance": "2005-02-20",
-        "buts": 1
       },
       {
         "nom": "Lucas Perri",
@@ -3604,6 +3597,13 @@
         "poste": "Defence",
         "nationalite": "Algeria",
         "naissance": "2002-06-07",
+        "buts": 0
+      },
+      {
+        "nom": "Pietro Comuzzo",
+        "poste": "Defence",
+        "nationalite": "Italy",
+        "naissance": "2005-02-20",
         "buts": 0
       },
       {

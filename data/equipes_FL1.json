@@ -196,7 +196,7 @@
         "poste": "Offence",
         "nationalite": "France",
         "naissance": "1994-02-25",
-        "buts": 5
+        "buts": 6
       },
       {
         "nom": "Kamory Doumbia",
@@ -394,18 +394,18 @@
         "buts": 3
       },
       {
+        "nom": "Pierre Emile Højbjerg",
+        "poste": "Midfield",
+        "nationalite": "Denmark",
+        "naissance": "1995-08-05",
+        "buts": 2
+      },
+      {
         "nom": "Keyliane Abdallah",
         "poste": "Offence",
         "nationalite": "France",
         "naissance": "2006-04-05",
         "buts": 2
-      },
-      {
-        "nom": "Pierre Emile Højbjerg",
-        "poste": "Midfield",
-        "nationalite": "Denmark",
-        "naissance": "1995-08-05",
-        "buts": 1
       },
       {
         "nom": "Jeffrey De Lange",
@@ -1826,7 +1826,7 @@
         "poste": "Offence",
         "nationalite": "France",
         "naissance": "2000-04-18",
-        "buts": 9
+        "buts": 11
       },
       {
         "nom": "Boulaye Dia",
@@ -2017,6 +2017,13 @@
         "buts": 3
       },
       {
+        "nom": "Lucas Maronnier",
+        "poste": "Defence",
+        "nationalite": "France",
+        "naissance": "2000-03-09",
+        "buts": 2
+      },
+      {
         "nom": "Mouhamed Diop",
         "poste": "Midfield",
         "nationalite": "Senegal",
@@ -2029,13 +2036,6 @@
         "nationalite": "France",
         "naissance": "1993-03-14",
         "buts": 2
-      },
-      {
-        "nom": "Lucas Maronnier",
-        "poste": "Defence",
-        "nationalite": "France",
-        "naissance": "2000-03-09",
-        "buts": 1
       },
       {
         "nom": "Jérémy Le Douaron",

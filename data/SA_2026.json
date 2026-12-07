@@ -2027,7 +2027,7 @@
   {
     "id": 558504,
     "date": "2026-12-06T14:00:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "SS Lazio",
@@ -2042,7 +2042,7 @@
   {
     "id": 558500,
     "date": "2026-12-06T17:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Juventus FC",
@@ -2051,13 +2051,13 @@
     "court_ext": "Udinese",
     "logo_dom": "https://crests.football-data.org/109.png",
     "logo_ext": "https://crests.football-data.org/115.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 4,
+    "buts_ext": 0
   },
   {
     "id": 558505,
     "date": "2026-12-06T19:45:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "AC Milan",
@@ -2066,13 +2066,13 @@
     "court_ext": "Parma",
     "logo_dom": "https://crests.football-data.org/98.png",
     "logo_ext": "https://crests.football-data.org/112.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 0
   },
   {
     "id": 558506,
     "date": "2026-12-07T17:30:00Z",
-    "statut": "TIMED",
+    "statut": "IN_PLAY",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Venezia FC",
@@ -2081,8 +2081,8 @@
     "court_ext": "Sassuolo",
     "logo_dom": "https://crests.football-data.org/454.png",
     "logo_ext": "https://crests.football-data.org/471.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 1
   },
   {
     "id": 558503,

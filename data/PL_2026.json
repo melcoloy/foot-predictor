@@ -2057,7 +2057,7 @@
   {
     "id": 560675,
     "date": "2026-12-06T14:00:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Newcastle United FC",
@@ -2072,7 +2072,7 @@
   {
     "id": 560681,
     "date": "2026-12-06T14:00:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Everton FC",
@@ -2081,13 +2081,13 @@
     "court_ext": "Fulham",
     "logo_dom": "https://crests.football-data.org/62.png",
     "logo_ext": "https://crests.football-data.org/63.png",
-    "buts_dom": 1,
-    "buts_ext": 1
+    "buts_dom": 2,
+    "buts_ext": 2
   },
   {
     "id": 560672,
     "date": "2026-12-06T16:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Tottenham Hotspur FC",
@@ -2096,8 +2096,8 @@
     "court_ext": "Arsenal",
     "logo_dom": "https://crests.football-data.org/73.png",
     "logo_ext": "https://crests.football-data.org/57.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 1
   },
   {
     "id": 560686,

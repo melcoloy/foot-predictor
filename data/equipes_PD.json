@@ -217,21 +217,21 @@
         "poste": "Defence",
         "nationalite": "Spain",
         "naissance": "1995-09-20",
-        "buts": 6
+        "buts": 7
       },
       {
         "nom": "Jonathan David",
         "poste": "Offence",
         "nationalite": "Canada",
         "naissance": "2000-01-14",
-        "buts": 4
+        "buts": 5
       },
       {
         "nom": "Giuliano Simeone",
         "poste": "Offence",
         "nationalite": "Argentina",
         "naissance": "2002-12-18",
-        "buts": 4
+        "buts": 5
       },
       {
         "nom": "Kang-in Lee",
@@ -241,18 +241,18 @@
         "buts": 3
       },
       {
+        "nom": "Marc Pubill",
+        "poste": "Defence",
+        "nationalite": "Spain",
+        "naissance": "2003-06-20",
+        "buts": 2
+      },
+      {
         "nom": "Julián Álvarez",
         "poste": "Offence",
         "nationalite": "Argentina",
         "naissance": "2000-01-31",
         "buts": 2
-      },
-      {
-        "nom": "Marc Pubill",
-        "poste": "Defence",
-        "nationalite": "Spain",
-        "naissance": "2003-06-20",
-        "buts": 1
       },
       {
         "nom": "Ademola Lookman",
@@ -1641,13 +1641,6 @@
         "buts": 4
       },
       {
-        "nom": "Andrei Rațiu",
-        "poste": "Defence",
-        "nationalite": "Romania",
-        "naissance": "1998-06-20",
-        "buts": 1
-      },
-      {
         "nom": "Emil Audero",
         "poste": "Goalkeeper",
         "nationalite": "Indonesia",
@@ -1715,6 +1708,13 @@
         "poste": "Defence",
         "nationalite": "Spain",
         "naissance": "1998-05-13",
+        "buts": 0
+      },
+      {
+        "nom": "Andrei Rațiu",
+        "poste": "Defence",
+        "nationalite": "Romania",
+        "naissance": "1998-06-20",
         "buts": 0
       },
       {
@@ -2031,10 +2031,31 @@
     "entraineur": "Manuel Pellegrini",
     "effectif": [
       {
+        "nom": "Abdessamad Ezzalzouli",
+        "poste": "Offence",
+        "nationalite": "Morocco",
+        "naissance": "2001-12-17",
+        "buts": 5
+      },
+      {
         "nom": "Bartra",
         "poste": "Defence",
         "nationalite": "Spain",
         "naissance": "1991-01-15",
+        "buts": 3
+      },
+      {
+        "nom": "Isco",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "1992-04-21",
+        "buts": 3
+      },
+      {
+        "nom": "Cucho Hernández",
+        "poste": "Offence",
+        "nationalite": "Colombia",
+        "naissance": "1999-04-20",
         "buts": 3
       },
       {
@@ -2045,32 +2066,11 @@
         "buts": 3
       },
       {
-        "nom": "Abdessamad Ezzalzouli",
-        "poste": "Offence",
-        "nationalite": "Morocco",
-        "naissance": "2001-12-17",
-        "buts": 3
-      },
-      {
-        "nom": "Isco",
-        "poste": "Midfield",
-        "nationalite": "Spain",
-        "naissance": "1992-04-21",
-        "buts": 2
-      },
-      {
-        "nom": "Cucho Hernández",
-        "poste": "Offence",
-        "nationalite": "Colombia",
-        "naissance": "1999-04-20",
-        "buts": 2
-      },
-      {
         "nom": "Troy Parrott",
         "poste": "Offence",
         "nationalite": "Ireland",
         "naissance": "2002-02-04",
-        "buts": 1
+        "buts": 2
       },
       {
         "nom": "Álvaro Vallés Rosa",
@@ -2588,10 +2588,24 @@
     "entraineur": "Carlos Corberán",
     "effectif": [
       {
+        "nom": "Pepelu",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "1998-08-11",
+        "buts": 2
+      },
+      {
         "nom": "Umar Sadiq",
         "poste": "Offence",
         "nationalite": "Nigeria",
         "naissance": "1997-02-02",
+        "buts": 2
+      },
+      {
+        "nom": "Arnaut Danjuma",
+        "poste": "Offence",
+        "nationalite": "Netherlands",
+        "naissance": "1997-01-31",
         "buts": 2
       },
       {
@@ -2693,13 +2707,6 @@
         "buts": 0
       },
       {
-        "nom": "Pepelu",
-        "poste": "Midfield",
-        "nationalite": "Spain",
-        "naissance": "1998-08-11",
-        "buts": 0
-      },
-      {
         "nom": "Guido Rodríguez",
         "poste": "Midfield",
         "nationalite": "Argentina",
@@ -2732,13 +2739,6 @@
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "1997-02-02",
-        "buts": 0
-      },
-      {
-        "nom": "Arnaut Danjuma",
-        "poste": "Offence",
-        "nationalite": "Netherlands",
-        "naissance": "1997-01-31",
         "buts": 0
       },
       {
@@ -3640,13 +3640,6 @@
         "buts": 2
       },
       {
-        "nom": "Luismi Cruz",
-        "poste": "Offence",
-        "nationalite": "Spain",
-        "naissance": "2001-05-23",
-        "buts": 1
-      },
-      {
         "nom": "Álvaro Fernández",
         "poste": "Goalkeeper",
         "nationalite": "Spain",
@@ -3798,6 +3791,13 @@
         "poste": "Offence",
         "nationalite": "Netherlands",
         "naissance": "2000-05-11",
+        "buts": 0
+      },
+      {
+        "nom": "Luismi Cruz",
+        "poste": "Offence",
+        "nationalite": "Spain",
+        "naissance": "2001-05-23",
         "buts": 0
       },
       {
