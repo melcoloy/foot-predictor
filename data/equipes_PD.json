@@ -255,13 +255,6 @@
         "buts": 2
       },
       {
-        "nom": "Ademola Lookman",
-        "poste": "Offence",
-        "nationalite": "England",
-        "naissance": "1997-10-20",
-        "buts": 1
-      },
-      {
         "nom": "Jan Oblak",
         "poste": "Goalkeeper",
         "nationalite": "Slovenia",
@@ -364,6 +357,13 @@
         "poste": "Offence",
         "nationalite": "Norway",
         "naissance": "1995-12-05",
+        "buts": 0
+      },
+      {
+        "nom": "Ademola Lookman",
+        "poste": "Offence",
+        "nationalite": "England",
+        "naissance": "1997-10-20",
         "buts": 0
       },
       {
@@ -3400,7 +3400,21 @@
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "2000-05-18",
-        "buts": 4
+        "buts": 5
+      },
+      {
+        "nom": "Youssouf Fofana",
+        "poste": "Midfield",
+        "nationalite": "France",
+        "naissance": "1999-01-10",
+        "buts": 3
+      },
+      {
+        "nom": "Ruben Vargas",
+        "poste": "Offence",
+        "nationalite": "Switzerland",
+        "naissance": "1998-08-05",
+        "buts": 3
       },
       {
         "nom": "Félix Correia",
@@ -3417,10 +3431,10 @@
         "buts": 2
       },
       {
-        "nom": "Youssouf Fofana",
-        "poste": "Midfield",
-        "nationalite": "France",
-        "naissance": "1999-01-10",
+        "nom": "Peque",
+        "poste": "Offence",
+        "nationalite": "Spain",
+        "naissance": "2002-10-04",
         "buts": 2
       },
       {
@@ -3442,13 +3456,6 @@
         "poste": "Offence",
         "nationalite": "Nigeria",
         "naissance": "1998-01-02",
-        "buts": 1
-      },
-      {
-        "nom": "Peque",
-        "poste": "Offence",
-        "nationalite": "Spain",
-        "naissance": "2002-10-04",
         "buts": 1
       },
       {
@@ -3547,13 +3554,6 @@
         "poste": "Midfield",
         "nationalite": "Spain",
         "naissance": "2008-01-30",
-        "buts": 0
-      },
-      {
-        "nom": "Ruben Vargas",
-        "poste": "Offence",
-        "nationalite": "Switzerland",
-        "naissance": "1998-08-05",
         "buts": 0
       },
       {

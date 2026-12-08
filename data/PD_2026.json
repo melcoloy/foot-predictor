@@ -2252,7 +2252,7 @@
   {
     "id": 564769,
     "date": "2026-12-07T20:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 15,
     "phase": "REGULAR_SEASON",
     "dom": "Sevilla FC",
@@ -2261,8 +2261,8 @@
     "court_ext": "Málaga",
     "logo_dom": "https://crests.football-data.org/559.png",
     "logo_ext": "https://crests.football-data.org/84.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 6,
+    "buts_ext": 1
   },
   {
     "id": 564698,

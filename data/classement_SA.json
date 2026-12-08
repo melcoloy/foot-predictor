@@ -135,13 +135,13 @@
     "equipe": "Cagliari Calcio",
     "court": "Cagliari",
     "logo": "https://crests.football-data.org/104.png",
-    "j": 13,
+    "j": 14,
     "g": 5,
     "n": 1,
-    "p": 7,
+    "p": 8,
     "pts": 16,
-    "bp": 10,
-    "bc": 18
+    "bp": 11,
+    "bc": 21
   },
   {
     "equipe": "Torino FC",
@@ -183,25 +183,37 @@
     "equipe": "ACF Fiorentina",
     "court": "Fiorentina",
     "logo": "https://crests.football-data.org/99.png",
-    "j": 13,
-    "g": 2,
+    "j": 14,
+    "g": 3,
     "n": 3,
     "p": 8,
-    "pts": 9,
-    "bp": 17,
-    "bc": 29
+    "pts": 12,
+    "bp": 20,
+    "bc": 30
+  },
+  {
+    "equipe": "Venezia FC",
+    "court": "Venezia FC",
+    "logo": "https://crests.football-data.org/454.png",
+    "j": 14,
+    "g": 3,
+    "n": 1,
+    "p": 10,
+    "pts": 10,
+    "bp": 10,
+    "bc": 26
   },
   {
     "equipe": "US Sassuolo Calcio",
     "court": "Sassuolo",
     "logo": "https://crests.football-data.org/471.png",
-    "j": 13,
+    "j": 14,
     "g": 2,
     "n": 3,
-    "p": 8,
+    "p": 9,
     "pts": 9,
-    "bp": 16,
-    "bc": 31
+    "bp": 17,
+    "bc": 33
   },
   {
     "equipe": "Udinese Calcio",
@@ -226,17 +238,5 @@
     "pts": 8,
     "bp": 10,
     "bc": 26
-  },
-  {
-    "equipe": "Venezia FC",
-    "court": "Venezia FC",
-    "logo": "https://crests.football-data.org/454.png",
-    "j": 13,
-    "g": 2,
-    "n": 1,
-    "p": 10,
-    "pts": 7,
-    "bp": 8,
-    "bc": 25
   }
 ]

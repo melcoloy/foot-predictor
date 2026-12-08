@@ -1352,7 +1352,7 @@
   {
     "id": 575413,
     "date": "2026-12-08T17:45:00Z",
-    "statut": "TIMED",
+    "statut": "IN_PLAY",
     "journee": 6,
     "phase": "LEAGUE_STAGE",
     "dom": "Villarreal CF",
@@ -1361,13 +1361,13 @@
     "court_ext": "Sabah FK",
     "logo_dom": "https://crests.football-data.org/94.png",
     "logo_ext": "https://crests.football-data.org/10233.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 0
   },
   {
     "id": 575414,
     "date": "2026-12-08T17:45:00Z",
-    "statut": "TIMED",
+    "statut": "IN_PLAY",
     "journee": 6,
     "phase": "LEAGUE_STAGE",
     "dom": "Viking FK",
@@ -1376,8 +1376,8 @@
     "court_ext": "Feyenoord",
     "logo_dom": "https://crests.football-data.org/5720.png",
     "logo_ext": "https://crests.football-data.org/675.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 0
   },
   {
     "id": 575415,

@@ -51,13 +51,13 @@
     "equipe": "Sevilla FC",
     "court": "Sevilla FC",
     "logo": "https://crests.football-data.org/559.png",
-    "j": 14,
-    "g": 6,
+    "j": 15,
+    "g": 7,
     "n": 4,
     "p": 4,
-    "pts": 22,
-    "bp": 22,
-    "bc": 22
+    "pts": 25,
+    "bp": 28,
+    "bc": 23
   },
   {
     "equipe": "Real Sociedad de Fútbol",
@@ -231,12 +231,12 @@
     "equipe": "Málaga CF",
     "court": "Málaga",
     "logo": "https://crests.football-data.org/84.png",
-    "j": 14,
+    "j": 15,
     "g": 0,
     "n": 5,
-    "p": 9,
+    "p": 10,
     "pts": 5,
-    "bp": 12,
-    "bc": 28
+    "bp": 13,
+    "bc": 34
   }
 ]
