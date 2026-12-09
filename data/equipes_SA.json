@@ -137,6 +137,13 @@
         "buts": 0
       },
       {
+        "nom": "Valeri Vladimirov",
+        "poste": "Defence",
+        "nationalite": "Bulgaria",
+        "naissance": "2008-06-05",
+        "buts": 0
+      },
+      {
         "nom": "Luka Modrić",
         "poste": "Midfield",
         "nationalite": "Croatia",
@@ -198,41 +205,6 @@
         "nationalite": "Italy",
         "naissance": "2008-03-10",
         "buts": 0
-      },
-      {
-        "nom": "Fabio Pandolfi",
-        "poste": null,
-        "nationalite": "Italy",
-        "naissance": "2008-05-24",
-        "buts": 0
-      },
-      {
-        "nom": "Lorenzo Ossola",
-        "poste": null,
-        "nationalite": "Italy",
-        "naissance": "2007-02-13",
-        "buts": 0
-      },
-      {
-        "nom": "El Hadji Cissé",
-        "poste": null,
-        "nationalite": "Senegal",
-        "naissance": "2008-01-05",
-        "buts": 0
-      },
-      {
-        "nom": "Luca Menon",
-        "poste": null,
-        "nationalite": "Italy",
-        "naissance": "2009-03-07",
-        "buts": 0
-      },
-      {
-        "nom": "Nirash Perera",
-        "poste": null,
-        "nationalite": "Italy",
-        "naissance": "2007-01-02",
-        "buts": 0
       }
     ]
   },
@@ -245,7 +217,7 @@
     "stade": "Stadio Artemio Franchi",
     "couleurs": "Purple / White",
     "site": "http://www.acffiorentina.it",
-    "entraineur": "Fabio Grosso",
+    "entraineur": "Paolo Vanoli",
     "effectif": [
       {
         "nom": "Mateo Pellegrino",
@@ -353,13 +325,6 @@
         "buts": 0
       },
       {
-        "nom": "Antonín Barák",
-        "poste": "Midfield",
-        "nationalite": "Czech Republic",
-        "naissance": "1994-12-03",
-        "buts": 0
-      },
-      {
         "nom": "Nicolò Fagioli",
         "poste": "Midfield",
         "nationalite": "Italy",
@@ -420,20 +385,6 @@
         "poste": "Offence",
         "nationalite": "Italy",
         "naissance": "2003-11-05",
-        "buts": 0
-      },
-      {
-        "nom": "Robert-Daniel Corduneanu",
-        "poste": null,
-        "nationalite": "Romania",
-        "naissance": "2009-02-27",
-        "buts": 0
-      },
-      {
-        "nom": "Dennis Beldenti",
-        "poste": null,
-        "nationalite": "Italy",
-        "naissance": "2010-05-18",
         "buts": 0
       }
     ]
@@ -562,13 +513,6 @@
         "buts": 0
       },
       {
-        "nom": "Anass Salah-Eddine",
-        "poste": "Defence",
-        "nationalite": "Morocco",
-        "naissance": "2002-01-18",
-        "buts": 0
-      },
-      {
         "nom": "Devyne Rensch",
         "poste": "Defence",
         "nationalite": "Netherlands",
@@ -625,10 +569,10 @@
         "buts": 0
       },
       {
-        "nom": "Alessandro Di Nunzio",
-        "poste": null,
+        "nom": "Antonio Arena",
+        "poste": "Offence",
         "nationalite": "Italy",
-        "naissance": "2007-04-21",
+        "naissance": null,
         "buts": 0
       }
     ]
@@ -701,10 +645,10 @@
         "buts": 0
       },
       {
-        "nom": "Mattia Sonzogni",
-        "poste": "Goalkeeper",
+        "nom": "Raoul Bellanova",
+        "poste": "Defence",
         "nationalite": "Italy",
-        "naissance": "2009-07-30",
+        "naissance": "2000-05-17",
         "buts": 0
       },
       {
@@ -715,10 +659,24 @@
         "buts": 0
       },
       {
+        "nom": "Davide Zappacosta",
+        "poste": "Defence",
+        "nationalite": "Italy",
+        "naissance": "1992-06-11",
+        "buts": 0
+      },
+      {
         "nom": "Thomas Kristensen",
         "poste": "Defence",
         "nationalite": "Denmark",
         "naissance": "2002-01-17",
+        "buts": 0
+      },
+      {
+        "nom": "Lorenzo Bernasconi",
+        "poste": "Defence",
+        "nationalite": "Italy",
+        "naissance": "2003-11-16",
         "buts": 0
       },
       {
@@ -743,10 +701,10 @@
         "buts": 0
       },
       {
-        "nom": "Raoul Bellanova",
-        "poste": "Midfield",
-        "nationalite": "Italy",
-        "naissance": "2000-05-17",
+        "nom": "Relja Obrić",
+        "poste": "Defence",
+        "nationalite": "Serbia",
+        "naissance": "2006-04-11",
         "buts": 0
       },
       {
@@ -754,13 +712,6 @@
         "poste": "Midfield",
         "nationalite": "Croatia",
         "naissance": "1995-02-09",
-        "buts": 0
-      },
-      {
-        "nom": "Davide Zappacosta",
-        "poste": "Midfield",
-        "nationalite": "Italy",
-        "naissance": "1992-06-11",
         "buts": 0
       },
       {
@@ -775,13 +726,6 @@
         "poste": "Midfield",
         "nationalite": "Serbia",
         "naissance": "2002-02-24",
-        "buts": 0
-      },
-      {
-        "nom": "Lorenzo Bernasconi",
-        "poste": "Midfield",
-        "nationalite": "Italy",
-        "naissance": "2003-11-16",
         "buts": 0
       },
       {
@@ -830,7 +774,7 @@
     "stade": "Stadio Renato Dall'Ara",
     "couleurs": "Red / Blue / White",
     "site": "http://www.bolognafc.it",
-    "entraineur": "Domenico Tedesco",
+    "entraineur": "Raffaele Palladino",
     "effectif": [
       {
         "nom": "Tommaso Pobega",
@@ -886,6 +830,13 @@
         "poste": "Defence",
         "nationalite": "Italy",
         "naissance": "1988-05-23",
+        "buts": 0
+      },
+      {
+        "nom": "Matteo Darmian",
+        "poste": "Defence",
+        "nationalite": "Italy",
+        "naissance": "1989-12-02",
         "buts": 0
       },
       {
@@ -987,17 +938,17 @@
         "buts": 0
       },
       {
+        "nom": "Marco Libra",
+        "poste": "Midfield",
+        "nationalite": "Venezuela",
+        "naissance": "2008-03-21",
+        "buts": 0
+      },
+      {
         "nom": "Artem Dovbyk",
         "poste": "Offence",
         "nationalite": "Ukraine",
         "naissance": "1997-06-21",
-        "buts": 0
-      },
-      {
-        "nom": "Jesper Karlsson",
-        "poste": "Offence",
-        "nationalite": "Sweden",
-        "naissance": "1998-07-25",
         "buts": 0
       },
       {
@@ -1008,17 +959,17 @@
         "buts": 0
       },
       {
+        "nom": "Nicolò Cambiaghi",
+        "poste": "Offence",
+        "nationalite": "Italy",
+        "naissance": "2000-12-28",
+        "buts": 0
+      },
+      {
         "nom": "Jay Enem",
         "poste": "Offence",
         "nationalite": "Netherlands",
         "naissance": "2003-03-11",
-        "buts": 0
-      },
-      {
-        "nom": "Kwesi Badori",
-        "poste": null,
-        "nationalite": "Ghana",
-        "naissance": "2008-01-01",
         "buts": 0
       }
     ]
@@ -1126,6 +1077,13 @@
         "buts": 0
       },
       {
+        "nom": "Nicola Grandu",
+        "poste": "Defence",
+        "nationalite": "Italy",
+        "naissance": "2006-07-15",
+        "buts": 0
+      },
+      {
         "nom": "Alessandro Deiola",
         "poste": "Midfield",
         "nationalite": "Italy",
@@ -1175,13 +1133,6 @@
         "buts": 0
       },
       {
-        "nom": "Nicola Grandu",
-        "poste": "Midfield",
-        "nationalite": "Italy",
-        "naissance": "2006-07-15",
-        "buts": 0
-      },
-      {
         "nom": "Ivan Sulev",
         "poste": "Midfield",
         "nationalite": "Bulgaria",
@@ -1203,13 +1154,6 @@
         "buts": 0
       },
       {
-        "nom": "Gennaro Borrelli",
-        "poste": "Offence",
-        "nationalite": "Italy",
-        "naissance": "2000-03-10",
-        "buts": 0
-      },
-      {
         "nom": "Riccardo Ciervo",
         "poste": "Offence",
         "nationalite": "Italy",
@@ -1228,13 +1172,6 @@
         "poste": "Offence",
         "nationalite": "Gambia",
         "naissance": "2001-11-03",
-        "buts": 0
-      },
-      {
-        "nom": "Kingstone Mutandwa",
-        "poste": "Offence",
-        "nationalite": "Zambia",
-        "naissance": "2003-01-05",
         "buts": 0
       },
       {
@@ -1307,10 +1244,24 @@
         "buts": 0
       },
       {
+        "nom": "Rendijs Mihelsons",
+        "poste": "Goalkeeper",
+        "nationalite": "Latvia",
+        "naissance": "2008-04-23",
+        "buts": 0
+      },
+      {
         "nom": "Stefano Sabelli",
         "poste": "Defence",
         "nationalite": "Italy",
         "naissance": "1993-01-13",
+        "buts": 0
+      },
+      {
+        "nom": "Kingsley Ehizibue",
+        "poste": "Defence",
+        "nationalite": "Netherlands",
+        "naissance": "1995-05-25",
         "buts": 0
       },
       {
@@ -1370,10 +1321,24 @@
         "buts": 0
       },
       {
+        "nom": "Lukas Klisys",
+        "poste": "Defence",
+        "nationalite": "Lithuania",
+        "naissance": "2007-01-04",
+        "buts": 0
+      },
+      {
         "nom": "Marcelo Vaz",
         "poste": "Defence",
         "nationalite": "Guinea-Bissau",
         "naissance": "2007-07-31",
+        "buts": 0
+      },
+      {
+        "nom": "Hamed Traoré",
+        "poste": "Midfield",
+        "nationalite": "Ivory Coast",
+        "naissance": "2000-02-16",
         "buts": 0
       },
       {
@@ -1419,10 +1384,10 @@
         "buts": 0
       },
       {
-        "nom": "Hamed Traoré",
+        "nom": "Stephan El Shaarawy",
         "poste": "Offence",
-        "nationalite": "Ivory Coast",
-        "naissance": "2000-02-16",
+        "nationalite": "Italy",
+        "naissance": "1992-10-27",
         "buts": 0
       },
       {
@@ -1711,6 +1676,13 @@
         "buts": 0
       },
       {
+        "nom": "Neto",
+        "poste": "Goalkeeper",
+        "nationalite": "Brazil",
+        "naissance": "1989-07-19",
+        "buts": 0
+      },
+      {
         "nom": "Kamil Grabara",
         "poste": "Goalkeeper",
         "nationalite": "Poland",
@@ -1948,24 +1920,10 @@
         "buts": 0
       },
       {
-        "nom": "Alessio Romagnoli",
-        "poste": "Defence",
-        "nationalite": "Italy",
-        "naissance": "1995-01-12",
-        "buts": 0
-      },
-      {
         "nom": "Luca Pellegrini",
         "poste": "Defence",
         "nationalite": "Italy",
         "naissance": "1999-03-07",
-        "buts": 0
-      },
-      {
-        "nom": "Patric",
-        "poste": "Defence",
-        "nationalite": "Spain",
-        "naissance": "1993-04-17",
         "buts": 0
       },
       {
@@ -1987,6 +1945,13 @@
         "poste": "Defence",
         "nationalite": "Italy",
         "naissance": "1993-11-29",
+        "buts": 0
+      },
+      {
+        "nom": "Diogo Leite",
+        "poste": "Defence",
+        "nationalite": "Portugal",
+        "naissance": "1999-01-23",
         "buts": 0
       },
       {
@@ -2015,6 +1980,13 @@
         "poste": "Defence",
         "nationalite": "Brazil",
         "naissance": "2005-06-24",
+        "buts": 0
+      },
+      {
+        "nom": "Ricardo Bordon",
+        "poste": "Defence",
+        "nationalite": "Brazil",
+        "naissance": "2006-11-02",
         "buts": 0
       },
       {
@@ -2098,7 +2070,7 @@
     "stade": "Stadio Ennio Tardini",
     "couleurs": "White / Black",
     "site": "http://www.parmacalcio1913.com",
-    "entraineur": "Carlos Cuesta",
+    "entraineur": "Alberto Gilardino",
     "effectif": [
       {
         "nom": "Simone Lontani",
@@ -2185,13 +2157,6 @@
         "buts": 0
       },
       {
-        "nom": "Ousmane Diallo",
-        "poste": "Defence",
-        "nationalite": "Spain",
-        "naissance": "2007-06-12",
-        "buts": 0
-      },
-      {
         "nom": "Sascha Britschgi",
         "poste": "Defence",
         "nationalite": "Switzerland",
@@ -2203,6 +2168,13 @@
         "poste": "Defence",
         "nationalite": "Slovenia",
         "naissance": "2007-04-05",
+        "buts": 0
+      },
+      {
+        "nom": "Vincent Sierro",
+        "poste": "Midfield",
+        "nationalite": "Switzerland",
+        "naissance": "1995-10-08",
         "buts": 0
       },
       {
@@ -2276,17 +2248,17 @@
         "buts": 0
       },
       {
+        "nom": "Ousmane Diallo",
+        "poste": "Offence",
+        "nationalite": "Spain",
+        "naissance": "2007-06-12",
+        "buts": 0
+      },
+      {
         "nom": "Thomas de Martis",
         "poste": "Offence",
         "nationalite": "Argentina",
         "naissance": "2008-06-26",
-        "buts": 0
-      },
-      {
-        "nom": "Djibril Diallo",
-        "poste": null,
-        "nationalite": "Italy",
-        "naissance": "2009-03-09",
         "buts": 0
       }
     ]
@@ -2490,34 +2462,6 @@
         "nationalite": "Brazil",
         "naissance": "2002-09-27",
         "buts": 0
-      },
-      {
-        "nom": "Dinis Rodrigues",
-        "poste": "Offence",
-        "nationalite": "Portugal",
-        "naissance": "2005-01-12",
-        "buts": 0
-      },
-      {
-        "nom": "Claudio Lieto",
-        "poste": null,
-        "nationalite": "Italy",
-        "naissance": "2008-01-22",
-        "buts": 0
-      },
-      {
-        "nom": "Nikita Melnyk",
-        "poste": null,
-        "nationalite": "Ukraine",
-        "naissance": "2008-01-08",
-        "buts": 0
-      },
-      {
-        "nom": "Andrea Chiummariello",
-        "poste": null,
-        "nationalite": "Italy",
-        "naissance": "2008-01-04",
-        "buts": 0
       }
     ]
   },
@@ -2530,7 +2474,7 @@
     "stade": "Dacia Arena",
     "couleurs": "White / Black",
     "site": "http://www.udinese.it",
-    "entraineur": "Kosta Runjaić",
+    "entraineur": "Paolo Zanetti",
     "effectif": [
       {
         "nom": "Jurgen Ekkelenkamp",
@@ -2575,10 +2519,10 @@
         "buts": 0
       },
       {
-        "nom": "Edoardo Piana",
-        "poste": "Goalkeeper",
-        "nationalite": "Italy",
-        "naissance": "2003-09-29",
+        "nom": "David Alaba",
+        "poste": "Defence",
+        "nationalite": "Austria",
+        "naissance": "1992-06-24",
         "buts": 0
       },
       {
@@ -2694,13 +2638,6 @@
         "buts": 0
       },
       {
-        "nom": "David Pejičić",
-        "poste": "Midfield",
-        "nationalite": "Slovenia",
-        "naissance": "2007-06-14",
-        "buts": 0
-      },
-      {
         "nom": "Keinan Davis",
         "poste": "Offence",
         "nationalite": "England",
@@ -2746,11 +2683,11 @@
     "stade": "Stadio Pierluigi Penzo",
     "couleurs": "Orange / Black / Green",
     "site": "http://www.veneziafc.club",
-    "entraineur": "Giovanni Stroppa",
+    "entraineur": "Davide  Nicola",
     "effectif": [
       {
         "nom": "Antoine Hainaut",
-        "poste": "Defence",
+        "poste": "Midfield",
         "nationalite": "France",
         "naissance": "2002-02-18",
         "buts": 2
@@ -2812,20 +2749,6 @@
         "buts": 0
       },
       {
-        "nom": "Ridgeciano Haps",
-        "poste": "Defence",
-        "nationalite": "Suriname",
-        "naissance": "1993-06-12",
-        "buts": 0
-      },
-      {
-        "nom": "Thierry Correia",
-        "poste": "Defence",
-        "nationalite": "Portugal",
-        "naissance": "1999-03-09",
-        "buts": 0
-      },
-      {
         "nom": "Armel Bella Kotchap",
         "poste": "Defence",
         "nationalite": "Germany",
@@ -2854,24 +2777,10 @@
         "buts": 0
       },
       {
-        "nom": "Richie Sagrado",
-        "poste": "Defence",
-        "nationalite": "Belgium",
-        "naissance": "2004-01-30",
-        "buts": 0
-      },
-      {
         "nom": "Joel Schingtienne",
         "poste": "Defence",
         "nationalite": "Belgium",
         "naissance": "2002-08-14",
-        "buts": 0
-      },
-      {
-        "nom": "Calixte Ligue",
-        "poste": "Defence",
-        "nationalite": "Switzerland",
-        "naissance": "2005-03-21",
         "buts": 0
       },
       {
@@ -2900,6 +2809,13 @@
         "poste": "Midfield",
         "nationalite": "Ghana",
         "naissance": "1993-03-10",
+        "buts": 0
+      },
+      {
+        "nom": "Ridgeciano Haps",
+        "poste": "Midfield",
+        "nationalite": "Suriname",
+        "naissance": "1993-06-12",
         "buts": 0
       },
       {
@@ -2938,10 +2854,24 @@
         "buts": 0
       },
       {
+        "nom": "Thierry Correia",
+        "poste": "Midfield",
+        "nationalite": "Portugal",
+        "naissance": "1999-03-09",
+        "buts": 0
+      },
+      {
         "nom": "Simone Panada",
         "poste": "Midfield",
         "nationalite": "Italy",
         "naissance": "2002-06-02",
+        "buts": 0
+      },
+      {
+        "nom": "Richie Sagrado",
+        "poste": "Midfield",
+        "nationalite": "Belgium",
+        "naissance": "2004-01-30",
         "buts": 0
       },
       {
@@ -2956,13 +2886,6 @@
         "poste": "Midfield",
         "nationalite": "Spain",
         "naissance": "2004-01-30",
-        "buts": 0
-      },
-      {
-        "nom": "Saad El Haddad",
-        "poste": "Midfield",
-        "nationalite": "Morocco",
-        "naissance": "2005-07-24",
         "buts": 0
       },
       {
@@ -3005,13 +2928,6 @@
         "poste": "Offence",
         "nationalite": "Poland",
         "naissance": "2006-02-20",
-        "buts": 0
-      },
-      {
-        "nom": "Mohamed Malang Touré",
-        "poste": "Offence",
-        "nationalite": "Senegal",
-        "naissance": "2006-12-31",
         "buts": 0
       }
     ]
@@ -3098,13 +3014,6 @@
         "buts": 0
       },
       {
-        "nom": "Eldin Lolic",
-        "poste": "Goalkeeper",
-        "nationalite": "Bosnia-Herzegovina",
-        "naissance": "2004-05-15",
-        "buts": 0
-      },
-      {
         "nom": "Kevin Akpoguma",
         "poste": "Defence",
         "nationalite": "Nigeria",
@@ -3182,13 +3091,6 @@
         "buts": 0
       },
       {
-        "nom": "Alessio Zerbin",
-        "poste": "Midfield",
-        "nationalite": "Italy",
-        "naissance": "1999-03-03",
-        "buts": 0
-      },
-      {
         "nom": "Ben Lhassine Kone",
         "poste": "Midfield",
         "nationalite": "Ivory Coast",
@@ -3200,13 +3102,6 @@
         "poste": "Midfield",
         "nationalite": "Italy",
         "naissance": "1996-10-15",
-        "buts": 0
-      },
-      {
-        "nom": "Ilias Koutsoupias",
-        "poste": "Midfield",
-        "nationalite": "Greece",
-        "naissance": "2001-05-10",
         "buts": 0
       },
       {
@@ -3238,17 +3133,17 @@
         "buts": 0
       },
       {
+        "nom": "Alessio Zerbin",
+        "poste": "Offence",
+        "nationalite": "Italy",
+        "naissance": "1999-03-03",
+        "buts": 0
+      },
+      {
         "nom": "Seydou Fini",
         "poste": "Offence",
         "nationalite": "Italy",
         "naissance": "2006-06-02",
-        "buts": 0
-      },
-      {
-        "nom": "Alejandro Cichero",
-        "poste": "Offence",
-        "nationalite": "Venezuela",
-        "naissance": "2006-07-11",
         "buts": 0
       }
     ]
@@ -3262,7 +3157,7 @@
     "stade": "Mapei Stadium - Città del Tricolore",
     "couleurs": "Green / Black",
     "site": "http://www.sassuolocalcio.it",
-    "entraineur": "Alberto Aquilani",
+    "entraineur": "Roberto D'Aversa",
     "effectif": [
       {
         "nom": "Vasilije Adzic",
@@ -3335,13 +3230,6 @@
         "buts": 0
       },
       {
-        "nom": "Lorenzo Nyarko",
-        "poste": "Goalkeeper",
-        "nationalite": "Italy",
-        "naissance": "2007-10-20",
-        "buts": 0
-      },
-      {
         "nom": "Duje Ćaleta-Car",
         "poste": "Defence",
         "nationalite": "Croatia",
@@ -3405,17 +3293,17 @@
         "buts": 0
       },
       {
+        "nom": "Simone Cinquegrano",
+        "poste": "Defence",
+        "nationalite": "Italy",
+        "naissance": "2004-06-25",
+        "buts": 0
+      },
+      {
         "nom": "Rafa Obrador",
         "poste": "Defence",
         "nationalite": "Spain",
         "naissance": "2004-02-24",
-        "buts": 0
-      },
-      {
-        "nom": "Giorgio Vezzosi",
-        "poste": "Defence",
-        "nationalite": "Italy",
-        "naissance": "2007-01-14",
         "buts": 0
       },
       {
@@ -3468,17 +3356,17 @@
         "buts": 0
       },
       {
-        "nom": "Simone Cinquegrano",
-        "poste": "Midfield",
-        "nationalite": "Italy",
-        "naissance": "2004-06-25",
-        "buts": 0
-      },
-      {
         "nom": "Nicholas Pierini",
         "poste": "Offence",
         "nationalite": "Italy",
         "naissance": "1998-08-06",
+        "buts": 0
+      },
+      {
+        "nom": "Cristian Volpato",
+        "poste": "Offence",
+        "nationalite": "Australia",
+        "naissance": "2003-11-15",
         "buts": 0
       },
       {
@@ -3537,13 +3425,6 @@
         "buts": 0
       },
       {
-        "nom": "Alberto Paleari",
-        "poste": "Goalkeeper",
-        "nationalite": "Italy",
-        "naissance": "1992-08-29",
-        "buts": 0
-      },
-      {
         "nom": "Franco Israel",
         "poste": "Goalkeeper",
         "nationalite": "Uruguay",
@@ -3562,6 +3443,13 @@
         "poste": "Goalkeeper",
         "nationalite": "Italy",
         "naissance": "2006-09-26",
+        "buts": 0
+      },
+      {
+        "nom": "Ricardo Rodriguez",
+        "poste": "Defence",
+        "nationalite": "Switzerland",
+        "naissance": "1992-08-25",
         "buts": 0
       },
       {
@@ -3639,13 +3527,6 @@
         "poste": "Midfield",
         "nationalite": "Portugal",
         "naissance": "1999-05-27",
-        "buts": 0
-      },
-      {
-        "nom": "Faustino Anjorin",
-        "poste": "Midfield",
-        "nationalite": "England",
-        "naissance": "2001-11-23",
         "buts": 0
       },
       {
@@ -3844,13 +3725,6 @@
         "buts": 0
       },
       {
-        "nom": "Vernon Addo",
-        "poste": "Defence",
-        "nationalite": "Netherlands",
-        "naissance": "2005-05-24",
-        "buts": 0
-      },
-      {
         "nom": "Marlon Ubani",
         "poste": "Defence",
         "nationalite": "Germany",
@@ -3946,20 +3820,6 @@
         "poste": "Offence",
         "nationalite": "Switzerland",
         "naissance": "1999-08-05",
-        "buts": 0
-      },
-      {
-        "nom": "Miloš Jović",
-        "poste": "Offence",
-        "nationalite": "Serbia",
-        "naissance": "2006-05-22",
-        "buts": 0
-      },
-      {
-        "nom": "Hjalte Laerke",
-        "poste": "Offence",
-        "nationalite": "Denmark",
-        "naissance": "2007-04-23",
         "buts": 0
       },
       {
@@ -4339,13 +4199,6 @@
         "buts": 0
       },
       {
-        "nom": "Luca Mazzitelli",
-        "poste": "Midfield",
-        "nationalite": "Italy",
-        "naissance": "1995-11-15",
-        "buts": 0
-      },
-      {
         "nom": "Luis Milla",
         "poste": "Midfield",
         "nationalite": "Spain",
@@ -4395,13 +4248,6 @@
         "buts": 0
       },
       {
-        "nom": "Suliman Mustapha",
-        "poste": "Offence",
-        "nationalite": "Austria",
-        "naissance": "2001-05-24",
-        "buts": 0
-      },
-      {
         "nom": "Jayden Addai",
         "poste": "Offence",
         "nationalite": "Netherlands",
@@ -4413,34 +4259,6 @@
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "2005-11-21",
-        "buts": 0
-      },
-      {
-        "nom": "Cristian Mazzara",
-        "poste": null,
-        "nationalite": "Italy",
-        "naissance": "2007-01-19",
-        "buts": 0
-      },
-      {
-        "nom": "Kevin Fustini",
-        "poste": null,
-        "nationalite": "Italy",
-        "naissance": "2009-07-03",
-        "buts": 0
-      },
-      {
-        "nom": "Federico Grilli",
-        "poste": null,
-        "nationalite": "Italy",
-        "naissance": "2007-04-18",
-        "buts": 0
-      },
-      {
-        "nom": "Lorenzo Ginelli",
-        "poste": null,
-        "nationalite": "Italy",
-        "naissance": "2009-07-24",
         "buts": 0
       }
     ]

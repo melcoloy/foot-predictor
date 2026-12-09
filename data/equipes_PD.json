@@ -18,6 +18,13 @@
         "buts": 5
       },
       {
+        "nom": "Oihan Sancet",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "2000-04-25",
+        "buts": 3
+      },
+      {
         "nom": "Iñaki Williams",
         "poste": "Offence",
         "nationalite": "Ghana",
@@ -32,17 +39,17 @@
         "buts": 3
       },
       {
+        "nom": "Aymeric Laporte",
+        "poste": "Defence",
+        "nationalite": "Spain",
+        "naissance": "1994-05-27",
+        "buts": 2
+      },
+      {
         "nom": "Aitor Paredes Casamichana",
         "poste": "Defence",
         "nationalite": "Spain",
         "naissance": "2000-04-29",
-        "buts": 2
-      },
-      {
-        "nom": "Oihan Sancet",
-        "poste": "Midfield",
-        "nationalite": "Spain",
-        "naissance": "2000-04-25",
         "buts": 2
       },
       {
@@ -64,13 +71,6 @@
         "poste": "Goalkeeper",
         "nationalite": "Spain",
         "naissance": "2003-09-01",
-        "buts": 0
-      },
-      {
-        "nom": "Aymeric Laporte",
-        "poste": "Defence",
-        "nationalite": "Spain",
-        "naissance": "1994-05-27",
         "buts": 0
       },
       {
@@ -99,6 +99,13 @@
         "poste": "Defence",
         "nationalite": "Spain",
         "naissance": "1999-07-02",
+        "buts": 0
+      },
+      {
+        "nom": "Johaneko Louis-Jean",
+        "poste": "Defence",
+        "nationalite": "France",
+        "naissance": "2004-06-28",
         "buts": 0
       },
       {
@@ -183,20 +190,6 @@
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "2001-02-01",
-        "buts": 0
-      },
-      {
-        "nom": "Beñat Larrea",
-        "poste": null,
-        "nationalite": "Spain",
-        "naissance": "2006-02-12",
-        "buts": 0
-      },
-      {
-        "nom": "Christian Imga",
-        "poste": null,
-        "nationalite": "Spain",
-        "naissance": "2009-02-17",
         "buts": 0
       }
     ]
@@ -346,6 +339,13 @@
         "buts": 0
       },
       {
+        "nom": "Pablo Barrios",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "2003-06-15",
+        "buts": 0
+      },
+      {
         "nom": "Rodrigo Mendoza",
         "poste": "Midfield",
         "nationalite": "Spain",
@@ -379,13 +379,6 @@
         "nationalite": "Spain",
         "naissance": "2001-10-29",
         "buts": 0
-      },
-      {
-        "nom": "Carlos Martin",
-        "poste": "Offence",
-        "nationalite": "Spain",
-        "naissance": "2002-04-22",
-        "buts": 0
       }
     ]
   },
@@ -398,7 +391,7 @@
     "stade": "Estadio El Sadar",
     "couleurs": "Red / Navy Blue",
     "site": "http://www.osasuna.es",
-    "entraineur": "Luis Ramis",
+    "entraineur": "Jagoba Arrasate",
     "effectif": [
       {
         "nom": "Ante Budimir",
@@ -485,6 +478,13 @@
         "buts": 0
       },
       {
+        "nom": "Unai Santos",
+        "poste": "Defence",
+        "nationalite": "Spain",
+        "naissance": "2005-11-03",
+        "buts": 0
+      },
+      {
         "nom": "Lucas Torró",
         "poste": "Midfield",
         "nationalite": "Spain",
@@ -527,6 +527,13 @@
         "buts": 0
       },
       {
+        "nom": "Mauro Echegoyen",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "2005-03-03",
+        "buts": 0
+      },
+      {
         "nom": "Romain Del Castillo",
         "poste": "Offence",
         "nationalite": "France",
@@ -560,13 +567,6 @@
         "nationalite": "Spain",
         "naissance": "2000-02-02",
         "buts": 0
-      },
-      {
-        "nom": "Mikel Bermejo",
-        "poste": null,
-        "nationalite": "Spain",
-        "naissance": "2009-02-16",
-        "buts": 0
       }
     ]
   },
@@ -579,7 +579,7 @@
     "stade": "RCDE Stadium",
     "couleurs": "Blue / White",
     "site": "http://www.rcdespanyol.com",
-    "entraineur": "Manolo González",
+    "entraineur": "Eder Sarabia",
     "effectif": [
       {
         "nom": "Roberto Fernández",
@@ -645,6 +645,13 @@
         "buts": 0
       },
       {
+        "nom": "Omar El Hilali",
+        "poste": "Defence",
+        "nationalite": "Morocco",
+        "naissance": "2003-09-12",
+        "buts": 0
+      },
+      {
         "nom": "Clemens Riedel",
         "poste": "Defence",
         "nationalite": "Germany",
@@ -694,6 +701,13 @@
         "buts": 0
       },
       {
+        "nom": "Rafael Bauzà",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "2005-01-01",
+        "buts": 0
+      },
+      {
         "nom": "Pere Milla",
         "poste": "Offence",
         "nationalite": "Spain",
@@ -722,6 +736,13 @@
         "buts": 0
       },
       {
+        "nom": "Bryan Zaragoza",
+        "poste": "Offence",
+        "nationalite": "Spain",
+        "naissance": "2001-04-25",
+        "buts": 0
+      },
+      {
         "nom": "Marcos Fernández",
         "poste": "Offence",
         "nationalite": "Spain",
@@ -729,24 +750,10 @@
         "buts": 0
       },
       {
-        "nom": "Makar Kotovshchikov",
-        "poste": null,
-        "nationalite": "Russia",
-        "naissance": "2008-06-10",
-        "buts": 0
-      },
-      {
-        "nom": "Muñeco",
-        "poste": null,
+        "nom": "Alejandro Santiago",
+        "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "2007-05-26",
-        "buts": 0
-      },
-      {
-        "nom": "Víctor Mullerat",
-        "poste": null,
-        "nationalite": "Spain",
-        "naissance": "2007-10-29",
         "buts": 0
       }
     ]
@@ -950,41 +957,6 @@
         "nationalite": "Belgium",
         "naissance": "2008-01-22",
         "buts": 0
-      },
-      {
-        "nom": "Òscar Gistau",
-        "poste": null,
-        "nationalite": "Spain",
-        "naissance": "2008-03-08",
-        "buts": 0
-      },
-      {
-        "nom": "Ebrima Tunkara",
-        "poste": null,
-        "nationalite": "Spain",
-        "naissance": "2010-03-10",
-        "buts": 0
-      },
-      {
-        "nom": "Orian Goren",
-        "poste": null,
-        "nationalite": "Israel",
-        "naissance": "2009-03-15",
-        "buts": 0
-      },
-      {
-        "nom": "Álex Campos",
-        "poste": null,
-        "nationalite": "Spain",
-        "naissance": "2008-02-02",
-        "buts": 0
-      },
-      {
-        "nom": "Iker Rodríguez",
-        "poste": null,
-        "nationalite": "Spain",
-        "naissance": "2008-02-22",
-        "buts": 0
       }
     ]
   },
@@ -1032,6 +1004,13 @@
         "poste": "Defence",
         "nationalite": "Togo",
         "naissance": "1991-12-31",
+        "buts": 0
+      },
+      {
+        "nom": "Dani Carvajal",
+        "poste": "Defence",
+        "nationalite": "Spain",
+        "naissance": "1992-01-11",
         "buts": 0
       },
       {
@@ -1112,13 +1091,6 @@
         "buts": 0
       },
       {
-        "nom": "Yvan Neyou",
-        "poste": "Midfield",
-        "nationalite": "Cameroon",
-        "naissance": "1997-01-03",
-        "buts": 0
-      },
-      {
         "nom": "Francho Serrano",
         "poste": "Midfield",
         "nationalite": "Spain",
@@ -1137,6 +1109,13 @@
         "poste": "Midfield",
         "nationalite": "Spain",
         "naissance": "2004-03-05",
+        "buts": 0
+      },
+      {
+        "nom": "Alberto Risco",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "2005-08-30",
         "buts": 0
       },
       {
@@ -1165,27 +1144,6 @@
         "poste": "Offence",
         "nationalite": "Nigeria",
         "naissance": "2003-05-19",
-        "buts": 0
-      },
-      {
-        "nom": "Bafode Gassama",
-        "poste": null,
-        "nationalite": "Spain",
-        "naissance": "2008-01-25",
-        "buts": 0
-      },
-      {
-        "nom": "Mady",
-        "poste": null,
-        "nationalite": "Spain",
-        "naissance": "2007-01-01",
-        "buts": 0
-      },
-      {
-        "nom": "Ibra Danfakha",
-        "poste": null,
-        "nationalite": "Spain",
-        "naissance": "2008-12-11",
         "buts": 0
       }
     ]
@@ -1572,13 +1530,6 @@
         "buts": 0
       },
       {
-        "nom": "Jorge Cestero",
-        "poste": "Midfield",
-        "nationalite": "Spain",
-        "naissance": "2006-03-24",
-        "buts": 0
-      },
-      {
         "nom": "Rodrygo",
         "poste": "Offence",
         "nationalite": "Brazil",
@@ -1597,13 +1548,6 @@
         "poste": "Offence",
         "nationalite": "Brazil",
         "naissance": "2006-07-21",
-        "buts": 0
-      },
-      {
-        "nom": "Ilya Voloshyn",
-        "poste": null,
-        "nationalite": "Ukraine",
-        "naissance": "2007-01-15",
         "buts": 0
       }
     ]
@@ -1652,13 +1596,6 @@
         "poste": "Goalkeeper",
         "nationalite": "Argentina",
         "naissance": "1996-04-30",
-        "buts": 0
-      },
-      {
-        "nom": "Morro",
-        "poste": "Goalkeeper",
-        "nationalite": "Spain",
-        "naissance": "2000-09-11",
         "buts": 0
       },
       {
@@ -1753,6 +1690,13 @@
         "buts": 0
       },
       {
+        "nom": "Isi Palazón",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "1994-12-27",
+        "buts": 0
+      },
+      {
         "nom": "Pathé Ciss",
         "poste": "Midfield",
         "nationalite": "Senegal",
@@ -1767,6 +1711,13 @@
         "buts": 0
       },
       {
+        "nom": "Rayane Belaid",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "2005-11-02",
+        "buts": 0
+      },
+      {
         "nom": "Gnangoro Bouare",
         "poste": "Midfield",
         "nationalite": "Spain",
@@ -1778,13 +1729,6 @@
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "1994-10-17",
-        "buts": 0
-      },
-      {
-        "nom": "Isi Palazón",
-        "poste": "Offence",
-        "nationalite": "Spain",
-        "naissance": "1994-12-27",
         "buts": 0
       },
       {
@@ -1850,13 +1794,6 @@
         "buts": 2
       },
       {
-        "nom": "Jon Olasagasti",
-        "poste": "Midfield",
-        "nationalite": "Spain",
-        "naissance": "2000-08-16",
-        "buts": 1
-      },
-      {
         "nom": "Enzo Bardeli",
         "poste": "Midfield",
         "nationalite": "France",
@@ -1878,13 +1815,6 @@
         "buts": 0
       },
       {
-        "nom": "Álex Primo",
-        "poste": "Goalkeeper",
-        "nationalite": "Spain",
-        "naissance": "2004-07-10",
-        "buts": 0
-      },
-      {
         "nom": "Aïssa Mandi",
         "poste": "Defence",
         "nationalite": "Algeria",
@@ -1903,13 +1833,6 @@
         "poste": "Defence",
         "nationalite": "Spain",
         "naissance": "2000-08-24",
-        "buts": 0
-      },
-      {
-        "nom": "Xavi Grande",
-        "poste": "Defence",
-        "nationalite": "Spain",
-        "naissance": "2005-05-28",
         "buts": 0
       },
       {
@@ -1955,10 +1878,10 @@
         "buts": 0
       },
       {
-        "nom": "Carlos Álvarez",
+        "nom": "Jon Olasagasti",
         "poste": "Midfield",
         "nationalite": "Spain",
-        "naissance": "2003-08-06",
+        "naissance": "2000-08-16",
         "buts": 0
       },
       {
@@ -2008,13 +1931,6 @@
         "poste": "Offence",
         "nationalite": "Belgium",
         "naissance": "2007-06-26",
-        "buts": 0
-      },
-      {
-        "nom": "Aldiyar Nurgali",
-        "poste": null,
-        "nationalite": "Kazakhstan",
-        "naissance": "2008-03-11",
         "buts": 0
       }
     ]
@@ -2204,6 +2120,13 @@
         "nationalite": "Brazil",
         "naissance": "2000-02-24",
         "buts": 0
+      },
+      {
+        "nom": "José Antonio Morante",
+        "poste": "Offence",
+        "nationalite": "Spain",
+        "naissance": "2007-06-28",
+        "buts": 0
       }
     ]
   },
@@ -2324,6 +2247,13 @@
         "buts": 0
       },
       {
+        "nom": "Luken Beitia",
+        "poste": "Defence",
+        "nationalite": "Spain",
+        "naissance": "2004-06-30",
+        "buts": 0
+      },
+      {
         "nom": "Carlos Soler",
         "poste": "Midfield",
         "nationalite": "Spain",
@@ -2377,6 +2307,13 @@
         "poste": "Offence",
         "nationalite": "Iceland",
         "naissance": "2004-08-29",
+        "buts": 0
+      },
+      {
+        "nom": "Alex Marchal",
+        "poste": "Offence",
+        "nationalite": "Spain",
+        "naissance": "2007-09-17",
         "buts": 0
       },
       {
@@ -2568,10 +2505,10 @@
         "buts": 0
       },
       {
-        "nom": "Sergio Barrera",
-        "poste": null,
+        "nom": "Nízar El Jmili",
+        "poste": "Offence",
         "nationalite": "Spain",
-        "naissance": "2007-01-17",
+        "naissance": "2004-11-30",
         "buts": 0
       }
     ]
@@ -2585,7 +2522,7 @@
     "stade": "Estadio de Mestalla",
     "couleurs": "White / Orange / Black",
     "site": "http://www.valenciacf.com",
-    "entraineur": "Carlos Corberán",
+    "entraineur": "Javier Aguirre",
     "effectif": [
       {
         "nom": "Pepelu",
@@ -2735,6 +2672,13 @@
         "buts": 0
       },
       {
+        "nom": "Aaron Mayol",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "2008-03-04",
+        "buts": 0
+      },
+      {
         "nom": "Sergi Canós",
         "poste": "Offence",
         "nationalite": "Spain",
@@ -2777,10 +2721,17 @@
         "buts": 0
       },
       {
-        "nom": "Rodrigo Gamón",
-        "poste": null,
+        "nom": "David Otorbi",
+        "poste": "Offence",
         "nationalite": "Spain",
-        "naissance": "2008-07-04",
+        "naissance": "2007-10-16",
+        "buts": 0
+      },
+      {
+        "nom": "Aimar Blázquez",
+        "poste": "Offence",
+        "nationalite": "Spain",
+        "naissance": "2006-03-19",
         "buts": 0
       }
     ]
@@ -2895,6 +2846,13 @@
         "buts": 0
       },
       {
+        "nom": "Xanet Oláiz",
+        "poste": "Defence",
+        "nationalite": "Spain",
+        "naissance": "2005-07-18",
+        "buts": 0
+      },
+      {
         "nom": "Aleñà",
         "poste": "Midfield",
         "nationalite": "Spain",
@@ -2937,13 +2895,6 @@
         "buts": 0
       },
       {
-        "nom": "Tomas Mendes",
-        "poste": "Midfield",
-        "nationalite": "Spain",
-        "naissance": "2004-11-21",
-        "buts": 0
-      },
-      {
         "nom": "Selu Diallo",
         "poste": "Midfield",
         "nationalite": "Spain",
@@ -2969,13 +2920,6 @@
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "2003-01-05",
-        "buts": 0
-      },
-      {
-        "nom": "Ibón Martínez",
-        "poste": null,
-        "nationalite": "Spain",
-        "naissance": null,
         "buts": 0
       }
     ]
@@ -3052,6 +2996,13 @@
         "poste": "Defence",
         "nationalite": "Argentina",
         "naissance": "2002-01-08",
+        "buts": 0
+      },
+      {
+        "nom": "Ruben Sanchez",
+        "poste": "Defence",
+        "nationalite": "Spain",
+        "naissance": "2001-02-04",
         "buts": 0
       },
       {
@@ -3178,20 +3129,6 @@
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "2005-10-13",
-        "buts": 0
-      },
-      {
-        "nom": "Mínguez",
-        "poste": null,
-        "nationalite": "Spain",
-        "naissance": null,
-        "buts": 0
-      },
-      {
-        "nom": "Ruben Sanchez",
-        "poste": "null",
-        "nationalite": "Spain",
-        "naissance": "2001-02-04",
         "buts": 0
       }
     ]
@@ -3338,6 +3275,13 @@
         "poste": "Midfield",
         "nationalite": "Spain",
         "naissance": "2002-12-26",
+        "buts": 0
+      },
+      {
+        "nom": "Hugo Burcio",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "2006-10-31",
         "buts": 0
       },
       {
@@ -3576,34 +3520,6 @@
         "nationalite": "Belgium",
         "naissance": "2004-11-29",
         "buts": 0
-      },
-      {
-        "nom": "Adrián Pérez",
-        "poste": null,
-        "nationalite": "Spain",
-        "naissance": "2007-09-05",
-        "buts": 0
-      },
-      {
-        "nom": "Marc Scuri",
-        "poste": null,
-        "nationalite": "Spain",
-        "naissance": "2005-08-21",
-        "buts": 0
-      },
-      {
-        "nom": "Tamiou Kpebane",
-        "poste": null,
-        "nationalite": "Germany",
-        "naissance": "2006-05-03",
-        "buts": 0
-      },
-      {
-        "nom": "Jesús Morales",
-        "poste": null,
-        "nationalite": "Spain",
-        "naissance": "2007-06-24",
-        "buts": 0
       }
     ]
   },
@@ -3759,13 +3675,6 @@
         "buts": 0
       },
       {
-        "nom": "Teun Gijselhart",
-        "poste": "Midfield",
-        "nationalite": "Netherlands",
-        "naissance": "2005-04-06",
-        "buts": 0
-      },
-      {
         "nom": "Jonathan Asp-Jensen",
         "poste": "Midfield",
         "nationalite": "Denmark",
@@ -3836,7 +3745,7 @@
       },
       {
         "nom": "Pablo García",
-        "poste": "Defence",
+        "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "2000-06-05",
         "buts": 4
