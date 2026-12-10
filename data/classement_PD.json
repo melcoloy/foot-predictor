@@ -60,6 +60,18 @@
     "bc": 23
   },
   {
+    "equipe": "Athletic Club",
+    "court": "Athletic",
+    "logo": "https://crests.football-data.org/77.png",
+    "j": 15,
+    "g": 6,
+    "n": 5,
+    "p": 4,
+    "pts": 23,
+    "bp": 25,
+    "bc": 16
+  },
+  {
     "equipe": "Real Sociedad de Fútbol",
     "court": "Real Sociedad",
     "logo": "https://crests.football-data.org/92.png",
@@ -82,18 +94,6 @@
     "pts": 21,
     "bp": 24,
     "bc": 20
-  },
-  {
-    "equipe": "Athletic Club",
-    "court": "Athletic",
-    "logo": "https://crests.football-data.org/77.png",
-    "j": 14,
-    "g": 5,
-    "n": 5,
-    "p": 4,
-    "pts": 20,
-    "bp": 20,
-    "bc": 16
   },
   {
     "equipe": "Deportivo Alavés",
@@ -147,13 +147,13 @@
     "equipe": "Rayo Vallecano de Madrid",
     "court": "Rayo Vallecano",
     "logo": "https://crests.football-data.org/87.png",
-    "j": 14,
+    "j": 15,
     "g": 5,
     "n": 3,
-    "p": 6,
+    "p": 7,
     "pts": 18,
     "bp": 18,
-    "bc": 23
+    "bc": 28
   },
   {
     "equipe": "RCD Espanyol de Barcelona",

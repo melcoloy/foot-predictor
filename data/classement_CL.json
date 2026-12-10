@@ -1,5 +1,17 @@
 [
   {
+    "equipe": "Real Madrid CF",
+    "court": "Real Madrid",
+    "logo": "https://crests.football-data.org/86.png",
+    "j": 6,
+    "g": 6,
+    "n": 0,
+    "p": 0,
+    "pts": 18,
+    "bp": 22,
+    "bc": 10
+  },
+  {
     "equipe": "FC Barcelona",
     "court": "Barça",
     "logo": "https://crests.football-data.org/81.png",
@@ -9,18 +21,6 @@
     "p": 1,
     "pts": 15,
     "bp": 20,
-    "bc": 8
-  },
-  {
-    "equipe": "Real Madrid CF",
-    "court": "Real Madrid",
-    "logo": "https://crests.football-data.org/86.png",
-    "j": 5,
-    "g": 5,
-    "n": 0,
-    "p": 0,
-    "pts": 15,
-    "bp": 18,
     "bc": 8
   },
   {
@@ -60,28 +60,28 @@
     "bc": 6
   },
   {
+    "equipe": "Borussia Dortmund",
+    "court": "Dortmund",
+    "logo": "https://crests.football-data.org/4.png",
+    "j": 6,
+    "g": 4,
+    "n": 1,
+    "p": 1,
+    "pts": 13,
+    "bp": 10,
+    "bc": 7
+  },
+  {
     "equipe": "Liverpool FC",
     "court": "Liverpool",
     "logo": "https://crests.football-data.org/64.png",
-    "j": 5,
+    "j": 6,
     "g": 4,
     "n": 0,
-    "p": 1,
+    "p": 2,
     "pts": 12,
-    "bp": 17,
-    "bc": 10
-  },
-  {
-    "equipe": "Arsenal FC",
-    "court": "Arsenal",
-    "logo": "https://crests.football-data.org/57.png",
-    "j": 5,
-    "g": 3,
-    "n": 2,
-    "p": 0,
-    "pts": 11,
-    "bp": 9,
-    "bc": 4
+    "bp": 18,
+    "bc": 12
   },
   {
     "equipe": "Sporting Clube de Portugal",
@@ -94,6 +94,18 @@
     "pts": 11,
     "bp": 10,
     "bc": 6
+  },
+  {
+    "equipe": "Arsenal FC",
+    "court": "Arsenal",
+    "logo": "https://crests.football-data.org/57.png",
+    "j": 6,
+    "g": 3,
+    "n": 2,
+    "p": 1,
+    "pts": 11,
+    "bp": 11,
+    "bc": 8
   },
   {
     "equipe": "Aston Villa FC",
@@ -120,18 +132,6 @@
     "bc": 11
   },
   {
-    "equipe": "Borussia Dortmund",
-    "court": "Dortmund",
-    "logo": "https://crests.football-data.org/4.png",
-    "j": 5,
-    "g": 3,
-    "n": 1,
-    "p": 1,
-    "pts": 10,
-    "bp": 8,
-    "bc": 6
-  },
-  {
     "equipe": "Galatasaray SK",
     "court": "Galatasaray",
     "logo": "https://crests.football-data.org/610.png",
@@ -147,13 +147,25 @@
     "equipe": "FC Internazionale Milano",
     "court": "Inter",
     "logo": "https://crests.football-data.org/108.png",
-    "j": 5,
+    "j": 6,
     "g": 3,
     "n": 0,
-    "p": 2,
+    "p": 3,
     "pts": 9,
-    "bp": 10,
-    "bc": 6
+    "bp": 11,
+    "bc": 8
+  },
+  {
+    "equipe": "FC Porto",
+    "court": "Porto",
+    "logo": "https://crests.football-data.org/503.png",
+    "j": 6,
+    "g": 3,
+    "n": 0,
+    "p": 3,
+    "pts": 9,
+    "bp": 9,
+    "bc": 8
   },
   {
     "equipe": "Club Brugge KV",
@@ -180,6 +192,18 @@
     "bc": 16
   },
   {
+    "equipe": "Fenerbahçe SK",
+    "court": "Fenerbahçe",
+    "logo": "https://crests.football-data.org/613.png",
+    "j": 6,
+    "g": 2,
+    "n": 3,
+    "p": 1,
+    "pts": 9,
+    "bp": 9,
+    "bc": 13
+  },
+  {
     "equipe": "FC Bayern München",
     "court": "Bayern",
     "logo": "https://crests.football-data.org/5.png",
@@ -192,6 +216,18 @@
     "bc": 12
   },
   {
+    "equipe": "Club Atlético de Madrid",
+    "court": "Atleti",
+    "logo": "https://crests.football-data.org/78.png",
+    "j": 6,
+    "g": 2,
+    "n": 2,
+    "p": 2,
+    "pts": 8,
+    "bp": 7,
+    "bc": 6
+  },
+  {
     "equipe": "Manchester United FC",
     "court": "Man United",
     "logo": "https://crests.football-data.org/66.png",
@@ -201,18 +237,6 @@
     "p": 2,
     "pts": 8,
     "bp": 11,
-    "bc": 11
-  },
-  {
-    "equipe": "Fenerbahçe SK",
-    "court": "Fenerbahçe",
-    "logo": "https://crests.football-data.org/613.png",
-    "j": 5,
-    "g": 2,
-    "n": 2,
-    "p": 1,
-    "pts": 8,
-    "bp": 7,
     "bc": 11
   },
   {
@@ -228,28 +252,28 @@
     "bc": 5
   },
   {
+    "equipe": "LASK Linz",
+    "court": "LASK",
+    "logo": "https://crests.football-data.org/2016.png",
+    "j": 6,
+    "g": 2,
+    "n": 1,
+    "p": 3,
+    "pts": 7,
+    "bp": 12,
+    "bc": 12
+  },
+  {
     "equipe": "VfB Stuttgart",
     "court": "Stuttgart",
     "logo": "https://crests.football-data.org/10.png",
-    "j": 5,
+    "j": 6,
     "g": 2,
     "n": 1,
-    "p": 2,
+    "p": 3,
     "pts": 7,
     "bp": 7,
-    "bc": 6
-  },
-  {
-    "equipe": "Club Atlético de Madrid",
-    "court": "Atleti",
-    "logo": "https://crests.football-data.org/78.png",
-    "j": 5,
-    "g": 2,
-    "n": 1,
-    "p": 2,
-    "pts": 7,
-    "bp": 6,
-    "bc": 5
+    "bc": 7
   },
   {
     "equipe": "Viking FK",
@@ -288,16 +312,28 @@
     "bc": 13
   },
   {
+    "equipe": "Lille OSC",
+    "court": "Lille",
+    "logo": "https://crests.football-data.org/521.png",
+    "j": 6,
+    "g": 2,
+    "n": 1,
+    "p": 3,
+    "pts": 7,
+    "bp": 7,
+    "bc": 11
+  },
+  {
     "equipe": "FK Bodø/Glimt",
     "court": "Bodø/Glimt",
     "logo": "https://crests.football-data.org/5721.png",
-    "j": 5,
+    "j": 6,
     "g": 2,
     "n": 1,
-    "p": 2,
+    "p": 3,
     "pts": 7,
     "bp": 5,
-    "bc": 9
+    "bc": 13
   },
   {
     "equipe": "AS Roma",
@@ -312,28 +348,28 @@
     "bc": 10
   },
   {
-    "equipe": "LASK Linz",
-    "court": "LASK",
-    "logo": "https://crests.football-data.org/2016.png",
-    "j": 5,
+    "equipe": "Racing Club de Lens",
+    "court": "RC Lens",
+    "logo": "https://crests.football-data.org/546.png",
+    "j": 6,
     "g": 2,
     "n": 0,
-    "p": 3,
+    "p": 4,
     "pts": 6,
-    "bp": 10,
-    "bc": 10
+    "bp": 9,
+    "bc": 19
   },
   {
-    "equipe": "FC Porto",
-    "court": "Porto",
-    "logo": "https://crests.football-data.org/503.png",
-    "j": 5,
-    "g": 2,
-    "n": 0,
+    "equipe": "PSV",
+    "court": "PSV",
+    "logo": "https://crests.football-data.org/674.png",
+    "j": 6,
+    "g": 1,
+    "n": 2,
     "p": 3,
-    "pts": 6,
-    "bp": 7,
-    "bc": 7
+    "pts": 5,
+    "bp": 5,
+    "bc": 10
   },
   {
     "equipe": "SK Slavia Praha",
@@ -346,30 +382,6 @@
     "pts": 4,
     "bp": 10,
     "bc": 13
-  },
-  {
-    "equipe": "Lille OSC",
-    "court": "Lille",
-    "logo": "https://crests.football-data.org/521.png",
-    "j": 5,
-    "g": 1,
-    "n": 1,
-    "p": 3,
-    "pts": 4,
-    "bp": 6,
-    "bc": 11
-  },
-  {
-    "equipe": "PSV",
-    "court": "PSV",
-    "logo": "https://crests.football-data.org/674.png",
-    "j": 5,
-    "g": 1,
-    "n": 1,
-    "p": 3,
-    "pts": 4,
-    "bp": 4,
-    "bc": 9
   },
   {
     "equipe": "PAE AEK",
@@ -406,18 +418,6 @@
     "pts": 3,
     "bp": 7,
     "bc": 18
-  },
-  {
-    "equipe": "Racing Club de Lens",
-    "court": "RC Lens",
-    "logo": "https://crests.football-data.org/546.png",
-    "j": 5,
-    "g": 1,
-    "n": 0,
-    "p": 4,
-    "pts": 3,
-    "bp": 5,
-    "bc": 19
   },
   {
     "equipe": "ŠK Slovan Bratislava",

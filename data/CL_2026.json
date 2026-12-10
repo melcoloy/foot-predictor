@@ -1517,7 +1517,7 @@
   {
     "id": 575280,
     "date": "2026-12-09T20:00:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 6,
     "phase": "LEAGUE_STAGE",
     "dom": "Arsenal FC",
@@ -1526,13 +1526,13 @@
     "court_ext": "Real Madrid",
     "logo_dom": "https://crests.football-data.org/57.png",
     "logo_ext": "https://crests.football-data.org/86.png",
-    "buts_dom": 1,
-    "buts_ext": 2
+    "buts_dom": 2,
+    "buts_ext": 4
   },
   {
     "id": 575286,
     "date": "2026-12-09T20:00:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 6,
     "phase": "LEAGUE_STAGE",
     "dom": "Borussia Dortmund",
@@ -1541,13 +1541,13 @@
     "court_ext": "Inter",
     "logo_dom": "https://crests.football-data.org/4.png",
     "logo_ext": "https://crests.football-data.org/108.png",
-    "buts_dom": 0,
-    "buts_ext": 0
+    "buts_dom": 2,
+    "buts_ext": 1
   },
   {
     "id": 575290,
     "date": "2026-12-09T20:00:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 6,
     "phase": "LEAGUE_STAGE",
     "dom": "PSV",
@@ -1556,13 +1556,13 @@
     "court_ext": "Atleti",
     "logo_dom": "https://crests.football-data.org/674.png",
     "logo_ext": "https://crests.football-data.org/78.png",
-    "buts_dom": 0,
-    "buts_ext": 0
+    "buts_dom": 1,
+    "buts_ext": 1
   },
   {
     "id": 575295,
     "date": "2026-12-09T20:00:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 6,
     "phase": "LEAGUE_STAGE",
     "dom": "Liverpool FC",
@@ -1571,13 +1571,13 @@
     "court_ext": "Porto",
     "logo_dom": "https://crests.football-data.org/64.png",
     "logo_ext": "https://crests.football-data.org/503.png",
-    "buts_dom": 0,
-    "buts_ext": 0
+    "buts_dom": 1,
+    "buts_ext": 2
   },
   {
     "id": 575315,
     "date": "2026-12-09T20:00:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 6,
     "phase": "LEAGUE_STAGE",
     "dom": "Racing Club de Lens",
@@ -1586,13 +1586,13 @@
     "court_ext": "Bodø/Glimt",
     "logo_dom": "https://crests.football-data.org/546.png",
     "logo_ext": "https://crests.football-data.org/5721.png",
-    "buts_dom": 0,
+    "buts_dom": 4,
     "buts_ext": 0
   },
   {
     "id": 575317,
     "date": "2026-12-09T20:00:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 6,
     "phase": "LEAGUE_STAGE",
     "dom": "LASK Linz",
@@ -1601,13 +1601,13 @@
     "court_ext": "Fenerbahçe",
     "logo_dom": "https://crests.football-data.org/2016.png",
     "logo_ext": "https://crests.football-data.org/613.png",
-    "buts_dom": 0,
-    "buts_ext": 0
+    "buts_dom": 2,
+    "buts_ext": 2
   },
   {
     "id": 575322,
     "date": "2026-12-09T20:00:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 6,
     "phase": "LEAGUE_STAGE",
     "dom": "VfB Stuttgart",

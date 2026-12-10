@@ -1,151 +1,151 @@
 {
-  "mu": 1.3976535854097742,
-  "home": 1.3015366099362877,
-  "rho": -0.029779193929245454,
+  "mu": 1.4002085845498473,
+  "home": 1.2947878640567398,
+  "rho": -0.028865242955507145,
   "equipes": {
-    "Manchester United FC": {
-      "att": 1.2551,
-      "def": 0.9749
-    },
-    "RB Leipzig": {
-      "att": 1.2692,
-      "def": 0.942
-    },
-    "SSC Napoli": {
-      "att": 1.0619,
-      "def": 0.7821
-    },
-    "Real Madrid CF": {
-      "att": 1.6956,
-      "def": 0.6915
-    },
-    "FC Barcelona": {
-      "att": 2.1661,
-      "def": 0.7548
-    },
-    "Como 1907": {
-      "att": 1.2616,
-      "def": 0.6783
-    },
-    "Viking FK": {
-      "att": 1.1594,
-      "def": 1.0714
-    },
-    "PAE AEK": {
-      "att": 1.0112,
-      "def": 1.127
-    },
-    "Villarreal CF": {
-      "att": 1.302,
-      "def": 0.9675
-    },
-    "Real Betis Balompié": {
-      "att": 1.2212,
-      "def": 0.8903
-    },
-    "Galatasaray SK": {
-      "att": 1.1511,
-      "def": 0.9243
-    },
-    "SK Slavia Praha": {
-      "att": 0.9539,
-      "def": 1.0518
-    },
-    "Club Brugge KV": {
-      "att": 1.2074,
-      "def": 0.9817
-    },
-    "Aston Villa FC": {
-      "att": 1.2867,
-      "def": 0.8228
-    },
-    "Manchester City FC": {
-      "att": 1.5642,
-      "def": 0.7149
-    },
-    "FC Bayern München": {
-      "att": 1.9338,
-      "def": 0.7187
-    },
-    "Paris Saint-Germain FC": {
-      "att": 1.8835,
-      "def": 0.6559
-    },
-    "FC Internazionale Milano": {
-      "att": 1.6255,
-      "def": 0.7623
-    },
-    "Arsenal FC": {
-      "att": 1.4655,
-      "def": 0.4778
-    },
-    "LASK Linz": {
-      "att": 1.1119,
-      "def": 1.0518
-    },
-    "FC Porto": {
-      "att": 0.9928,
-      "def": 0.8878
-    },
-    "PSV": {
-      "att": 1.0888,
-      "def": 0.9748
-    },
-    "Sporting Clube de Portugal": {
-      "att": 1.135,
-      "def": 0.7185
-    },
-    "Sabah FK": {
-      "att": 0.9182,
-      "def": 1.231
-    },
     "Fenerbahçe SK": {
-      "att": 1.0152,
-      "def": 1.0806
+      "att": 1.04,
+      "def": 1.0749
     },
-    "Borussia Dortmund": {
-      "att": 1.2321,
-      "def": 0.7098
-    },
-    "Club Atlético de Madrid": {
-      "att": 1.3871,
-      "def": 0.7547
-    },
-    "Lille OSC": {
-      "att": 1.0452,
-      "def": 0.7682
-    },
-    "AS Roma": {
-      "att": 1.3826,
-      "def": 0.6899
-    },
-    "Liverpool FC": {
-      "att": 1.5103,
-      "def": 0.7525
-    },
-    "VfB Stuttgart": {
-      "att": 1.164,
-      "def": 0.9501
-    },
-    "Racing Club de Lens": {
-      "att": 1.2345,
-      "def": 1.0501
-    },
-    "FK Bodø/Glimt": {
-      "att": 1.0862,
-      "def": 0.9102
-    },
-    "Feyenoord Rotterdam": {
-      "att": 0.9553,
-      "def": 1.0512
-    },
-    "FK Shakhtar Donetsk": {
-      "att": 0.8496,
-      "def": 0.7971
+    "Manchester United FC": {
+      "att": 1.2539,
+      "def": 0.9853
     },
     "ŠK Slovan Bratislava": {
       "att": 0.6578,
-      "def": 1.4758
+      "def": 1.4815
+    },
+    "Racing Club de Lens": {
+      "att": 1.2694,
+      "def": 1.017
+    },
+    "FC Porto": {
+      "att": 1.0492,
+      "def": 0.8268
+    },
+    "VfB Stuttgart": {
+      "att": 1.1355,
+      "def": 0.9423
+    },
+    "Borussia Dortmund": {
+      "att": 1.2267,
+      "def": 0.703
+    },
+    "PSV": {
+      "att": 1.0717,
+      "def": 0.9478
+    },
+    "Arsenal FC": {
+      "att": 1.4693,
+      "def": 0.5065
+    },
+    "FC Bayern München": {
+      "att": 1.9222,
+      "def": 0.7179
+    },
+    "LASK Linz": {
+      "att": 1.0963,
+      "def": 1.0858
+    },
+    "Sabah FK": {
+      "att": 0.9184,
+      "def": 1.2309
+    },
+    "Como 1907": {
+      "att": 1.2592,
+      "def": 0.6787
+    },
+    "Viking FK": {
+      "att": 1.1607,
+      "def": 1.0755
+    },
+    "PAE AEK": {
+      "att": 1.0075,
+      "def": 1.126
+    },
+    "Aston Villa FC": {
+      "att": 1.2847,
+      "def": 0.8297
+    },
+    "Manchester City FC": {
+      "att": 1.5624,
+      "def": 0.7198
+    },
+    "FK Shakhtar Donetsk": {
+      "att": 0.8516,
+      "def": 0.7989
+    },
+    "SSC Napoli": {
+      "att": 1.0589,
+      "def": 0.783
+    },
+    "Real Betis Balompié": {
+      "att": 1.2273,
+      "def": 0.8901
+    },
+    "RB Leipzig": {
+      "att": 1.2628,
+      "def": 0.939
+    },
+    "SK Slavia Praha": {
+      "att": 0.9521,
+      "def": 1.0498
+    },
+    "Feyenoord Rotterdam": {
+      "att": 0.9605,
+      "def": 1.0498
+    },
+    "Club Atlético de Madrid": {
+      "att": 1.3797,
+      "def": 0.7508
+    },
+    "Liverpool FC": {
+      "att": 1.4919,
+      "def": 0.7669
+    },
+    "Club Brugge KV": {
+      "att": 1.2098,
+      "def": 0.9841
+    },
+    "FC Barcelona": {
+      "att": 2.1735,
+      "def": 0.7549
+    },
+    "Galatasaray SK": {
+      "att": 1.1498,
+      "def": 0.929
+    },
+    "Lille OSC": {
+      "att": 1.0421,
+      "def": 0.7397
+    },
+    "Paris Saint-Germain FC": {
+      "att": 1.8885,
+      "def": 0.6515
+    },
+    "FC Internazionale Milano": {
+      "att": 1.6129,
+      "def": 0.7671
+    },
+    "Sporting Clube de Portugal": {
+      "att": 1.1286,
+      "def": 0.7198
+    },
+    "AS Roma": {
+      "att": 1.379,
+      "def": 0.6901
+    },
+    "FK Bodø/Glimt": {
+      "att": 1.0247,
+      "def": 0.968
+    },
+    "Villarreal CF": {
+      "att": 1.3074,
+      "def": 0.9685
+    },
+    "Real Madrid CF": {
+      "att": 1.7357,
+      "def": 0.6943
     }
   }
 }

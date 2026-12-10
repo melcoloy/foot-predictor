@@ -2267,7 +2267,7 @@
   {
     "id": 564698,
     "date": "2026-12-09T19:00:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 8,
     "phase": "REGULAR_SEASON",
     "dom": "Rayo Vallecano de Madrid",
@@ -2277,7 +2277,7 @@
     "logo_dom": "https://crests.football-data.org/87.png",
     "logo_ext": "https://crests.football-data.org/77.png",
     "buts_dom": 0,
-    "buts_ext": 3
+    "buts_ext": 5
   },
   {
     "id": 564783,

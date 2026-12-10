@@ -15,7 +15,14 @@
         "poste": "Offence",
         "nationalite": "Guinea",
         "naissance": "1996-03-12",
-        "buts": 4
+        "buts": 5
+      },
+      {
+        "nom": "Maximilian Beier",
+        "poste": "Offence",
+        "nationalite": "Germany",
+        "naissance": "2002-10-17",
+        "buts": 2
       },
       {
         "nom": "Gregor Kobel",
@@ -190,13 +197,6 @@
         "poste": "Offence",
         "nationalite": "Portugal",
         "naissance": "2002-07-19",
-        "buts": 0
-      },
-      {
-        "nom": "Maximilian Beier",
-        "poste": "Offence",
-        "nationalite": "Germany",
-        "naissance": "2002-10-17",
         "buts": 0
       },
       {
@@ -617,6 +617,13 @@
     "entraineur": "Mikel Arteta",
     "effectif": [
       {
+        "nom": "Viktor Gyökeres",
+        "poste": "Offence",
+        "nationalite": "Sweden",
+        "naissance": "1998-06-04",
+        "buts": 3
+      },
+      {
         "nom": "Eberechi Eze",
         "poste": "Midfield",
         "nationalite": "England",
@@ -628,13 +635,6 @@
         "poste": "Midfield",
         "nationalite": "Norway",
         "naissance": "1998-12-17",
-        "buts": 2
-      },
-      {
-        "nom": "Viktor Gyökeres",
-        "poste": "Offence",
-        "nationalite": "Sweden",
-        "naissance": "1998-06-04",
         "buts": 2
       },
       {
@@ -1007,6 +1007,13 @@
     "entraineur": "Andoni Iraola",
     "effectif": [
       {
+        "nom": "Florian Wirtz",
+        "poste": "Midfield",
+        "nationalite": "Germany",
+        "naissance": "2003-05-03",
+        "buts": 3
+      },
+      {
         "nom": "Alexis Mac Allister",
         "poste": "Midfield",
         "nationalite": "Argentina",
@@ -1032,13 +1039,6 @@
         "poste": "Defence",
         "nationalite": "Uruguay",
         "naissance": "1999-03-07",
-        "buts": 2
-      },
-      {
-        "nom": "Florian Wirtz",
-        "poste": "Midfield",
-        "nationalite": "Germany",
-        "naissance": "2003-05-03",
         "buts": 2
       },
       {
@@ -2021,7 +2021,7 @@
         "poste": "Midfield",
         "nationalite": "England",
         "naissance": "2003-06-29",
-        "buts": 2
+        "buts": 3
       },
       {
         "nom": "Yan Diomandé",
@@ -2595,13 +2595,6 @@
         "buts": 2
       },
       {
-        "nom": "Bryan Cristante",
-        "poste": "Midfield",
-        "nationalite": "Italy",
-        "naissance": "1995-03-03",
-        "buts": 1
-      },
-      {
         "nom": "Pierluigi Gollini",
         "poste": "Goalkeeper",
         "nationalite": "Italy",
@@ -2697,6 +2690,13 @@
         "poste": "Midfield",
         "nationalite": "Italy",
         "naissance": "1996-06-19",
+        "buts": 0
+      },
+      {
+        "nom": "Bryan Cristante",
+        "poste": "Midfield",
+        "nationalite": "Italy",
+        "naissance": "1995-03-03",
         "buts": 0
       },
       {
@@ -3166,13 +3166,6 @@
         "buts": 2
       },
       {
-        "nom": "Rodrigo Zalazar",
-        "poste": "Midfield",
-        "nationalite": "Uruguay",
-        "naissance": "1999-08-12",
-        "buts": 1
-      },
-      {
         "nom": "Geny Catamo",
         "poste": "Offence",
         "nationalite": "Mozambique",
@@ -3268,6 +3261,13 @@
         "poste": "Defence",
         "nationalite": "Portugal",
         "naissance": "2005-07-12",
+        "buts": 0
+      },
+      {
+        "nom": "Rodrigo Zalazar",
+        "poste": "Midfield",
+        "nationalite": "Uruguay",
+        "naissance": "1999-08-12",
         "buts": 0
       },
       {
@@ -3946,17 +3946,17 @@
     "entraineur": "Yannick Cahuzac",
     "effectif": [
       {
-        "nom": "Ruben Aguilar",
-        "poste": "Defence",
-        "nationalite": "France",
-        "naissance": "1993-04-26",
-        "buts": 2
-      },
-      {
         "nom": "Florian Thauvin",
         "poste": "Offence",
         "nationalite": "France",
         "naissance": "1993-01-26",
+        "buts": 3
+      },
+      {
+        "nom": "Ruben Aguilar",
+        "poste": "Defence",
+        "nationalite": "France",
+        "naissance": "1993-04-26",
         "buts": 2
       },
       {
@@ -4392,6 +4392,13 @@
     "entraineur": "İsmail Kartal",
     "effectif": [
       {
+        "nom": "Mason Greenwood",
+        "poste": "Offence",
+        "nationalite": "England",
+        "naissance": "2001-10-01",
+        "buts": 3
+      },
+      {
         "nom": "Archie Brown",
         "poste": "Defence",
         "nationalite": "England",
@@ -4403,13 +4410,6 @@
         "poste": "Offence",
         "nationalite": "Kosovo",
         "naissance": "1994-04-24",
-        "buts": 2
-      },
-      {
-        "nom": "Mason Greenwood",
-        "poste": "Offence",
-        "nationalite": "England",
-        "naissance": "2001-10-01",
         "buts": 2
       },
       {
@@ -4615,13 +4615,6 @@
     "entraineur": "Peter Bosz",
     "effectif": [
       {
-        "nom": "Sergiño Dest",
-        "poste": "Defence",
-        "nationalite": "USA",
-        "naissance": "2000-11-03",
-        "buts": 1
-      },
-      {
         "nom": "Nick Olij",
         "poste": "Goalkeeper",
         "nationalite": "Netherlands",
@@ -4675,6 +4668,13 @@
         "poste": "Defence",
         "nationalite": "Netherlands",
         "naissance": "2000-07-18",
+        "buts": 0
+      },
+      {
+        "nom": "Sergiño Dest",
+        "poste": "Defence",
+        "nationalite": "USA",
+        "naissance": "2000-11-03",
         "buts": 0
       },
       {
@@ -6183,6 +6183,20 @@
         "buts": 2
       },
       {
+        "nom": "Samuel Adeniran",
+        "poste": "Offence",
+        "nationalite": "USA",
+        "naissance": "1998-09-30",
+        "buts": 2
+      },
+      {
+        "nom": "Christoph Lang",
+        "poste": "Offence",
+        "nationalite": "Austria",
+        "naissance": "2002-01-07",
+        "buts": 2
+      },
+      {
         "nom": "Tobias Schützenauer",
         "poste": "Goalkeeper",
         "nationalite": "Austria",
@@ -6313,20 +6327,6 @@
         "poste": "Offence",
         "nationalite": "Austria",
         "naissance": "1997-07-07",
-        "buts": 0
-      },
-      {
-        "nom": "Samuel Adeniran",
-        "poste": "Offence",
-        "nationalite": "USA",
-        "naissance": "1998-09-30",
-        "buts": 0
-      },
-      {
-        "nom": "Christoph Lang",
-        "poste": "Offence",
-        "nationalite": "Austria",
-        "naissance": "2002-01-07",
         "buts": 0
       },
       {
