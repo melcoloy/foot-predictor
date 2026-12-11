@@ -2303,13 +2303,6 @@
         "buts": 2
       },
       {
-        "nom": "Antonio Vergara",
-        "poste": "Midfield",
-        "nationalite": "Italy",
-        "naissance": "2003-01-16",
-        "buts": 1
-      },
-      {
         "nom": "Vanja Milinković-Savić",
         "poste": "Goalkeeper",
         "nationalite": "Serbia",
@@ -2429,6 +2422,13 @@
         "buts": 0
       },
       {
+        "nom": "Antonio Vergara",
+        "poste": "Midfield",
+        "nationalite": "Italy",
+        "naissance": "2003-01-16",
+        "buts": 0
+      },
+      {
         "nom": "Noa Lang",
         "poste": "Offence",
         "nationalite": "Netherlands",
@@ -2484,6 +2484,13 @@
         "buts": 3
       },
       {
+        "nom": "Nicolò Zaniolo",
+        "poste": "Offence",
+        "nationalite": "Italy",
+        "naissance": "1999-07-02",
+        "buts": 3
+      },
+      {
         "nom": "Hassane Kamara",
         "poste": "Defence",
         "nationalite": "Ivory Coast",
@@ -2491,10 +2498,10 @@
         "buts": 2
       },
       {
-        "nom": "Nicolò Zaniolo",
-        "poste": "Offence",
-        "nationalite": "Italy",
-        "naissance": "1999-07-02",
+        "nom": "James Abankwah",
+        "poste": "Defence",
+        "nationalite": "Ireland",
+        "naissance": "2004-01-16",
         "buts": 2
       },
       {
@@ -2565,13 +2572,6 @@
         "poste": "Defence",
         "nationalite": "Italy",
         "naissance": "2003-03-23",
-        "buts": 0
-      },
-      {
-        "nom": "James Abankwah",
-        "poste": "Defence",
-        "nationalite": "Ireland",
-        "naissance": "2004-01-16",
         "buts": 0
       },
       {
@@ -2965,6 +2965,13 @@
         "buts": 4
       },
       {
+        "nom": "Romano Schmid",
+        "poste": "Midfield",
+        "nationalite": "Austria",
+        "naissance": "2000-01-27",
+        "buts": 3
+      },
+      {
         "nom": "Giorgi Kvernadze",
         "poste": "Offence",
         "nationalite": "Georgia",
@@ -2972,24 +2979,17 @@
         "buts": 3
       },
       {
-        "nom": "Romano Schmid",
-        "poste": "Midfield",
-        "nationalite": "Austria",
-        "naissance": "2000-01-27",
-        "buts": 2
+        "nom": "Farés Ghedjemis",
+        "poste": "Offence",
+        "nationalite": "Algeria",
+        "naissance": "2002-09-06",
+        "buts": 3
       },
       {
         "nom": "Daniel Birligea",
         "poste": "Offence",
         "nationalite": "Romania",
         "naissance": "2000-04-19",
-        "buts": 2
-      },
-      {
-        "nom": "Farés Ghedjemis",
-        "poste": "Offence",
-        "nationalite": "Algeria",
-        "naissance": "2002-09-06",
         "buts": 2
       },
       {

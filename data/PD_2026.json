@@ -2282,7 +2282,7 @@
   {
     "id": 564783,
     "date": "2026-12-11T20:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "Elche CF",
@@ -2291,8 +2291,8 @@
     "court_ext": "Sevilla FC",
     "logo_dom": "https://crests.football-data.org/285.png",
     "logo_ext": "https://crests.football-data.org/559.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 0
   },
   {
     "id": 564782,

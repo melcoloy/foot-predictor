@@ -63,13 +63,13 @@
     "equipe": "Frosinone Calcio",
     "court": "Frosinone",
     "logo": "https://crests.football-data.org/470.png",
-    "j": 14,
-    "g": 7,
+    "j": 15,
+    "g": 8,
     "n": 3,
     "p": 4,
-    "pts": 24,
-    "bp": 32,
-    "bc": 24
+    "pts": 27,
+    "bp": 35,
+    "bc": 26
   },
   {
     "equipe": "Juventus FC",
@@ -219,13 +219,13 @@
     "equipe": "Udinese Calcio",
     "court": "Udinese",
     "logo": "https://crests.football-data.org/115.png",
-    "j": 14,
+    "j": 15,
     "g": 2,
     "n": 3,
-    "p": 9,
+    "p": 10,
     "pts": 9,
-    "bp": 14,
-    "bc": 30
+    "bp": 16,
+    "bc": 33
   },
   {
     "equipe": "Parma Calcio 1913",
