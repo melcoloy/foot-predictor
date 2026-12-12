@@ -1637,7 +1637,7 @@
   {
     "id": 565884,
     "date": "2026-12-12T14:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 13,
     "phase": "REGULAR_SEASON",
     "dom": "SC Paderborn 07",
@@ -1646,13 +1646,13 @@
     "court_ext": "Elversberg",
     "logo_dom": "https://crests.football-data.org/29.png",
     "logo_ext": "https://crests.football-data.org/719.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 4
   },
   {
     "id": 565886,
     "date": "2026-12-12T14:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 13,
     "phase": "REGULAR_SEASON",
     "dom": "VfB Stuttgart",
@@ -1661,13 +1661,13 @@
     "court_ext": "Union Berlin",
     "logo_dom": "https://crests.football-data.org/10.png",
     "logo_ext": "https://crests.football-data.org/28.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 2,
+    "buts_ext": 1
   },
   {
     "id": 565887,
     "date": "2026-12-12T14:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 13,
     "phase": "REGULAR_SEASON",
     "dom": "Borussia Dortmund",
@@ -1676,13 +1676,13 @@
     "court_ext": "Augsburg",
     "logo_dom": "https://crests.football-data.org/4.png",
     "logo_ext": "https://crests.football-data.org/16.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 4,
+    "buts_ext": 2
   },
   {
     "id": 565890,
     "date": "2026-12-12T14:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 13,
     "phase": "REGULAR_SEASON",
     "dom": "1. FC Köln",
@@ -1691,13 +1691,13 @@
     "court_ext": "RB Leipzig",
     "logo_dom": "https://crests.football-data.org/1.png",
     "logo_ext": "https://crests.football-data.org/721.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 4,
+    "buts_ext": 1
   },
   {
     "id": 565892,
     "date": "2026-12-12T17:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 13,
     "phase": "REGULAR_SEASON",
     "dom": "Borussia Mönchengladbach",
@@ -1706,8 +1706,8 @@
     "court_ext": "Frankfurt",
     "logo_dom": "https://crests.football-data.org/18.png",
     "logo_ext": "https://crests.football-data.org/19.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 2,
+    "buts_ext": 2
   },
   {
     "id": 565889,

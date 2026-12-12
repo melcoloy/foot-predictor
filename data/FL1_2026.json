@@ -1772,7 +1772,7 @@
   {
     "id": 559596,
     "date": "2026-12-12T16:15:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Paris Saint-Germain FC",
@@ -1781,13 +1781,13 @@
     "court_ext": "Paris FC",
     "logo_dom": "https://crests.football-data.org/524.png",
     "logo_ext": "https://crests.football-data.org/1045.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 2,
+    "buts_ext": 0
   },
   {
     "id": 559595,
     "date": "2026-12-12T19:45:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "OGC Nice",
@@ -1796,13 +1796,13 @@
     "court_ext": "RC Lens",
     "logo_dom": "https://crests.football-data.org/522.png",
     "logo_ext": "https://crests.football-data.org/546.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 2
   },
   {
     "id": 559597,
     "date": "2026-12-12T19:45:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Angers SCO",
@@ -1811,13 +1811,13 @@
     "court_ext": "Strasbourg",
     "logo_dom": "https://crests.football-data.org/532.png",
     "logo_ext": "https://crests.football-data.org/576.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 0
   },
   {
     "id": 559598,
     "date": "2026-12-12T19:45:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Stade Brestois 29",
@@ -1826,13 +1826,13 @@
     "court_ext": "Troyes",
     "logo_dom": "https://crests.football-data.org/512.png",
     "logo_ext": "https://crests.football-data.org/531.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 1
   },
   {
     "id": 559599,
     "date": "2026-12-12T19:45:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Le Havre AC",
@@ -1841,8 +1841,8 @@
     "court_ext": "Le Mans",
     "logo_dom": "https://crests.football-data.org/533.png",
     "logo_ext": "https://crests.football-data.org/535.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 2,
+    "buts_ext": 0
   },
   {
     "id": 559601,

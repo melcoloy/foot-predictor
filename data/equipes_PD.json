@@ -774,7 +774,7 @@
         "poste": "Offence",
         "nationalite": "Brazil",
         "naissance": "1996-12-14",
-        "buts": 21
+        "buts": 22
       },
       {
         "nom": "Lamine Yamal",
@@ -788,14 +788,14 @@
         "poste": "Midfield",
         "nationalite": "Spain",
         "naissance": "2003-05-11",
-        "buts": 8
+        "buts": 10
       },
       {
         "nom": "Gabriel Jesus",
         "poste": "Offence",
         "nationalite": "Brazil",
         "naissance": "1997-04-03",
-        "buts": 3
+        "buts": 5
       },
       {
         "nom": "Anthony Gordon",
@@ -805,17 +805,17 @@
         "buts": 3
       },
       {
-        "nom": "Dani Olmo",
-        "poste": "Midfield",
-        "nationalite": "Spain",
-        "naissance": "1998-05-07",
-        "buts": 2
-      },
-      {
         "nom": "Karim Adeyemi",
         "poste": "Offence",
         "nationalite": "Germany",
         "naissance": "2002-01-18",
+        "buts": 3
+      },
+      {
+        "nom": "Dani Olmo",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "1998-05-07",
         "buts": 2
       },
       {
@@ -1773,6 +1773,13 @@
         "buts": 4
       },
       {
+        "nom": "Petar Ratkov",
+        "poste": "Offence",
+        "nationalite": "Serbia",
+        "naissance": "2003-08-18",
+        "buts": 3
+      },
+      {
         "nom": "Adrián de la Fuente",
         "poste": "Defence",
         "nationalite": "Spain",
@@ -1792,13 +1799,6 @@
         "nationalite": "Cameroon",
         "naissance": "2003-10-14",
         "buts": 2
-      },
-      {
-        "nom": "Enzo Bardeli",
-        "poste": "Midfield",
-        "nationalite": "France",
-        "naissance": "2001-04-11",
-        "buts": 1
       },
       {
         "nom": "Maty Ryan",
@@ -1892,6 +1892,13 @@
         "buts": 0
       },
       {
+        "nom": "Enzo Bardeli",
+        "poste": "Midfield",
+        "nationalite": "France",
+        "naissance": "2001-04-11",
+        "buts": 0
+      },
+      {
         "nom": "Roger Brugué",
         "poste": "Offence",
         "nationalite": "Spain",
@@ -1910,13 +1917,6 @@
         "poste": "Offence",
         "nationalite": "Argentina",
         "naissance": "2004-04-03",
-        "buts": 0
-      },
-      {
-        "nom": "Petar Ratkov",
-        "poste": "Offence",
-        "nationalite": "Serbia",
-        "naissance": "2003-08-18",
         "buts": 0
       },
       {
@@ -1954,17 +1954,17 @@
         "buts": 5
       },
       {
-        "nom": "Bartra",
-        "poste": "Defence",
-        "nationalite": "Spain",
-        "naissance": "1991-01-15",
-        "buts": 3
-      },
-      {
         "nom": "Isco",
         "poste": "Midfield",
         "nationalite": "Spain",
         "naissance": "1992-04-21",
+        "buts": 4
+      },
+      {
+        "nom": "Bartra",
+        "poste": "Defence",
+        "nationalite": "Spain",
+        "naissance": "1991-01-15",
         "buts": 3
       },
       {
@@ -2348,6 +2348,13 @@
         "poste": "Midfield",
         "nationalite": "Senegal",
         "naissance": "1999-01-24",
+        "buts": 4
+      },
+      {
+        "nom": "Nicolas Pépé",
+        "poste": "Offence",
+        "nationalite": "Ivory Coast",
+        "naissance": "1995-05-29",
         "buts": 3
       },
       {
@@ -2362,13 +2369,6 @@
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "1993-07-29",
-        "buts": 2
-      },
-      {
-        "nom": "Nicolas Pépé",
-        "poste": "Offence",
-        "nationalite": "Ivory Coast",
-        "naissance": "1995-05-29",
         "buts": 2
       },
       {
@@ -2755,18 +2755,18 @@
         "buts": 7
       },
       {
+        "nom": "Toni Martínez",
+        "poste": "Offence",
+        "nationalite": "Spain",
+        "naissance": "1997-06-30",
+        "buts": 5
+      },
+      {
         "nom": "Mariano Díaz",
         "poste": "Offence",
         "nationalite": "Dominican Republic",
         "naissance": "1993-08-01",
         "buts": 4
-      },
-      {
-        "nom": "Toni Martínez",
-        "poste": "Offence",
-        "nationalite": "Spain",
-        "naissance": "1997-06-30",
-        "buts": 2
       },
       {
         "nom": "Ángel Pérez",
@@ -3741,7 +3741,7 @@
         "poste": "Offence",
         "nationalite": "Morocco",
         "naissance": "2005-02-23",
-        "buts": 12
+        "buts": 13
       },
       {
         "nom": "Pablo García",

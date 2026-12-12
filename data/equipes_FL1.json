@@ -1018,7 +1018,7 @@
         "poste": "Defence",
         "nationalite": "France",
         "naissance": "1992-09-25",
-        "buts": 3
+        "buts": 4
       },
       {
         "nom": "Mohammed Amoura",
@@ -1474,6 +1474,13 @@
         "buts": 2
       },
       {
+        "nom": "Vitinha",
+        "poste": "Midfield",
+        "nationalite": "Portugal",
+        "naissance": "2000-02-13",
+        "buts": 2
+      },
+      {
         "nom": "Ousmane Dembélé",
         "poste": "Offence",
         "nationalite": "France",
@@ -1493,13 +1500,6 @@
         "nationalite": "Belgium",
         "naissance": "2005-06-07",
         "buts": 2
-      },
-      {
-        "nom": "Vitinha",
-        "poste": "Midfield",
-        "nationalite": "Portugal",
-        "naissance": "2000-02-13",
-        "buts": 1
       },
       {
         "nom": "Matvei Safonov",
@@ -1639,13 +1639,6 @@
         "nationalite": "France",
         "naissance": "1998-06-12",
         "buts": 2
-      },
-      {
-        "nom": "Ibrahima Baldé",
-        "poste": "Offence",
-        "nationalite": "France",
-        "naissance": "2003-01-17",
-        "buts": 1
       },
       {
         "nom": "Benjamin Leroy",
@@ -1792,6 +1785,13 @@
         "poste": "Offence",
         "nationalite": "Denmark",
         "naissance": "2003-12-23",
+        "buts": 0
+      },
+      {
+        "nom": "Ibrahima Baldé",
+        "poste": "Offence",
+        "nationalite": "France",
+        "naissance": "2003-01-17",
         "buts": 0
       },
       {
@@ -2223,7 +2223,7 @@
         "poste": "Offence",
         "nationalite": "France",
         "naissance": "2001-07-15",
-        "buts": 5
+        "buts": 6
       },
       {
         "nom": "Prosper Peter",
@@ -2404,7 +2404,7 @@
         "poste": "Offence",
         "nationalite": "Nigeria",
         "naissance": "1998-12-27",
-        "buts": 5
+        "buts": 6
       },
       {
         "nom": "Mbwana Samatta",
@@ -2572,6 +2572,13 @@
         "poste": "Offence",
         "nationalite": "Japan",
         "naissance": "2002-10-15",
+        "buts": 0
+      },
+      {
+        "nom": "Ebroni Gnoan",
+        "poste": null,
+        "nationalite": "France",
+        "naissance": "2005-04-18",
         "buts": 0
       },
       {
@@ -2846,6 +2853,13 @@
         "buts": 2
       },
       {
+        "nom": "Florian Sotoca",
+        "poste": "Offence",
+        "nationalite": "France",
+        "naissance": "1990-10-25",
+        "buts": 2
+      },
+      {
         "nom": "Franjo Ivanovic",
         "poste": "Offence",
         "nationalite": "Austria",
@@ -3004,13 +3018,6 @@
         "poste": "Offence",
         "nationalite": "France",
         "naissance": "1998-01-16",
-        "buts": 0
-      },
-      {
-        "nom": "Florian Sotoca",
-        "poste": "Offence",
-        "nationalite": "France",
-        "naissance": "1990-10-25",
         "buts": 0
       },
       {

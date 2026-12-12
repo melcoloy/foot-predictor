@@ -2102,7 +2102,7 @@
   {
     "id": 560686,
     "date": "2026-12-12T15:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 15,
     "phase": "REGULAR_SEASON",
     "dom": "Ipswich Town FC",
@@ -2111,13 +2111,13 @@
     "court_ext": "Newcastle",
     "logo_dom": "https://crests.football-data.org/349.png",
     "logo_ext": "https://crests.football-data.org/67.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 3
   },
   {
     "id": 560690,
     "date": "2026-12-12T15:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 15,
     "phase": "REGULAR_SEASON",
     "dom": "Liverpool FC",
@@ -2126,13 +2126,13 @@
     "court_ext": "Leeds United",
     "logo_dom": "https://crests.football-data.org/64.png",
     "logo_ext": "https://crests.football-data.org/341.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 0
   },
   {
     "id": 560691,
     "date": "2026-12-12T15:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 15,
     "phase": "REGULAR_SEASON",
     "dom": "Fulham FC",
@@ -2141,13 +2141,13 @@
     "court_ext": "Brentford",
     "logo_dom": "https://crests.football-data.org/63.png",
     "logo_ext": "https://crests.football-data.org/402.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 2
   },
   {
     "id": 560689,
     "date": "2026-12-12T17:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 15,
     "phase": "REGULAR_SEASON",
     "dom": "Manchester City FC",
@@ -2156,8 +2156,8 @@
     "court_ext": "Chelsea",
     "logo_dom": "https://crests.football-data.org/65.png",
     "logo_ext": "https://crests.football-data.org/61.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 3,
+    "buts_ext": 3
   },
   {
     "id": 560682,

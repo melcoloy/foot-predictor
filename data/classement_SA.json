@@ -51,25 +51,25 @@
     "equipe": "Como 1907",
     "court": "Como 1907",
     "logo": "https://crests.football-data.org/7397.png",
-    "j": 14,
-    "g": 9,
+    "j": 15,
+    "g": 10,
     "n": 2,
     "p": 3,
-    "pts": 29,
-    "bp": 23,
-    "bc": 12
+    "pts": 32,
+    "bp": 25,
+    "bc": 13
   },
   {
     "equipe": "Frosinone Calcio",
     "court": "Frosinone",
     "logo": "https://crests.football-data.org/470.png",
-    "j": 15,
-    "g": 8,
+    "j": 14,
+    "g": 7,
     "n": 3,
     "p": 4,
-    "pts": 27,
-    "bp": 35,
-    "bc": 26
+    "pts": 24,
+    "bp": 32,
+    "bc": 24
   },
   {
     "equipe": "Juventus FC",
@@ -87,13 +87,13 @@
     "equipe": "Bologna FC 1909",
     "court": "Bologna",
     "logo": "https://crests.football-data.org/103.png",
-    "j": 14,
+    "j": 15,
     "g": 6,
     "n": 4,
-    "p": 4,
+    "p": 5,
     "pts": 22,
-    "bp": 18,
-    "bc": 15
+    "bp": 19,
+    "bc": 17
   },
   {
     "equipe": "SSC Napoli",
@@ -135,11 +135,11 @@
     "equipe": "Cagliari Calcio",
     "court": "Cagliari",
     "logo": "https://crests.football-data.org/104.png",
-    "j": 14,
+    "j": 15,
     "g": 5,
-    "n": 1,
+    "n": 2,
     "p": 8,
-    "pts": 16,
+    "pts": 17,
     "bp": 11,
     "bc": 21
   },
@@ -171,13 +171,13 @@
     "equipe": "US Lecce",
     "court": "Lecce",
     "logo": "https://crests.football-data.org/5890.png",
-    "j": 14,
+    "j": 15,
     "g": 4,
     "n": 1,
-    "p": 9,
+    "p": 10,
     "pts": 13,
     "bp": 14,
-    "bc": 27
+    "bc": 28
   },
   {
     "equipe": "ACF Fiorentina",
@@ -192,40 +192,40 @@
     "bc": 30
   },
   {
-    "equipe": "Venezia FC",
-    "court": "Venezia FC",
-    "logo": "https://crests.football-data.org/454.png",
-    "j": 14,
-    "g": 3,
-    "n": 1,
-    "p": 10,
-    "pts": 10,
-    "bp": 10,
-    "bc": 26
-  },
-  {
     "equipe": "US Sassuolo Calcio",
     "court": "Sassuolo",
     "logo": "https://crests.football-data.org/471.png",
-    "j": 14,
-    "g": 2,
+    "j": 15,
+    "g": 3,
     "n": 3,
     "p": 9,
-    "pts": 9,
-    "bp": 17,
+    "pts": 12,
+    "bp": 18,
     "bc": 33
+  },
+  {
+    "equipe": "Venezia FC",
+    "court": "Venezia FC",
+    "logo": "https://crests.football-data.org/454.png",
+    "j": 15,
+    "g": 3,
+    "n": 2,
+    "p": 10,
+    "pts": 11,
+    "bp": 10,
+    "bc": 26
   },
   {
     "equipe": "Udinese Calcio",
     "court": "Udinese",
     "logo": "https://crests.football-data.org/115.png",
-    "j": 15,
+    "j": 14,
     "g": 2,
     "n": 3,
-    "p": 10,
+    "p": 9,
     "pts": 9,
-    "bp": 16,
-    "bc": 33
+    "bp": 14,
+    "bc": 30
   },
   {
     "equipe": "Parma Calcio 1913",

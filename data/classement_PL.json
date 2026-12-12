@@ -15,25 +15,37 @@
     "equipe": "Manchester City FC",
     "court": "Man City",
     "logo": "https://crests.football-data.org/65.png",
-    "j": 14,
+    "j": 15,
     "g": 8,
-    "n": 3,
+    "n": 4,
     "p": 3,
-    "pts": 27,
-    "bp": 27,
-    "bc": 17
+    "pts": 28,
+    "bp": 30,
+    "bc": 20
   },
   {
     "equipe": "Liverpool FC",
     "court": "Liverpool",
     "logo": "https://crests.football-data.org/64.png",
-    "j": 14,
+    "j": 15,
     "g": 7,
-    "n": 4,
+    "n": 5,
     "p": 3,
-    "pts": 25,
+    "pts": 26,
     "bp": 21,
     "bc": 15
+  },
+  {
+    "equipe": "Brentford FC",
+    "court": "Brentford",
+    "logo": "https://crests.football-data.org/402.png",
+    "j": 15,
+    "g": 6,
+    "n": 7,
+    "p": 2,
+    "pts": 25,
+    "bp": 28,
+    "bc": 13
   },
   {
     "equipe": "Brighton & Hove Albion FC",
@@ -51,37 +63,25 @@
     "equipe": "Leeds United FC",
     "court": "Leeds United",
     "logo": "https://crests.football-data.org/341.png",
-    "j": 14,
+    "j": 15,
     "g": 6,
-    "n": 5,
+    "n": 6,
     "p": 3,
-    "pts": 23,
+    "pts": 24,
     "bp": 19,
     "bc": 12
-  },
-  {
-    "equipe": "Brentford FC",
-    "court": "Brentford",
-    "logo": "https://crests.football-data.org/402.png",
-    "j": 14,
-    "g": 5,
-    "n": 7,
-    "p": 2,
-    "pts": 22,
-    "bp": 26,
-    "bc": 13
   },
   {
     "equipe": "Chelsea FC",
     "court": "Chelsea",
     "logo": "https://crests.football-data.org/61.png",
-    "j": 14,
+    "j": 15,
     "g": 7,
-    "n": 1,
+    "n": 2,
     "p": 6,
-    "pts": 22,
-    "bp": 27,
-    "bc": 24
+    "pts": 23,
+    "bp": 30,
+    "bc": 27
   },
   {
     "equipe": "AFC Bournemouth",
@@ -94,6 +94,18 @@
     "pts": 22,
     "bp": 20,
     "bc": 17
+  },
+  {
+    "equipe": "Newcastle United FC",
+    "court": "Newcastle",
+    "logo": "https://crests.football-data.org/67.png",
+    "j": 15,
+    "g": 6,
+    "n": 4,
+    "p": 5,
+    "pts": 22,
+    "bp": 21,
+    "bc": 20
   },
   {
     "equipe": "Hull City AFC",
@@ -130,18 +142,6 @@
     "pts": 19,
     "bp": 21,
     "bc": 23
-  },
-  {
-    "equipe": "Newcastle United FC",
-    "court": "Newcastle",
-    "logo": "https://crests.football-data.org/67.png",
-    "j": 14,
-    "g": 5,
-    "n": 4,
-    "p": 5,
-    "pts": 19,
-    "bp": 18,
-    "bc": 20
   },
   {
     "equipe": "Everton FC",
@@ -183,25 +183,13 @@
     "equipe": "Fulham FC",
     "court": "Fulham",
     "logo": "https://crests.football-data.org/63.png",
-    "j": 14,
+    "j": 15,
     "g": 2,
     "n": 7,
-    "p": 5,
+    "p": 6,
     "pts": 13,
     "bp": 15,
-    "bc": 18
-  },
-  {
-    "equipe": "Ipswich Town FC",
-    "court": "Ipswich Town",
-    "logo": "https://crests.football-data.org/349.png",
-    "j": 14,
-    "g": 3,
-    "n": 3,
-    "p": 8,
-    "pts": 12,
-    "bp": 18,
-    "bc": 28
+    "bc": 20
   },
   {
     "equipe": "Sunderland AFC",
@@ -214,6 +202,18 @@
     "pts": 12,
     "bp": 10,
     "bc": 21
+  },
+  {
+    "equipe": "Ipswich Town FC",
+    "court": "Ipswich Town",
+    "logo": "https://crests.football-data.org/349.png",
+    "j": 15,
+    "g": 3,
+    "n": 3,
+    "p": 9,
+    "pts": 12,
+    "bp": 18,
+    "bc": 31
   },
   {
     "equipe": "Manchester United FC",

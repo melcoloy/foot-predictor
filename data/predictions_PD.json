@@ -41,7 +41,7 @@
     "logo_dom": "https://crests.football-data.org/84.png",
     "logo_ext": "https://crests.football-data.org/81.png",
     "lambda_dom": 0.9,
-    "lambda_ext": 3.75,
+    "lambda_ext": 3.74,
     "p1": 0.046,
     "pN": 0.087,
     "p2": 0.868,
@@ -1098,7 +1098,7 @@
     "logo_ext": "https://crests.football-data.org/263.png",
     "lambda_dom": 1.2,
     "lambda_ext": 1.68,
-    "p1": 0.265,
+    "p1": 0.266,
     "pN": 0.257,
     "p2": 0.477,
     "score_probable": "1-1"
@@ -1352,7 +1352,7 @@
     "court_ext": "Málaga",
     "logo_dom": "https://crests.football-data.org/88.png",
     "logo_ext": "https://crests.football-data.org/84.png",
-    "lambda_dom": 2.07,
+    "lambda_dom": 2.06,
     "lambda_ext": 1.06,
     "p1": 0.599,
     "pN": 0.221,
@@ -1865,7 +1865,7 @@
     "logo_dom": "https://crests.football-data.org/80.png",
     "logo_ext": "https://crests.football-data.org/5335.png",
     "lambda_dom": 1.82,
-    "lambda_ext": 1.1,
+    "lambda_ext": 1.09,
     "p1": 0.536,
     "pN": 0.245,
     "p2": 0.219,
@@ -1992,7 +1992,7 @@
     "court_ext": "Real Sociedad",
     "logo_dom": "https://crests.football-data.org/82.png",
     "logo_ext": "https://crests.football-data.org/92.png",
-    "lambda_dom": 1.11,
+    "lambda_dom": 1.12,
     "lambda_ext": 1.21,
     "p1": 0.327,
     "pN": 0.3,
@@ -2092,7 +2092,7 @@
     "lambda_ext": 1.63,
     "p1": 0.2,
     "pN": 0.264,
-    "p2": 0.537,
+    "p2": 0.536,
     "score_probable": "1-1"
   },
   {
@@ -2236,7 +2236,7 @@
     "lambda_ext": 1.44,
     "p1": 0.313,
     "pN": 0.276,
-    "p2": 0.412,
+    "p2": 0.411,
     "score_probable": "1-1"
   },
   {
@@ -2490,7 +2490,7 @@
     "logo_ext": "https://crests.football-data.org/86.png",
     "lambda_dom": 0.84,
     "lambda_ext": 1.93,
-    "p1": 0.15,
+    "p1": 0.151,
     "pN": 0.228,
     "p2": 0.621,
     "score_probable": "0-2"
@@ -2668,7 +2668,7 @@
     "lambda_ext": 1.57,
     "p1": 0.125,
     "pN": 0.263,
-    "p2": 0.612,
+    "p2": 0.611,
     "score_probable": "0-1"
   },
   {
@@ -3322,7 +3322,7 @@
     "logo_ext": "https://crests.football-data.org/77.png",
     "lambda_dom": 2.03,
     "lambda_ext": 1.04,
-    "p1": 0.596,
+    "p1": 0.595,
     "pN": 0.224,
     "p2": 0.18,
     "score_probable": "1-1"
@@ -3353,7 +3353,7 @@
     "logo_dom": "https://crests.football-data.org/559.png",
     "logo_ext": "https://crests.football-data.org/82.png",
     "lambda_dom": 1.38,
-    "lambda_ext": 0.71,
+    "lambda_ext": 0.72,
     "p1": 0.52,
     "pN": 0.295,
     "p2": 0.185,
@@ -3404,7 +3404,7 @@
     "lambda_ext": 1.1,
     "p1": 0.382,
     "pN": 0.299,
-    "p2": 0.319,
+    "p2": 0.32,
     "score_probable": "1-1"
   },
   {
@@ -3432,7 +3432,7 @@
     "court_ext": "Málaga",
     "logo_dom": "https://crests.football-data.org/81.png",
     "logo_ext": "https://crests.football-data.org/84.png",
-    "lambda_dom": 4.81,
+    "lambda_dom": 4.8,
     "lambda_ext": 0.7,
     "p1": 0.949,
     "pN": 0.037,
@@ -3499,7 +3499,7 @@
     "lambda_dom": 2.68,
     "lambda_ext": 0.68,
     "p1": 0.791,
-    "pN": 0.142,
+    "pN": 0.143,
     "p2": 0.066,
     "score_probable": "2-0"
   },
@@ -3608,7 +3608,7 @@
     "court_ext": "Barça",
     "logo_dom": "https://crests.football-data.org/82.png",
     "logo_ext": "https://crests.football-data.org/81.png",
-    "lambda_dom": 0.66,
+    "lambda_dom": 0.67,
     "lambda_ext": 2.22,
     "p1": 0.091,
     "pN": 0.186,
