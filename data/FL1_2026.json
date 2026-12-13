@@ -1757,7 +1757,7 @@
   {
     "id": 559602,
     "date": "2026-12-11T19:45:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "AJ Auxerre",
@@ -1766,8 +1766,8 @@
     "court_ext": "Toulouse",
     "logo_dom": "https://crests.football-data.org/519.png",
     "logo_ext": "https://crests.football-data.org/511.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 1
   },
   {
     "id": 559596,
@@ -1847,7 +1847,7 @@
   {
     "id": 559601,
     "date": "2026-12-13T14:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "FC Lorient",
@@ -1856,13 +1856,13 @@
     "court_ext": "Lille",
     "logo_dom": "https://crests.football-data.org/525.png",
     "logo_ext": "https://crests.football-data.org/521.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 2,
+    "buts_ext": 0
   },
   {
     "id": 559600,
     "date": "2026-12-13T16:15:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Stade Rennais FC 1901",
@@ -1871,13 +1871,13 @@
     "court_ext": "Monaco",
     "logo_dom": "https://crests.football-data.org/529.png",
     "logo_ext": "https://crests.football-data.org/548.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 4,
+    "buts_ext": 2
   },
   {
     "id": 559594,
     "date": "2026-12-13T19:45:00Z",
-    "statut": "TIMED",
+    "statut": "IN_PLAY",
     "journee": 14,
     "phase": "REGULAR_SEASON",
     "dom": "Olympique Lyonnais",
@@ -1886,8 +1886,8 @@
     "court_ext": "Marseille",
     "logo_dom": "https://crests.football-data.org/523.png",
     "logo_ext": "https://crests.football-data.org/516.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 2
   },
   {
     "id": 559587,

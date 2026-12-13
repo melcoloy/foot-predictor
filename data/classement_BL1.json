@@ -12,39 +12,39 @@
     "bc": 11
   },
   {
-    "equipe": "FC Bayern München",
-    "court": "Bayern",
-    "logo": "https://crests.football-data.org/5.png",
-    "j": 12,
-    "g": 7,
-    "n": 5,
-    "p": 0,
-    "pts": 26,
-    "bp": 31,
-    "bc": 10
-  },
-  {
     "equipe": "Bayer 04 Leverkusen",
     "court": "Leverkusen",
     "logo": "https://crests.football-data.org/3.png",
-    "j": 12,
-    "g": 8,
+    "j": 13,
+    "g": 9,
     "n": 1,
     "p": 3,
-    "pts": 25,
-    "bp": 29,
+    "pts": 28,
+    "bp": 32,
     "bc": 19
   },
   {
     "equipe": "SC Freiburg",
     "court": "Freiburg",
     "logo": "https://crests.football-data.org/17.png",
-    "j": 12,
-    "g": 7,
+    "j": 13,
+    "g": 8,
     "n": 3,
     "p": 2,
-    "pts": 24,
-    "bp": 24,
+    "pts": 27,
+    "bp": 28,
+    "bc": 14
+  },
+  {
+    "equipe": "FC Bayern München",
+    "court": "Bayern",
+    "logo": "https://crests.football-data.org/5.png",
+    "j": 13,
+    "g": 7,
+    "n": 5,
+    "p": 1,
+    "pts": 26,
+    "bp": 32,
     "bc": 13
   },
   {
@@ -75,13 +75,13 @@
     "equipe": "SV Werder Bremen",
     "court": "Bremen",
     "logo": "https://crests.football-data.org/12.png",
-    "j": 12,
+    "j": 13,
     "g": 5,
     "n": 4,
-    "p": 3,
+    "p": 4,
     "pts": 19,
     "bp": 25,
-    "bc": 20
+    "bc": 23
   },
   {
     "equipe": "SV 07 Elversberg",
@@ -135,25 +135,37 @@
     "equipe": "1. FSV Mainz 05",
     "court": "Mainz",
     "logo": "https://crests.football-data.org/15.png",
-    "j": 12,
+    "j": 13,
     "g": 5,
     "n": 1,
-    "p": 6,
+    "p": 7,
     "pts": 16,
-    "bp": 24,
+    "bp": 25,
+    "bc": 28
+  },
+  {
+    "equipe": "TSG 1899 Hoffenheim",
+    "court": "Hoffenheim",
+    "logo": "https://crests.football-data.org/2.png",
+    "j": 13,
+    "g": 5,
+    "n": 1,
+    "p": 7,
+    "pts": 16,
+    "bp": 20,
     "bc": 24
   },
   {
     "equipe": "Hamburger SV",
     "court": "HSV",
     "logo": "https://crests.football-data.org/7.png",
-    "j": 12,
+    "j": 13,
     "g": 5,
     "n": 1,
-    "p": 6,
+    "p": 7,
     "pts": 16,
-    "bp": 12,
-    "bc": 25
+    "bp": 13,
+    "bc": 28
   },
   {
     "equipe": "SC Paderborn 07",
@@ -168,28 +180,16 @@
     "bc": 21
   },
   {
-    "equipe": "TSG 1899 Hoffenheim",
-    "court": "Hoffenheim",
-    "logo": "https://crests.football-data.org/2.png",
-    "j": 12,
-    "g": 4,
-    "n": 1,
-    "p": 7,
-    "pts": 13,
-    "bp": 17,
-    "bc": 23
-  },
-  {
     "equipe": "FC Schalke 04",
     "court": "Schalke",
     "logo": "https://crests.football-data.org/6.png",
-    "j": 12,
-    "g": 1,
+    "j": 13,
+    "g": 2,
     "n": 4,
     "p": 7,
-    "pts": 7,
-    "bp": 6,
-    "bc": 20
+    "pts": 10,
+    "bp": 9,
+    "bc": 21
   },
   {
     "equipe": "1. FC Union Berlin",

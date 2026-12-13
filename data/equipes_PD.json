@@ -210,7 +210,7 @@
         "poste": "Defence",
         "nationalite": "Spain",
         "naissance": "1995-09-20",
-        "buts": 7
+        "buts": 8
       },
       {
         "nom": "Jonathan David",
@@ -401,13 +401,6 @@
         "buts": 10
       },
       {
-        "nom": "Kike Barja",
-        "poste": "Offence",
-        "nationalite": "Spain",
-        "naissance": "1997-04-04",
-        "buts": 1
-      },
-      {
         "nom": "Sergio Herrera",
         "poste": "Goalkeeper",
         "nationalite": "Spain",
@@ -538,6 +531,13 @@
         "poste": "Offence",
         "nationalite": "France",
         "naissance": "1996-03-29",
+        "buts": 0
+      },
+      {
+        "nom": "Kike Barja",
+        "poste": "Offence",
+        "nationalite": "Spain",
+        "naissance": "1997-04-04",
         "buts": 0
       },
       {
@@ -1373,7 +1373,7 @@
         "poste": "Offence",
         "nationalite": "France",
         "naissance": "1998-12-20",
-        "buts": 14
+        "buts": 15
       },
       {
         "nom": "Jude Bellingham",
@@ -2149,6 +2149,13 @@
         "buts": 6
       },
       {
+        "nom": "Mikel Oyarzabal",
+        "poste": "Offence",
+        "nationalite": "Spain",
+        "naissance": "1997-04-21",
+        "buts": 4
+      },
+      {
         "nom": "Gonçalo Guedes",
         "poste": "Offence",
         "nationalite": "Portugal",
@@ -2156,11 +2163,11 @@
         "buts": 3
       },
       {
-        "nom": "Mikel Oyarzabal",
-        "poste": "Offence",
+        "nom": "Carlos Soler",
+        "poste": "Midfield",
         "nationalite": "Spain",
-        "naissance": "1997-04-21",
-        "buts": 3
+        "naissance": "1997-01-02",
+        "buts": 2
       },
       {
         "nom": "Ander Barrenetxea",
@@ -2251,13 +2258,6 @@
         "poste": "Defence",
         "nationalite": "Spain",
         "naissance": "2004-06-30",
-        "buts": 0
-      },
-      {
-        "nom": "Carlos Soler",
-        "poste": "Midfield",
-        "nationalite": "Spain",
-        "naissance": "1997-01-02",
         "buts": 0
       },
       {
@@ -2525,24 +2525,24 @@
     "entraineur": "Javier Aguirre",
     "effectif": [
       {
-        "nom": "Pepelu",
-        "poste": "Midfield",
-        "nationalite": "Spain",
-        "naissance": "1998-08-11",
-        "buts": 2
-      },
-      {
         "nom": "Umar Sadiq",
         "poste": "Offence",
         "nationalite": "Nigeria",
         "naissance": "1997-02-02",
-        "buts": 2
+        "buts": 3
       },
       {
         "nom": "Arnaut Danjuma",
         "poste": "Offence",
         "nationalite": "Netherlands",
         "naissance": "1997-01-31",
+        "buts": 3
+      },
+      {
+        "nom": "Pepelu",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "1998-08-11",
         "buts": 2
       },
       {
@@ -3542,17 +3542,17 @@
         "buts": 7
       },
       {
-        "nom": "Mario Soriano",
-        "poste": "Midfield",
-        "nationalite": "Spain",
-        "naissance": "2002-04-22",
-        "buts": 2
-      },
-      {
         "nom": "Nsongo Tonfack",
         "poste": "Offence",
         "nationalite": "Cameroon",
         "naissance": "2004-09-21",
+        "buts": 3
+      },
+      {
+        "nom": "Mario Soriano",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "2002-04-22",
         "buts": 2
       },
       {

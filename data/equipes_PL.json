@@ -11,17 +11,24 @@
     "entraineur": "Mikel Arteta",
     "effectif": [
       {
-        "nom": "Kai Havertz",
-        "poste": "Offence",
-        "nationalite": "Germany",
-        "naissance": "1999-06-11",
-        "buts": 4
-      },
-      {
         "nom": "Martin Ødegaard",
         "poste": "Midfield",
         "nationalite": "Norway",
         "naissance": "1998-12-17",
+        "buts": 5
+      },
+      {
+        "nom": "Kai Havertz",
+        "poste": "Offence",
+        "nationalite": "Germany",
+        "naissance": "1999-06-11",
+        "buts": 5
+      },
+      {
+        "nom": "Bruno Guimarães",
+        "poste": "Midfield",
+        "nationalite": "Brazil",
+        "naissance": "1997-11-16",
         "buts": 3
       },
       {
@@ -36,13 +43,6 @@
         "poste": "Defence",
         "nationalite": "Brazil",
         "naissance": "1997-12-19",
-        "buts": 2
-      },
-      {
-        "nom": "Bruno Guimarães",
-        "poste": "Midfield",
-        "nationalite": "Brazil",
-        "naissance": "1997-11-16",
         "buts": 2
       },
       {
@@ -203,14 +203,21 @@
         "poste": "Offence",
         "nationalite": "Senegal",
         "naissance": "2001-06-20",
-        "buts": 6
+        "buts": 9
       },
       {
         "nom": "Alysson",
         "poste": "Offence",
         "nationalite": "Brazil",
         "naissance": "2006-05-05",
-        "buts": 4
+        "buts": 6
+      },
+      {
+        "nom": "Johan Manzambi",
+        "poste": "Midfield",
+        "nationalite": "Switzerland",
+        "naissance": "2005-10-14",
+        "buts": 3
       },
       {
         "nom": "John McGinn",
@@ -224,13 +231,6 @@
         "poste": "Midfield",
         "nationalite": "Brazil",
         "naissance": "2001-02-12",
-        "buts": 2
-      },
-      {
-        "nom": "Johan Manzambi",
-        "poste": "Midfield",
-        "nationalite": "Switzerland",
-        "naissance": "2005-10-14",
         "buts": 2
       },
       {
@@ -1408,7 +1408,7 @@
         "poste": "Offence",
         "nationalite": "Cameroon",
         "naissance": "1999-08-07",
-        "buts": 4
+        "buts": 5
       },
       {
         "nom": "Matheus Cunha",
@@ -1822,18 +1822,18 @@
         "buts": 3
       },
       {
+        "nom": "Wilson Isidor",
+        "poste": "Offence",
+        "nationalite": "Haiti",
+        "naissance": "2000-08-27",
+        "buts": 3
+      },
+      {
         "nom": "Brian Brobbey",
         "poste": "Offence",
         "nationalite": "Netherlands",
         "naissance": "2002-02-01",
         "buts": 3
-      },
-      {
-        "nom": "Wilson Isidor",
-        "poste": "Offence",
-        "nationalite": "Haiti",
-        "naissance": "2000-08-27",
-        "buts": 2
       },
       {
         "nom": "Nilson Angulo",
@@ -2881,6 +2881,13 @@
     "entraineur": "Oliver Glasner",
     "effectif": [
       {
+        "nom": "Liam Delap",
+        "poste": "Offence",
+        "nationalite": "England",
+        "naissance": "2003-02-08",
+        "buts": 4
+      },
+      {
         "nom": "Morgan Gibbs-White",
         "poste": "Midfield",
         "nationalite": "England",
@@ -2888,18 +2895,11 @@
         "buts": 3
       },
       {
-        "nom": "Liam Delap",
-        "poste": "Offence",
-        "nationalite": "England",
-        "naissance": "2003-02-08",
-        "buts": 3
-      },
-      {
         "nom": "Dan Ndoye",
         "poste": "Offence",
         "nationalite": "Switzerland",
         "naissance": "2000-10-25",
-        "buts": 2
+        "buts": 3
       },
       {
         "nom": "Igor Jesus",
@@ -3066,7 +3066,7 @@
         "poste": "Offence",
         "nationalite": "France",
         "naissance": "1997-06-28",
-        "buts": 3
+        "buts": 5
       },
       {
         "nom": "Yeremi Pino",
@@ -3289,6 +3289,13 @@
         "poste": "Midfield",
         "nationalite": "Germany",
         "naissance": "1991-06-15",
+        "buts": 5
+      },
+      {
+        "nom": "Charalampos Kostoulas",
+        "poste": "Offence",
+        "nationalite": "Greece",
+        "naissance": "2007-05-30",
         "buts": 4
       },
       {
@@ -3303,13 +3310,6 @@
         "poste": "Midfield",
         "nationalite": "England",
         "naissance": "2005-04-11",
-        "buts": 3
-      },
-      {
-        "nom": "Charalampos Kostoulas",
-        "poste": "Offence",
-        "nationalite": "Greece",
-        "naissance": "2007-05-30",
         "buts": 3
       },
       {

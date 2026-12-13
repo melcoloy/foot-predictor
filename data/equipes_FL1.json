@@ -370,7 +370,7 @@
         "poste": "Offence",
         "nationalite": "Algeria",
         "naissance": "2000-02-16",
-        "buts": 9
+        "buts": 11
       },
       {
         "nom": "Igor Paixão",
@@ -1227,7 +1227,7 @@
         "poste": "Defence",
         "nationalite": "Switzerland",
         "naissance": "2004-12-13",
-        "buts": 2
+        "buts": 3
       },
       {
         "nom": "Corentin Tolisso",
@@ -1641,6 +1641,20 @@
         "buts": 2
       },
       {
+        "nom": "Noah Mbamba",
+        "poste": "Midfield",
+        "nationalite": "Belgium",
+        "naissance": "2005-01-05",
+        "buts": 2
+      },
+      {
+        "nom": "Gabin Bernardeau",
+        "poste": "Midfield",
+        "nationalite": "France",
+        "naissance": "2006-01-24",
+        "buts": 2
+      },
+      {
         "nom": "Benjamin Leroy",
         "poste": "Goalkeeper",
         "nationalite": "France",
@@ -1739,13 +1753,6 @@
         "buts": 0
       },
       {
-        "nom": "Noah Mbamba",
-        "poste": "Midfield",
-        "nationalite": "Belgium",
-        "naissance": "2005-01-05",
-        "buts": 0
-      },
-      {
         "nom": "Theo Le Bris",
         "poste": "Midfield",
         "nationalite": "France",
@@ -1764,13 +1771,6 @@
         "poste": "Midfield",
         "nationalite": "Cameroon",
         "naissance": "2004-12-15",
-        "buts": 0
-      },
-      {
-        "nom": "Gabin Bernardeau",
-        "poste": "Midfield",
-        "nationalite": "France",
-        "naissance": "2006-01-24",
         "buts": 0
       },
       {
@@ -1826,14 +1826,14 @@
         "poste": "Offence",
         "nationalite": "France",
         "naissance": "2000-04-18",
-        "buts": 11
+        "buts": 12
       },
       {
         "nom": "Boulaye Dia",
         "poste": "Offence",
         "nationalite": "Senegal",
         "naissance": "1996-11-16",
-        "buts": 6
+        "buts": 7
       },
       {
         "nom": "Sebastian Szymański",
@@ -1850,11 +1850,18 @@
         "buts": 2
       },
       {
-        "nom": "Przemysław Frankowski",
-        "poste": "Defence",
-        "nationalite": "Poland",
-        "naissance": "1995-04-12",
-        "buts": 1
+        "nom": "Arnaud Nordin",
+        "poste": "Offence",
+        "nationalite": "France",
+        "naissance": "1998-06-17",
+        "buts": 2
+      },
+      {
+        "nom": "Eliezer Mayenda",
+        "poste": "Offence",
+        "nationalite": "Spain",
+        "naissance": "2005-05-08",
+        "buts": 2
       },
       {
         "nom": "Valentin Rongier",
@@ -1882,6 +1889,13 @@
         "poste": "Goalkeeper",
         "nationalite": "France",
         "naissance": "2006-07-18",
+        "buts": 0
+      },
+      {
+        "nom": "Przemysław Frankowski",
+        "poste": "Defence",
+        "nationalite": "Poland",
+        "naissance": "1995-04-12",
         "buts": 0
       },
       {
@@ -1969,24 +1983,10 @@
         "buts": 0
       },
       {
-        "nom": "Arnaud Nordin",
-        "poste": "Offence",
-        "nationalite": "France",
-        "naissance": "1998-06-17",
-        "buts": 0
-      },
-      {
         "nom": "Musa Al Taamari",
         "poste": "Offence",
         "nationalite": "Jordan",
         "naissance": "1997-06-10",
-        "buts": 0
-      },
-      {
-        "nom": "Eliezer Mayenda",
-        "poste": "Offence",
-        "nationalite": "Spain",
-        "naissance": "2005-05-08",
         "buts": 0
       },
       {
@@ -2036,13 +2036,6 @@
         "nationalite": "France",
         "naissance": "1993-03-14",
         "buts": 2
-      },
-      {
-        "nom": "Jérémy Le Douaron",
-        "poste": "Offence",
-        "nationalite": "France",
-        "naissance": "1998-04-21",
-        "buts": 1
       },
       {
         "nom": "Zacharie Boucher",
@@ -2164,6 +2157,13 @@
         "buts": 0
       },
       {
+        "nom": "Jérémy Le Douaron",
+        "poste": "Offence",
+        "nationalite": "France",
+        "naissance": "1998-04-21",
+        "buts": 0
+      },
+      {
         "nom": "Ibrahim Traoré",
         "poste": "Offence",
         "nationalite": "France",
@@ -2233,13 +2233,6 @@
         "buts": 2
       },
       {
-        "nom": "Carlens Arcus",
-        "poste": "Defence",
-        "nationalite": "Haiti",
-        "naissance": "1996-06-28",
-        "buts": 1
-      },
-      {
         "nom": "Branco van den Boomen",
         "poste": "Midfield",
         "nationalite": "Netherlands",
@@ -2272,6 +2265,13 @@
         "poste": "Goalkeeper",
         "nationalite": "Mali",
         "naissance": "2006-06-21",
+        "buts": 0
+      },
+      {
+        "nom": "Carlens Arcus",
+        "poste": "Defence",
+        "nationalite": "Haiti",
+        "naissance": "1996-06-28",
         "buts": 0
       },
       {
@@ -3055,6 +3055,13 @@
     "entraineur": "Filipe Luis",
     "effectif": [
       {
+        "nom": "Folarin Balogun",
+        "poste": "Offence",
+        "nationalite": "USA",
+        "naissance": "2001-07-03",
+        "buts": 4
+      },
+      {
         "nom": "Matthis Abline",
         "poste": "Offence",
         "nationalite": "France",
@@ -3074,13 +3081,6 @@
         "nationalite": "France",
         "naissance": "2004-08-28",
         "buts": 3
-      },
-      {
-        "nom": "Folarin Balogun",
-        "poste": "Offence",
-        "nationalite": "USA",
-        "naissance": "2001-07-03",
-        "buts": 2
       },
       {
         "nom": "Eric Dier",
@@ -3292,13 +3292,6 @@
         "buts": 2
       },
       {
-        "nom": "Diogo Lobão",
-        "poste": "Midfield",
-        "nationalite": "Portugal",
-        "naissance": "2006-01-20",
-        "buts": 1
-      },
-      {
         "nom": "Jacobo Ortega",
         "poste": "Offence",
         "nationalite": "Spain",
@@ -3408,6 +3401,13 @@
         "poste": "Midfield",
         "nationalite": "England",
         "naissance": "2005-09-15",
+        "buts": 0
+      },
+      {
+        "nom": "Diogo Lobão",
+        "poste": "Midfield",
+        "nationalite": "Portugal",
+        "naissance": "2006-01-20",
         "buts": 0
       },
       {

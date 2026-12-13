@@ -227,6 +227,13 @@
     "entraineur": "Christian Ilzer",
     "effectif": [
       {
+        "nom": "Adam Hložek",
+        "poste": "Offence",
+        "nationalite": "Czech Republic",
+        "naissance": "2002-07-25",
+        "buts": 4
+      },
+      {
         "nom": "Adam Daghim",
         "poste": "Offence",
         "nationalite": "Denmark",
@@ -248,17 +255,17 @@
         "buts": 2
       },
       {
-        "nom": "Adam Hložek",
-        "poste": "Offence",
-        "nationalite": "Czech Republic",
-        "naissance": "2002-07-25",
-        "buts": 2
-      },
-      {
         "nom": "Tim Lemperle",
         "poste": "Offence",
         "nationalite": "Germany",
         "naissance": "2002-02-05",
+        "buts": 2
+      },
+      {
+        "nom": "Fisnik Asllani",
+        "poste": "Offence",
+        "nationalite": "Kosovo",
+        "naissance": "2002-08-08",
         "buts": 2
       },
       {
@@ -402,13 +409,6 @@
         "buts": 0
       },
       {
-        "nom": "Fisnik Asllani",
-        "poste": "Offence",
-        "nationalite": "Kosovo",
-        "naissance": "2002-08-08",
-        "buts": 0
-      },
-      {
         "nom": "Max Moerstedt",
         "poste": "Offence",
         "nationalite": "Germany",
@@ -447,14 +447,14 @@
         "poste": "Offence",
         "nationalite": "Portugal",
         "naissance": "2005-03-19",
-        "buts": 2
+        "buts": 3
       },
       {
         "nom": "Christian Kofane",
         "poste": "Offence",
         "nationalite": "Cameroon",
         "naissance": "2006-07-26",
-        "buts": 2
+        "buts": 3
       },
       {
         "nom": "Facundo Medina",
@@ -893,7 +893,7 @@
         "poste": "Defence",
         "nationalite": "Germany",
         "naissance": "2003-06-16",
-        "buts": 2
+        "buts": 3
       },
       {
         "nom": "Ismael Saibari",
@@ -1934,17 +1934,17 @@
         "buts": 4
       },
       {
-        "nom": "Sheraldo Becker",
-        "poste": "Offence",
-        "nationalite": "Suriname",
-        "naissance": "1995-02-09",
-        "buts": 2
-      },
-      {
         "nom": "Ransford Königsdörffer",
         "poste": "Offence",
         "nationalite": "Ghana",
         "naissance": "2001-09-13",
+        "buts": 3
+      },
+      {
+        "nom": "Sheraldo Becker",
+        "poste": "Offence",
+        "nationalite": "Suriname",
+        "naissance": "1995-02-09",
         "buts": 2
       },
       {
@@ -2164,13 +2164,6 @@
         "buts": 2
       },
       {
-        "nom": "Arijon Ibrahimovic",
-        "poste": "Midfield",
-        "nationalite": "Germany",
-        "naissance": "2005-12-11",
-        "buts": 1
-      },
-      {
         "nom": "Finn Dahmen",
         "poste": "Goalkeeper",
         "nationalite": "Germany",
@@ -2276,6 +2269,13 @@
         "buts": 0
       },
       {
+        "nom": "Arijon Ibrahimovic",
+        "poste": "Midfield",
+        "nationalite": "Germany",
+        "naissance": "2005-12-11",
+        "buts": 0
+      },
+      {
         "nom": "Sima Suso",
         "poste": "Midfield",
         "nationalite": "Germany",
@@ -2335,14 +2335,14 @@
         "poste": "Offence",
         "nationalite": "Croatia",
         "naissance": "2003-03-31",
-        "buts": 6
+        "buts": 8
       },
       {
         "nom": "Yuito Suzuki",
         "poste": "Offence",
         "nationalite": "Japan",
         "naissance": "2001-10-25",
-        "buts": 5
+        "buts": 6
       },
       {
         "nom": "Maximilian Eggestein",
