@@ -593,20 +593,20 @@
         "poste": "Offence",
         "nationalite": "Montenegro",
         "naissance": "2000-04-05",
-        "buts": 9
-      },
-      {
-        "nom": "Franck Kessié",
-        "poste": "Midfield",
-        "nationalite": "Ivory Coast",
-        "naissance": "1996-12-19",
-        "buts": 3
+        "buts": 10
       },
       {
         "nom": "Eljif Elmas",
         "poste": "Midfield",
         "nationalite": "North Macedonia",
         "naissance": "1999-09-24",
+        "buts": 4
+      },
+      {
+        "nom": "Franck Kessié",
+        "poste": "Midfield",
+        "nationalite": "Ivory Coast",
+        "naissance": "1996-12-19",
         "buts": 3
       },
       {
@@ -621,6 +621,13 @@
         "poste": "Midfield",
         "nationalite": "Brazil",
         "naissance": "1989-03-13",
+        "buts": 2
+      },
+      {
+        "nom": "Gianluca Scamacca",
+        "poste": "Offence",
+        "nationalite": "Italy",
+        "naissance": "1999-01-01",
         "buts": 2
       },
       {
@@ -733,13 +740,6 @@
         "poste": "Midfield",
         "nationalite": "Poland",
         "naissance": "2002-01-23",
-        "buts": 0
-      },
-      {
-        "nom": "Gianluca Scamacca",
-        "poste": "Offence",
-        "nationalite": "Italy",
-        "naissance": "1999-01-01",
         "buts": 0
       },
       {
@@ -1613,17 +1613,17 @@
     "entraineur": "Luciano Spalletti",
     "effectif": [
       {
-        "nom": "Bremer",
-        "poste": "Defence",
-        "nationalite": "Brazil",
-        "naissance": "1997-03-18",
-        "buts": 3
-      },
-      {
         "nom": "Nick Woltemade",
         "poste": "Offence",
         "nationalite": "Germany",
         "naissance": "2002-02-14",
+        "buts": 4
+      },
+      {
+        "nom": "Bremer",
+        "poste": "Defence",
+        "nationalite": "Brazil",
+        "naissance": "1997-03-18",
         "buts": 3
       },
       {
@@ -2087,13 +2087,6 @@
         "buts": 2
       },
       {
-        "nom": "Nesta Elphege",
-        "poste": "Offence",
-        "nationalite": "France",
-        "naissance": "2001-01-09",
-        "buts": 2
-      },
-      {
         "nom": "Simone Ghidotti",
         "poste": "Goalkeeper",
         "nationalite": "Italy",
@@ -2245,6 +2238,13 @@
         "poste": "Offence",
         "nationalite": "Croatia",
         "naissance": "2003-02-11",
+        "buts": 0
+      },
+      {
+        "nom": "Nesta Elphege",
+        "poste": "Offence",
+        "nationalite": "France",
+        "naissance": "2001-01-09",
         "buts": 0
       },
       {

@@ -24,6 +24,18 @@
     "bc": 24
   },
   {
+    "equipe": "AC Milan",
+    "court": "Milan",
+    "logo": "https://crests.football-data.org/98.png",
+    "j": 15,
+    "g": 10,
+    "n": 4,
+    "p": 1,
+    "pts": 34,
+    "bp": 31,
+    "bc": 15
+  },
+  {
     "equipe": "AS Roma",
     "court": "Roma",
     "logo": "https://crests.football-data.org/100.png",
@@ -33,18 +45,6 @@
     "p": 2,
     "pts": 33,
     "bp": 41,
-    "bc": 14
-  },
-  {
-    "equipe": "AC Milan",
-    "court": "Milan",
-    "logo": "https://crests.football-data.org/98.png",
-    "j": 14,
-    "g": 10,
-    "n": 3,
-    "p": 1,
-    "pts": 33,
-    "bp": 30,
     "bc": 14
   },
   {
@@ -75,13 +75,13 @@
     "equipe": "Juventus FC",
     "court": "Juventus",
     "logo": "https://crests.football-data.org/109.png",
-    "j": 14,
+    "j": 15,
     "g": 7,
     "n": 3,
-    "p": 4,
+    "p": 5,
     "pts": 24,
-    "bp": 23,
-    "bc": 15
+    "bp": 24,
+    "bc": 17
   },
   {
     "equipe": "Bologna FC 1909",
@@ -96,40 +96,40 @@
     "bc": 17
   },
   {
-    "equipe": "SSC Napoli",
-    "court": "Napoli",
-    "logo": "https://crests.football-data.org/113.png",
-    "j": 14,
-    "g": 5,
-    "n": 4,
-    "p": 5,
-    "pts": 19,
-    "bp": 19,
-    "bc": 15
-  },
-  {
     "equipe": "Atalanta BC",
     "court": "Atalanta",
     "logo": "https://crests.football-data.org/102.png",
-    "j": 14,
-    "g": 5,
+    "j": 15,
+    "g": 6,
     "n": 4,
     "p": 5,
-    "pts": 19,
-    "bp": 25,
+    "pts": 22,
+    "bp": 28,
     "bc": 27
+  },
+  {
+    "equipe": "SSC Napoli",
+    "court": "Napoli",
+    "logo": "https://crests.football-data.org/113.png",
+    "j": 15,
+    "g": 5,
+    "n": 5,
+    "p": 5,
+    "pts": 20,
+    "bp": 20,
+    "bc": 16
   },
   {
     "equipe": "Genoa CFC",
     "court": "Genoa",
     "logo": "https://crests.football-data.org/107.png",
-    "j": 14,
+    "j": 15,
     "g": 5,
     "n": 2,
-    "p": 7,
+    "p": 8,
     "pts": 17,
     "bp": 15,
-    "bc": 22
+    "bc": 25
   },
   {
     "equipe": "Cagliari Calcio",
@@ -159,13 +159,13 @@
     "equipe": "AC Monza",
     "court": "Monza",
     "logo": "https://crests.football-data.org/5911.png",
-    "j": 14,
-    "g": 4,
+    "j": 15,
+    "g": 5,
     "n": 1,
     "p": 9,
-    "pts": 13,
-    "bp": 22,
-    "bc": 29
+    "pts": 16,
+    "bp": 24,
+    "bc": 30
   },
   {
     "equipe": "US Lecce",

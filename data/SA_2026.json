@@ -2207,7 +2207,7 @@
   {
     "id": 558489,
     "date": "2026-12-13T19:45:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 15,
     "phase": "REGULAR_SEASON",
     "dom": "SSC Napoli",
@@ -2222,7 +2222,7 @@
   {
     "id": 558497,
     "date": "2026-12-14T17:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 15,
     "phase": "REGULAR_SEASON",
     "dom": "Atalanta BC",
@@ -2231,13 +2231,13 @@
     "court_ext": "Genoa",
     "logo_dom": "https://crests.football-data.org/102.png",
     "logo_ext": "https://crests.football-data.org/107.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 3,
+    "buts_ext": 0
   },
   {
     "id": 558496,
     "date": "2026-12-14T19:45:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 15,
     "phase": "REGULAR_SEASON",
     "dom": "Juventus FC",
@@ -2246,8 +2246,8 @@
     "court_ext": "Monza",
     "logo_dom": "https://crests.football-data.org/109.png",
     "logo_ext": "https://crests.football-data.org/5911.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 2
   },
   {
     "id": 558482,

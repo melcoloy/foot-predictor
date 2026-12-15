@@ -601,7 +601,7 @@
     "logo_dom": "https://crests.football-data.org/29.png",
     "logo_ext": "https://crests.football-data.org/15.png",
     "lambda_dom": 1.66,
-    "lambda_ext": 1.37,
+    "lambda_ext": 1.38,
     "p1": 0.44,
     "pN": 0.247,
     "p2": 0.313,
@@ -634,7 +634,7 @@
     "logo_ext": "https://crests.football-data.org/5.png",
     "lambda_dom": 1.53,
     "lambda_ext": 2.47,
-    "p1": 0.226,
+    "p1": 0.227,
     "pN": 0.193,
     "p2": 0.58,
     "score_probable": "1-2"
@@ -731,7 +731,7 @@
     "lambda_dom": 2.23,
     "lambda_ext": 1.36,
     "p1": 0.567,
-    "pN": 0.207,
+    "pN": 0.208,
     "p2": 0.226,
     "score_probable": "2-1"
   },
@@ -872,9 +872,9 @@
     "court_ext": "Mainz",
     "logo_dom": "https://crests.football-data.org/19.png",
     "logo_ext": "https://crests.football-data.org/15.png",
-    "lambda_dom": 2.11,
+    "lambda_dom": 2.1,
     "lambda_ext": 1.52,
-    "p1": 0.509,
+    "p1": 0.508,
     "pN": 0.216,
     "p2": 0.275,
     "score_probable": "2-1"
@@ -924,7 +924,7 @@
     "lambda_ext": 2.01,
     "p1": 0.239,
     "pN": 0.223,
-    "p2": 0.539,
+    "p2": 0.538,
     "score_probable": "1-1"
   },
   {
@@ -1066,7 +1066,7 @@
     "logo_ext": "https://crests.football-data.org/6.png",
     "lambda_dom": 2.03,
     "lambda_ext": 1.12,
-    "p1": 0.58,
+    "p1": 0.579,
     "pN": 0.219,
     "p2": 0.201,
     "score_probable": "1-1"
@@ -1244,7 +1244,7 @@
     "lambda_ext": 1.16,
     "p1": 0.682,
     "pN": 0.173,
-    "p2": 0.145,
+    "p2": 0.146,
     "score_probable": "2-1"
   },
   {
@@ -1306,7 +1306,7 @@
     "logo_ext": "https://crests.football-data.org/7.png",
     "lambda_dom": 2.31,
     "lambda_ext": 0.98,
-    "p1": 0.67,
+    "p1": 0.669,
     "pN": 0.189,
     "p2": 0.141,
     "score_probable": "2-0"
@@ -1672,7 +1672,7 @@
     "court_ext": "Schalke",
     "logo_dom": "https://crests.football-data.org/721.png",
     "logo_ext": "https://crests.football-data.org/6.png",
-    "lambda_dom": 2.59,
+    "lambda_dom": 2.6,
     "lambda_ext": 0.92,
     "p1": 0.731,
     "pN": 0.162,
@@ -1832,7 +1832,7 @@
     "court_ext": "Hoffenheim",
     "logo_dom": "https://crests.football-data.org/6.png",
     "logo_ext": "https://crests.football-data.org/2.png",
-    "lambda_dom": 1.27,
+    "lambda_dom": 1.28,
     "lambda_ext": 1.56,
     "p1": 0.307,
     "pN": 0.257,
@@ -1884,7 +1884,7 @@
     "lambda_ext": 2.57,
     "p1": 0.151,
     "pN": 0.176,
-    "p2": 0.673,
+    "p2": 0.672,
     "score_probable": "1-2"
   },
   {
@@ -2106,7 +2106,7 @@
     "logo_ext": "https://crests.football-data.org/10.png",
     "lambda_dom": 1.87,
     "lambda_ext": 1.87,
-    "p1": 0.389,
+    "p1": 0.39,
     "pN": 0.221,
     "p2": 0.389,
     "score_probable": "1-1"
@@ -2186,7 +2186,7 @@
     "logo_ext": "https://crests.football-data.org/5.png",
     "lambda_dom": 1.09,
     "lambda_ext": 2.66,
-    "p1": 0.129,
+    "p1": 0.13,
     "pN": 0.165,
     "p2": 0.705,
     "score_probable": "1-2"
@@ -2202,7 +2202,7 @@
     "logo_ext": "https://crests.football-data.org/17.png",
     "lambda_dom": 1.73,
     "lambda_ext": 1.48,
-    "p1": 0.433,
+    "p1": 0.434,
     "pN": 0.24,
     "p2": 0.327,
     "score_probable": "1-1"
@@ -2460,7 +2460,7 @@
     "lambda_ext": 2.7,
     "p1": 0.132,
     "pN": 0.164,
-    "p2": 0.704,
+    "p2": 0.703,
     "score_probable": "1-2"
   },
   {
@@ -2489,9 +2489,9 @@
     "logo_dom": "https://crests.football-data.org/7.png",
     "logo_ext": "https://crests.football-data.org/719.png",
     "lambda_dom": 1.57,
-    "lambda_ext": 1.58,
-    "p1": 0.377,
-    "pN": 0.244,
+    "lambda_ext": 1.57,
+    "p1": 0.378,
+    "pN": 0.245,
     "p2": 0.378,
     "score_probable": "1-1"
   },
@@ -2938,7 +2938,7 @@
     "logo_ext": "https://crests.football-data.org/3.png",
     "lambda_dom": 1.1,
     "lambda_ext": 1.91,
-    "p1": 0.211,
+    "p1": 0.212,
     "pN": 0.23,
     "p2": 0.559,
     "score_probable": "1-1"
@@ -2968,7 +2968,7 @@
     "court_ext": "Frankfurt",
     "logo_dom": "https://crests.football-data.org/5.png",
     "logo_ext": "https://crests.football-data.org/19.png",
-    "lambda_dom": 3.89,
+    "lambda_dom": 3.88,
     "lambda_ext": 1.05,
     "p1": 0.86,
     "pN": 0.086,

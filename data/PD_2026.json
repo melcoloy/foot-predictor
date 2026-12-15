@@ -2402,7 +2402,7 @@
   {
     "id": 564780,
     "date": "2026-12-13T20:00:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "Real Madrid CF",
@@ -2411,13 +2411,13 @@
     "court_ext": "Osasuna",
     "logo_dom": "https://crests.football-data.org/86.png",
     "logo_ext": "https://crests.football-data.org/79.png",
-    "buts_dom": 1,
+    "buts_dom": 5,
     "buts_ext": 0
   },
   {
     "id": 564778,
     "date": "2026-12-14T20:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "RCD Espanyol de Barcelona",
@@ -2426,8 +2426,8 @@
     "court_ext": "Celta",
     "logo_dom": "https://crests.football-data.org/80.png",
     "logo_ext": "https://crests.football-data.org/558.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 1
   },
   {
     "id": 564797,
