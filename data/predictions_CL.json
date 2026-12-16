@@ -30,7 +30,7 @@
     "lambda_ext": 1.25,
     "p1": 0.585,
     "pN": 0.207,
-    "p2": 0.207,
+    "p2": 0.208,
     "score_probable": "2-1"
   },
   {
@@ -81,7 +81,7 @@
     "lambda_ext": 1.58,
     "p1": 0.472,
     "pN": 0.222,
-    "p2": 0.307,
+    "p2": 0.306,
     "score_probable": "1-1"
   },
   {
@@ -148,7 +148,7 @@
     "lambda_dom": 2.78,
     "lambda_ext": 0.7,
     "p1": 0.804,
-    "pN": 0.13,
+    "pN": 0.131,
     "p2": 0.065,
     "score_probable": "2-0"
   },
@@ -502,7 +502,7 @@
     "court_ext": "Aston Villa",
     "logo_dom": "https://crests.football-data.org/930.png",
     "logo_ext": "https://crests.football-data.org/58.png",
-    "lambda_dom": 1.4,
+    "lambda_dom": 1.41,
     "lambda_ext": 1.97,
     "p1": 0.272,
     "pN": 0.225,
