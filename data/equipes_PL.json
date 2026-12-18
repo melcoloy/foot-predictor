@@ -8,7 +8,7 @@
     "stade": "Emirates Stadium",
     "couleurs": "Red / White",
     "site": "http://www.arsenal.com",
-    "entraineur": "Mikel Arteta",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Martin Ødegaard",
@@ -177,13 +177,6 @@
         "nationalite": "England",
         "naissance": "2009-12-31",
         "buts": 0
-      },
-      {
-        "nom": "Maalik Hashi",
-        "poste": null,
-        "nationalite": "England",
-        "naissance": "2008-09-03",
-        "buts": 0
       }
     ]
   },
@@ -196,7 +189,7 @@
     "stade": "Villa Park",
     "couleurs": "Claret / Sky Blue",
     "site": "http://www.avfc.co.uk",
-    "entraineur": "Unai Emery",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Nicolas Jackson",
@@ -405,11 +398,11 @@
     "stade": "Stamford Bridge",
     "couleurs": "Royal Blue / White",
     "site": "http://www.chelseafc.com",
-    "entraineur": "Xabi Alonso",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Morgan Rogers",
-        "poste": "Midfield",
+        "poste": "Offence",
         "nationalite": "England",
         "naissance": "2002-07-26",
         "buts": 6
@@ -614,7 +607,7 @@
     "stade": "Goodison Park",
     "couleurs": "Blue / White",
     "site": "http://www.evertonfc.com",
-    "entraineur": "David Moyes",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Thierno Barry",
@@ -781,7 +774,7 @@
     "stade": "Craven Cottage",
     "couleurs": "White / Black",
     "site": "http://www.fulhamfc.com",
-    "entraineur": "Arbeloa",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Rodrigo Muniz",
@@ -964,20 +957,6 @@
         "nationalite": "Sweden",
         "naissance": "2007-07-04",
         "buts": 0
-      },
-      {
-        "nom": "Dan Casey",
-        "poste": null,
-        "nationalite": "England",
-        "naissance": "2006-11-18",
-        "buts": 0
-      },
-      {
-        "nom": "Dino Kaiser",
-        "poste": null,
-        "nationalite": "England",
-        "naissance": "2007-02-09",
-        "buts": 0
       }
     ]
   },
@@ -990,7 +969,7 @@
     "stade": "Anfield",
     "couleurs": "Red / White",
     "site": "http://www.liverpoolfc.tv",
-    "entraineur": "Andoni Iraola",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Alexander Isak",
@@ -1112,6 +1091,13 @@
         "buts": 0
       },
       {
+        "nom": "Luke Chambers",
+        "poste": "Defence",
+        "nationalite": "England",
+        "naissance": "2004-06-24",
+        "buts": 0
+      },
+      {
         "nom": "Giovanni Leoni",
         "poste": "Defence",
         "nationalite": "Italy",
@@ -1189,17 +1175,17 @@
         "buts": 0
       },
       {
+        "nom": "Jayden Danns",
+        "poste": "Offence",
+        "nationalite": "England",
+        "naissance": "2006-01-16",
+        "buts": 0
+      },
+      {
         "nom": "Rio Ngumoha",
         "poste": "Offence",
         "nationalite": "England",
         "naissance": "2008-08-29",
-        "buts": 0
-      },
-      {
-        "nom": "Joshua Sonni-Lambie",
-        "poste": null,
-        "nationalite": "England",
-        "naissance": "2007-11-16",
         "buts": 0
       }
     ]
@@ -1213,7 +1199,7 @@
     "stade": "Etihad Stadium",
     "couleurs": "Sky Blue / White",
     "site": "https://www.mancity.com",
-    "entraineur": "Enzo Maresca",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Erling Haaland",
@@ -1328,6 +1314,13 @@
         "buts": 0
       },
       {
+        "nom": "Kaden Braithwaite",
+        "poste": "Defence",
+        "nationalite": "England",
+        "naissance": "2008-03-25",
+        "buts": 0
+      },
+      {
         "nom": "Mateo Kovačić",
         "poste": "Midfield",
         "nationalite": "Croatia",
@@ -1353,6 +1346,13 @@
         "poste": "Midfield",
         "nationalite": "France",
         "naissance": "2007-10-02",
+        "buts": 0
+      },
+      {
+        "nom": "Floyd Samba",
+        "poste": "Midfield",
+        "nationalite": "France",
+        "naissance": "2009-01-15",
         "buts": 0
       },
       {
@@ -1394,7 +1394,7 @@
     "stade": "Old Trafford",
     "couleurs": "Red / White",
     "site": "http://www.manutd.com",
-    "entraineur": "Michael Carrick",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Bruno Fernandes",
@@ -1598,13 +1598,6 @@
         "nationalite": "England",
         "naissance": "2007-04-14",
         "buts": 0
-      },
-      {
-        "nom": "Daniel Armer",
-        "poste": null,
-        "nationalite": "England",
-        "naissance": "2007-10-22",
-        "buts": 0
       }
     ]
   },
@@ -1617,7 +1610,7 @@
     "stade": "St. James' Park",
     "couleurs": "Black / White",
     "site": "http://www.nufc.co.uk",
-    "entraineur": "Matthias Jaissle",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Harvey Barnes",
@@ -1793,13 +1786,6 @@
         "nationalite": "Ivory Coast",
         "naissance": "2006-03-02",
         "buts": 0
-      },
-      {
-        "nom": "Afner Cá",
-        "poste": null,
-        "nationalite": "Guinea-Bissau",
-        "naissance": "2007-07-08",
-        "buts": 0
       }
     ]
   },
@@ -1812,7 +1798,7 @@
     "stade": "Stadium of Light",
     "couleurs": "Red / White",
     "site": "http://www.safc.com",
-    "entraineur": "Regis Le Bris",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Enzo Le Fée",
@@ -1997,6 +1983,13 @@
         "buts": 0
       },
       {
+        "nom": "Timur Tuterov",
+        "poste": "Offence",
+        "nationalite": "Ukraine",
+        "naissance": "2005-06-11",
+        "buts": 0
+      },
+      {
         "nom": "Chemsdine Talbi",
         "poste": "Offence",
         "nationalite": "Morocco",
@@ -2008,20 +2001,6 @@
         "poste": "Offence",
         "nationalite": "Ivory Coast",
         "naissance": "2005-02-09",
-        "buts": 0
-      },
-      {
-        "nom": "Archie Lightfoot",
-        "poste": null,
-        "nationalite": "England",
-        "naissance": "2008-01-01",
-        "buts": 0
-      },
-      {
-        "nom": "Joe Cowan",
-        "poste": null,
-        "nationalite": "England",
-        "naissance": "2008-09-12",
         "buts": 0
       }
     ]
@@ -2251,7 +2230,7 @@
     "stade": "Kingston Communications Stadium",
     "couleurs": "Orange / Black",
     "site": "http://www.hullcitytigers.com",
-    "entraineur": "Sergej Jakirović",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Oliver McBurnie",
@@ -2415,6 +2394,13 @@
         "buts": 0
       },
       {
+        "nom": "Matt Crooks",
+        "poste": "Midfield",
+        "nationalite": "England",
+        "naissance": "1994-01-20",
+        "buts": 0
+      },
+      {
         "nom": "Óscar Zambrano",
         "poste": "Midfield",
         "nationalite": "Ecuador",
@@ -2488,7 +2474,7 @@
     "stade": "Elland Road",
     "couleurs": "White / Blue",
     "site": "http://www.leedsunited.com",
-    "entraineur": "Daniel Farke",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Dominic Calvert-Lewin",
@@ -2669,7 +2655,7 @@
     "stade": "Portman Road Stadium",
     "couleurs": "Blue / White",
     "site": "http://www.itfc.co.uk",
-    "entraineur": "Gary O'Neil",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Leif Davis",
@@ -2878,7 +2864,7 @@
     "stade": "The City Ground",
     "couleurs": "Red / White",
     "site": "http://www.nottinghamforest.co.uk",
-    "entraineur": "Oliver Glasner",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Liam Delap",
@@ -2979,6 +2965,13 @@
         "buts": 0
       },
       {
+        "nom": "Ousmane Diomande",
+        "poste": "Defence",
+        "nationalite": "Ivory Coast",
+        "naissance": "2003-12-04",
+        "buts": 0
+      },
+      {
         "nom": "Murillo",
         "poste": "Defence",
         "nationalite": "Brazil",
@@ -3040,13 +3033,6 @@
         "nationalite": "France",
         "naissance": "2002-01-20",
         "buts": 0
-      },
-      {
-        "nom": "Grady McDonnell",
-        "poste": null,
-        "nationalite": "Ireland",
-        "naissance": "2008-02-17",
-        "buts": 0
       }
     ]
   },
@@ -3059,7 +3045,7 @@
     "stade": "Selhurst Park",
     "couleurs": "Red / Blue",
     "site": "http://www.cpfc.co.uk",
-    "entraineur": "Pierre Sage",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Jean-Philippe Mateta",
@@ -3216,13 +3202,6 @@
         "buts": 0
       },
       {
-        "nom": "Nathanael Kalembo",
-        "poste": "Midfield",
-        "nationalite": "England",
-        "naissance": "2010-10-28",
-        "buts": 0
-      },
-      {
         "nom": "Ismaïla Sarr",
         "poste": "Offence",
         "nationalite": "Senegal",
@@ -3263,13 +3242,6 @@
         "nationalite": "USA",
         "naissance": "2007-03-22",
         "buts": 0
-      },
-      {
-        "nom": "Charlie Walker-Smith",
-        "poste": null,
-        "nationalite": "Wales",
-        "naissance": "2007-09-19",
-        "buts": 0
       }
     ]
   },
@@ -3282,7 +3254,7 @@
     "stade": "The American Express Community Stadium",
     "couleurs": "Blue / White",
     "site": "http://www.seagulls.co.uk",
-    "entraineur": "Fabian Hürzeler",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Pascal Groß",
@@ -3314,7 +3286,7 @@
       },
       {
         "nom": "Maxim De Cuyper",
-        "poste": "Defence",
+        "poste": "Midfield",
         "nationalite": "Belgium",
         "naissance": "2000-12-22",
         "buts": 2
@@ -3505,7 +3477,7 @@
     "stade": "Griffin Park",
     "couleurs": "Red / White / Black",
     "site": "http://www.brentfordfc.co.uk",
-    "entraineur": "Keith Andrews",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Keane Lewis-Potter",
@@ -3721,7 +3693,7 @@
     "stade": "Vitality Stadium",
     "couleurs": "Red / Black",
     "site": "http://www.afcb.co.uk",
-    "entraineur": "Marco Rose",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Marcus Tavernier",
@@ -3930,7 +3902,7 @@
     "stade": "Coventry Building Society Arena",
     "couleurs": "Sky Blue / White",
     "site": "http://www.ccfc.co.uk",
-    "entraineur": "Frank Lampard",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Jack Rudoni",

@@ -217,7 +217,7 @@
     "logo_dom": "https://crests.football-data.org/2.png",
     "logo_ext": "https://crests.football-data.org/719.png",
     "lambda_dom": 2.32,
-    "lambda_ext": 1.49,
+    "lambda_ext": 1.48,
     "p1": 0.559,
     "pN": 0.203,
     "p2": 0.238,
@@ -444,7 +444,7 @@
     "lambda_ext": 1.28,
     "p1": 0.607,
     "pN": 0.198,
-    "p2": 0.195,
+    "p2": 0.196,
     "score_probable": "2-1"
   },
   {
@@ -552,7 +552,7 @@
     "court_ext": "Elversberg",
     "logo_dom": "https://crests.football-data.org/12.png",
     "logo_ext": "https://crests.football-data.org/719.png",
-    "lambda_dom": 1.88,
+    "lambda_dom": 1.87,
     "lambda_ext": 1.54,
     "p1": 0.453,
     "pN": 0.23,
@@ -720,23 +720,7 @@
     "score_probable": "1-1"
   },
   {
-    "date": "2027-01-30T00:00:00Z",
-    "journee": 19,
-    "dom": "SV 07 Elversberg",
-    "ext": "Borussia Mönchengladbach",
-    "court_dom": "Elversberg",
-    "court_ext": "M'gladbach",
-    "logo_dom": "https://crests.football-data.org/719.png",
-    "logo_ext": "https://crests.football-data.org/18.png",
-    "lambda_dom": 2.22,
-    "lambda_ext": 1.36,
-    "p1": 0.567,
-    "pN": 0.208,
-    "p2": 0.226,
-    "score_probable": "2-1"
-  },
-  {
-    "date": "2027-01-30T00:00:00Z",
+    "date": "2027-01-29T19:30:00Z",
     "journee": 19,
     "dom": "FC Augsburg",
     "ext": "Eintracht Frankfurt",
@@ -752,7 +736,23 @@
     "score_probable": "2-1"
   },
   {
-    "date": "2027-01-30T00:00:00Z",
+    "date": "2027-01-30T14:30:00Z",
+    "journee": 19,
+    "dom": "SV 07 Elversberg",
+    "ext": "Borussia Mönchengladbach",
+    "court_dom": "Elversberg",
+    "court_ext": "M'gladbach",
+    "logo_dom": "https://crests.football-data.org/719.png",
+    "logo_ext": "https://crests.football-data.org/18.png",
+    "lambda_dom": 2.22,
+    "lambda_ext": 1.36,
+    "p1": 0.567,
+    "pN": 0.208,
+    "p2": 0.226,
+    "score_probable": "2-1"
+  },
+  {
+    "date": "2027-01-30T14:30:00Z",
     "journee": 19,
     "dom": "1. FSV Mainz 05",
     "ext": "Hamburger SV",
@@ -768,7 +768,7 @@
     "score_probable": "1-1"
   },
   {
-    "date": "2027-01-30T00:00:00Z",
+    "date": "2027-01-30T14:30:00Z",
     "journee": 19,
     "dom": "RB Leipzig",
     "ext": "SV Werder Bremen",
@@ -784,39 +784,7 @@
     "score_probable": "2-1"
   },
   {
-    "date": "2027-01-30T00:00:00Z",
-    "journee": 19,
-    "dom": "1. FC Köln",
-    "ext": "VfB Stuttgart",
-    "court_dom": "1. FC Köln",
-    "court_ext": "Stuttgart",
-    "logo_dom": "https://crests.football-data.org/1.png",
-    "logo_ext": "https://crests.football-data.org/10.png",
-    "lambda_dom": 1.59,
-    "lambda_ext": 1.63,
-    "p1": 0.371,
-    "pN": 0.241,
-    "p2": 0.388,
-    "score_probable": "1-1"
-  },
-  {
-    "date": "2027-01-30T00:00:00Z",
-    "journee": 19,
-    "dom": "1. FC Union Berlin",
-    "ext": "Bayer 04 Leverkusen",
-    "court_dom": "Union Berlin",
-    "court_ext": "Leverkusen",
-    "logo_dom": "https://crests.football-data.org/28.png",
-    "logo_ext": "https://crests.football-data.org/3.png",
-    "lambda_dom": 1.16,
-    "lambda_ext": 2.09,
-    "p1": 0.202,
-    "pN": 0.215,
-    "p2": 0.584,
-    "score_probable": "1-2"
-  },
-  {
-    "date": "2027-01-30T00:00:00Z",
+    "date": "2027-01-30T14:30:00Z",
     "journee": 19,
     "dom": "SC Freiburg",
     "ext": "SC Paderborn 07",
@@ -832,7 +800,39 @@
     "score_probable": "1-1"
   },
   {
-    "date": "2027-01-30T00:00:00Z",
+    "date": "2027-01-30T17:30:00Z",
+    "journee": 19,
+    "dom": "FC Bayern München",
+    "ext": "FC Schalke 04",
+    "court_dom": "Bayern",
+    "court_ext": "Schalke",
+    "logo_dom": "https://crests.football-data.org/5.png",
+    "logo_ext": "https://crests.football-data.org/6.png",
+    "lambda_dom": 3.55,
+    "lambda_ext": 0.68,
+    "p1": 0.885,
+    "pN": 0.08,
+    "p2": 0.035,
+    "score_probable": "3-0"
+  },
+  {
+    "date": "2027-01-31T14:30:00Z",
+    "journee": 19,
+    "dom": "1. FC Union Berlin",
+    "ext": "Bayer 04 Leverkusen",
+    "court_dom": "Union Berlin",
+    "court_ext": "Leverkusen",
+    "logo_dom": "https://crests.football-data.org/28.png",
+    "logo_ext": "https://crests.football-data.org/3.png",
+    "lambda_dom": 1.16,
+    "lambda_ext": 2.09,
+    "p1": 0.202,
+    "pN": 0.215,
+    "p2": 0.584,
+    "score_probable": "1-2"
+  },
+  {
+    "date": "2027-01-31T16:30:00Z",
     "journee": 19,
     "dom": "Borussia Dortmund",
     "ext": "TSG 1899 Hoffenheim",
@@ -848,20 +848,20 @@
     "score_probable": "2-0"
   },
   {
-    "date": "2027-01-30T00:00:00Z",
+    "date": "2027-01-31T18:30:00Z",
     "journee": 19,
-    "dom": "FC Bayern München",
-    "ext": "FC Schalke 04",
-    "court_dom": "Bayern",
-    "court_ext": "Schalke",
-    "logo_dom": "https://crests.football-data.org/5.png",
-    "logo_ext": "https://crests.football-data.org/6.png",
-    "lambda_dom": 3.55,
-    "lambda_ext": 0.68,
-    "p1": 0.885,
-    "pN": 0.08,
-    "p2": 0.035,
-    "score_probable": "3-0"
+    "dom": "1. FC Köln",
+    "ext": "VfB Stuttgart",
+    "court_dom": "1. FC Köln",
+    "court_ext": "Stuttgart",
+    "logo_dom": "https://crests.football-data.org/1.png",
+    "logo_ext": "https://crests.football-data.org/10.png",
+    "lambda_dom": 1.59,
+    "lambda_ext": 1.63,
+    "p1": 0.371,
+    "pN": 0.241,
+    "p2": 0.388,
+    "score_probable": "1-1"
   },
   {
     "date": "2027-02-06T00:00:00Z",
@@ -1068,7 +1068,7 @@
     "lambda_ext": 1.12,
     "p1": 0.579,
     "pN": 0.219,
-    "p2": 0.201,
+    "p2": 0.202,
     "score_probable": "1-1"
   },
   {
@@ -1356,7 +1356,7 @@
     "lambda_ext": 1.6,
     "p1": 0.538,
     "pN": 0.203,
-    "p2": 0.26,
+    "p2": 0.259,
     "score_probable": "2-1"
   },
   {
@@ -1548,7 +1548,7 @@
     "lambda_ext": 2.21,
     "p1": 0.331,
     "pN": 0.208,
-    "p2": 0.461,
+    "p2": 0.462,
     "score_probable": "1-2"
   },
   {
@@ -1946,7 +1946,7 @@
     "logo_ext": "https://crests.football-data.org/6.png",
     "lambda_dom": 2.26,
     "lambda_ext": 0.92,
-    "p1": 0.673,
+    "p1": 0.672,
     "pN": 0.192,
     "p2": 0.136,
     "score_probable": "2-0"
@@ -2186,7 +2186,7 @@
     "logo_ext": "https://crests.football-data.org/5.png",
     "lambda_dom": 1.09,
     "lambda_ext": 2.66,
-    "p1": 0.129,
+    "p1": 0.13,
     "pN": 0.165,
     "p2": 0.705,
     "score_probable": "1-2"
@@ -2764,7 +2764,7 @@
     "lambda_ext": 1.05,
     "p1": 0.538,
     "pN": 0.243,
-    "p2": 0.219,
+    "p2": 0.22,
     "score_probable": "1-1"
   },
   {
@@ -2826,7 +2826,7 @@
     "logo_ext": "https://crests.football-data.org/5.png",
     "lambda_dom": 1.71,
     "lambda_ext": 2.24,
-    "p1": 0.293,
+    "p1": 0.294,
     "pN": 0.208,
     "p2": 0.499,
     "score_probable": "1-2"
@@ -2860,7 +2860,7 @@
     "lambda_ext": 1.72,
     "p1": 0.371,
     "pN": 0.234,
-    "p2": 0.395,
+    "p2": 0.394,
     "score_probable": "1-1"
   },
   {

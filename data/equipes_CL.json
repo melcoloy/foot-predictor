@@ -614,7 +614,7 @@
     "stade": "Emirates Stadium",
     "couleurs": "Red / White",
     "site": "http://www.arsenal.com",
-    "entraineur": "Mikel Arteta",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Viktor Gyökeres",
@@ -795,7 +795,7 @@
     "stade": "Villa Park",
     "couleurs": "Claret / Sky Blue",
     "site": "http://www.avfc.co.uk",
-    "entraineur": "Unai Emery",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Ross Barkley",
@@ -1004,7 +1004,7 @@
     "stade": "Anfield",
     "couleurs": "Red / White",
     "site": "http://www.liverpoolfc.tv",
-    "entraineur": "Andoni Iraola",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Florian Wirtz",
@@ -1220,7 +1220,7 @@
     "stade": "Etihad Stadium",
     "couleurs": "Sky Blue / White",
     "site": "https://www.mancity.com",
-    "entraineur": "Enzo Maresca",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Erling Haaland",
@@ -1401,7 +1401,7 @@
     "stade": "Old Trafford",
     "couleurs": "Red / White",
     "site": "http://www.manutd.com",
-    "entraineur": "Michael Carrick",
+    "entraineur": null,
     "effectif": [
       {
         "nom": "Bruno Fernandes",
