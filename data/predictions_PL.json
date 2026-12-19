@@ -42,7 +42,7 @@
     "logo_ext": "https://crests.football-data.org/322.png",
     "lambda_dom": 1.96,
     "lambda_ext": 0.91,
-    "p1": 0.607,
+    "p1": 0.608,
     "pN": 0.239,
     "p2": 0.154,
     "score_probable": "1-1"
@@ -330,7 +330,7 @@
     "logo_ext": "https://crests.football-data.org/341.png",
     "lambda_dom": 1.19,
     "lambda_ext": 1.07,
-    "p1": 0.37,
+    "p1": 0.369,
     "pN": 0.321,
     "p2": 0.309,
     "score_probable": "1-1"
@@ -539,7 +539,7 @@
     "lambda_dom": 2.62,
     "lambda_ext": 0.6,
     "p1": 0.797,
-    "pN": 0.148,
+    "pN": 0.149,
     "p2": 0.055,
     "score_probable": "2-0"
   },
@@ -568,7 +568,7 @@
     "court_ext": "Coventry City",
     "logo_dom": "https://crests.football-data.org/64.png",
     "logo_ext": "https://crests.football-data.org/1076.png",
-    "lambda_dom": 2.44,
+    "lambda_dom": 2.43,
     "lambda_ext": 0.9,
     "p1": 0.7,
     "pN": 0.189,
@@ -1466,7 +1466,7 @@
     "logo_ext": "https://crests.football-data.org/64.png",
     "lambda_dom": 1.12,
     "lambda_ext": 1.97,
-    "p1": 0.198,
+    "p1": 0.199,
     "pN": 0.243,
     "p2": 0.558,
     "score_probable": "1-1"
@@ -1660,7 +1660,7 @@
     "lambda_ext": 1.18,
     "p1": 0.659,
     "pN": 0.192,
-    "p2": 0.148,
+    "p2": 0.149,
     "score_probable": "2-1"
   },
   {
@@ -1674,7 +1674,7 @@
     "logo_ext": "https://crests.football-data.org/322.png",
     "lambda_dom": 1.59,
     "lambda_ext": 1.02,
-    "p1": 0.491,
+    "p1": 0.492,
     "pN": 0.282,
     "p2": 0.227,
     "score_probable": "1-1"
@@ -1915,7 +1915,7 @@
     "lambda_dom": 1.12,
     "lambda_ext": 1.59,
     "p1": 0.253,
-    "pN": 0.281,
+    "pN": 0.28,
     "p2": 0.467,
     "score_probable": "1-1"
   },
@@ -1948,7 +1948,7 @@
     "lambda_ext": 1.05,
     "p1": 0.485,
     "pN": 0.281,
-    "p2": 0.233,
+    "p2": 0.234,
     "score_probable": "1-1"
   },
   {
@@ -1962,7 +1962,7 @@
     "logo_ext": "https://crests.football-data.org/62.png",
     "lambda_dom": 2.08,
     "lambda_ext": 0.87,
-    "p1": 0.641,
+    "p1": 0.64,
     "pN": 0.225,
     "p2": 0.135,
     "score_probable": "2-0"
@@ -1994,7 +1994,7 @@
     "logo_ext": "https://crests.football-data.org/322.png",
     "lambda_dom": 1.32,
     "lambda_ext": 0.96,
-    "p1": 0.431,
+    "p1": 0.432,
     "pN": 0.313,
     "p2": 0.255,
     "score_probable": "1-1"
@@ -2009,7 +2009,7 @@
     "logo_dom": "https://crests.football-data.org/71.png",
     "logo_ext": "https://crests.football-data.org/66.png",
     "lambda_dom": 1.35,
-    "lambda_ext": 1.37,
+    "lambda_ext": 1.36,
     "p1": 0.352,
     "pN": 0.289,
     "p2": 0.359,
@@ -2154,7 +2154,7 @@
     "logo_ext": "https://crests.football-data.org/65.png",
     "lambda_dom": 1.0,
     "lambda_ext": 2.43,
-    "p1": 0.126,
+    "p1": 0.127,
     "pN": 0.194,
     "p2": 0.679,
     "score_probable": "0-2"
@@ -2489,7 +2489,7 @@
     "logo_dom": "https://crests.football-data.org/1076.png",
     "logo_ext": "https://crests.football-data.org/57.png",
     "lambda_dom": 0.72,
-    "lambda_ext": 2.22,
+    "lambda_ext": 2.21,
     "p1": 0.095,
     "pN": 0.2,
     "p2": 0.705,
@@ -3146,7 +3146,7 @@
     "logo_ext": "https://crests.football-data.org/71.png",
     "lambda_dom": 1.63,
     "lambda_ext": 0.7,
-    "p1": 0.583,
+    "p1": 0.582,
     "pN": 0.273,
     "p2": 0.144,
     "score_probable": "1-0"
@@ -3226,7 +3226,7 @@
     "logo_ext": "https://crests.football-data.org/341.png",
     "lambda_dom": 1.48,
     "lambda_ext": 1.35,
-    "p1": 0.389,
+    "p1": 0.39,
     "pN": 0.282,
     "p2": 0.329,
     "score_probable": "1-1"
@@ -3496,7 +3496,7 @@
     "court_ext": "Arsenal",
     "logo_dom": "https://crests.football-data.org/62.png",
     "logo_ext": "https://crests.football-data.org/57.png",
-    "lambda_dom": 0.77,
+    "lambda_dom": 0.78,
     "lambda_ext": 1.53,
     "p1": 0.174,
     "pN": 0.289,
@@ -3672,7 +3672,7 @@
     "court_ext": "Leeds United",
     "logo_dom": "https://crests.football-data.org/354.png",
     "logo_ext": "https://crests.football-data.org/341.png",
-    "lambda_dom": 1.15,
+    "lambda_dom": 1.16,
     "lambda_ext": 1.48,
     "p1": 0.279,
     "pN": 0.29,

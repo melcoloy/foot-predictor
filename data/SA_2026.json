@@ -2252,7 +2252,7 @@
   {
     "id": 558482,
     "date": "2026-12-18T17:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "Frosinone Calcio",
@@ -2261,13 +2261,13 @@
     "court_ext": "Lazio",
     "logo_dom": "https://crests.football-data.org/470.png",
     "logo_ext": "https://crests.football-data.org/110.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 2,
+    "buts_ext": 6
   },
   {
     "id": 558486,
     "date": "2026-12-18T19:45:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "US Lecce",
@@ -2276,8 +2276,8 @@
     "court_ext": "Inter",
     "logo_dom": "https://crests.football-data.org/5890.png",
     "logo_ext": "https://crests.football-data.org/108.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 5
   },
   {
     "id": 558480,

@@ -3,25 +3,25 @@
     "equipe": "SS Lazio",
     "court": "Lazio",
     "logo": "https://crests.football-data.org/110.png",
-    "j": 15,
-    "g": 12,
+    "j": 16,
+    "g": 13,
     "n": 3,
     "p": 0,
-    "pts": 39,
-    "bp": 34,
-    "bc": 13
+    "pts": 42,
+    "bp": 40,
+    "bc": 15
   },
   {
     "equipe": "FC Internazionale Milano",
     "court": "Inter",
     "logo": "https://crests.football-data.org/108.png",
-    "j": 15,
-    "g": 10,
+    "j": 16,
+    "g": 11,
     "n": 4,
     "p": 1,
-    "pts": 34,
-    "bp": 43,
-    "bc": 24
+    "pts": 37,
+    "bp": 48,
+    "bc": 25
   },
   {
     "equipe": "AC Milan",
@@ -63,13 +63,13 @@
     "equipe": "Frosinone Calcio",
     "court": "Frosinone",
     "logo": "https://crests.football-data.org/470.png",
-    "j": 15,
+    "j": 16,
     "g": 8,
     "n": 3,
-    "p": 4,
+    "p": 5,
     "pts": 27,
-    "bp": 35,
-    "bc": 26
+    "bp": 37,
+    "bc": 32
   },
   {
     "equipe": "Juventus FC",
@@ -171,13 +171,13 @@
     "equipe": "US Lecce",
     "court": "Lecce",
     "logo": "https://crests.football-data.org/5890.png",
-    "j": 15,
+    "j": 16,
     "g": 4,
     "n": 1,
-    "p": 10,
+    "p": 11,
     "pts": 13,
-    "bp": 14,
-    "bc": 28
+    "bp": 15,
+    "bc": 33
   },
   {
     "equipe": "ACF Fiorentina",

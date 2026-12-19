@@ -12,6 +12,18 @@
     "bc": 11
   },
   {
+    "equipe": "FC Bayern München",
+    "court": "Bayern",
+    "logo": "https://crests.football-data.org/5.png",
+    "j": 14,
+    "g": 8,
+    "n": 5,
+    "p": 1,
+    "pts": 29,
+    "bp": 34,
+    "bc": 13
+  },
+  {
     "equipe": "Bayer 04 Leverkusen",
     "court": "Leverkusen",
     "logo": "https://crests.football-data.org/3.png",
@@ -34,18 +46,6 @@
     "pts": 27,
     "bp": 28,
     "bc": 14
-  },
-  {
-    "equipe": "FC Bayern München",
-    "court": "Bayern",
-    "logo": "https://crests.football-data.org/5.png",
-    "j": 13,
-    "g": 7,
-    "n": 5,
-    "p": 1,
-    "pts": 26,
-    "bp": 32,
-    "bc": 13
   },
   {
     "equipe": "RB Leipzig",
@@ -75,13 +75,13 @@
     "equipe": "SV Werder Bremen",
     "court": "Bremen",
     "logo": "https://crests.football-data.org/12.png",
-    "j": 13,
+    "j": 14,
     "g": 5,
     "n": 4,
-    "p": 4,
+    "p": 5,
     "pts": 19,
     "bp": 25,
-    "bc": 23
+    "bc": 25
   },
   {
     "equipe": "SV 07 Elversberg",

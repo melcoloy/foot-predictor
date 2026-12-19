@@ -993,13 +993,6 @@
         "buts": 5
       },
       {
-        "nom": "Michel Adopo",
-        "poste": "Midfield",
-        "nationalite": "France",
-        "naissance": "2000-07-19",
-        "buts": 2
-      },
-      {
         "nom": "Boris Radunović",
         "poste": "Goalkeeper",
         "nationalite": "Serbia",
@@ -1116,6 +1109,13 @@
         "poste": "Midfield",
         "nationalite": "France",
         "naissance": "2002-09-20",
+        "buts": 0
+      },
+      {
+        "nom": "Michel Adopo",
+        "poste": "Midfield",
+        "nationalite": "France",
+        "naissance": "2000-07-19",
         "buts": 0
       },
       {
@@ -1436,14 +1436,14 @@
         "poste": "Offence",
         "nationalite": "France",
         "naissance": "1997-08-06",
-        "buts": 9
+        "buts": 10
       },
       {
         "nom": "Francesco Esposito",
         "poste": "Offence",
         "nationalite": "Italy",
         "naissance": "2005-06-28",
-        "buts": 8
+        "buts": 9
       },
       {
         "nom": "Lautaro Martínez",
@@ -1451,6 +1451,13 @@
         "nationalite": "Argentina",
         "naissance": "1997-08-22",
         "buts": 7
+      },
+      {
+        "nom": "Nicolò Barella",
+        "poste": "Midfield",
+        "nationalite": "Italy",
+        "naissance": "1997-02-07",
+        "buts": 4
       },
       {
         "nom": "Hakan Çalhanoğlu",
@@ -1467,24 +1474,17 @@
         "buts": 3
       },
       {
-        "nom": "Nicolò Barella",
-        "poste": "Midfield",
-        "nationalite": "Italy",
-        "naissance": "1997-02-07",
-        "buts": 2
+        "nom": "Ange-Yoan Bonny",
+        "poste": "Offence",
+        "nationalite": "Ivory Coast",
+        "naissance": "2003-10-25",
+        "buts": 3
       },
       {
         "nom": "Piotr Zieliński",
         "poste": "Midfield",
         "nationalite": "Poland",
         "naissance": "1994-05-20",
-        "buts": 2
-      },
-      {
-        "nom": "Ange-Yoan Bonny",
-        "poste": "Offence",
-        "nationalite": "Ivory Coast",
-        "naissance": "2003-10-25",
         "buts": 2
       },
       {
@@ -1840,21 +1840,21 @@
         "poste": "Midfield",
         "nationalite": "Italy",
         "naissance": "1999-09-22",
-        "buts": 5
+        "buts": 6
       },
       {
         "nom": "Gustav Isaksen",
         "poste": "Offence",
         "nationalite": "Denmark",
         "naissance": "2001-04-19",
-        "buts": 5
+        "buts": 6
       },
       {
         "nom": "Mattia Zaccagni",
         "poste": "Offence",
         "nationalite": "Italy",
         "naissance": "1995-06-16",
-        "buts": 4
+        "buts": 5
       },
       {
         "nom": "Romano Floriani",
@@ -1875,6 +1875,13 @@
         "poste": "Midfield",
         "nationalite": "Netherlands",
         "naissance": "2002-05-16",
+        "buts": 2
+      },
+      {
+        "nom": "Fisayo Dele-Bashiru",
+        "poste": "Midfield",
+        "nationalite": "Nigeria",
+        "naissance": "2001-02-06",
         "buts": 2
       },
       {
@@ -2001,13 +2008,6 @@
         "poste": "Midfield",
         "nationalite": "Italy",
         "naissance": "2001-12-04",
-        "buts": 0
-      },
-      {
-        "nom": "Fisayo Dele-Bashiru",
-        "poste": "Midfield",
-        "nationalite": "Nigeria",
-        "naissance": "2001-02-06",
         "buts": 0
       },
       {
@@ -2948,7 +2948,7 @@
         "poste": "Offence",
         "nationalite": "Italy",
         "naissance": "2004-03-18",
-        "buts": 8
+        "buts": 9
       },
       {
         "nom": "Giacomo Calò",
@@ -2958,18 +2958,18 @@
         "buts": 5
       },
       {
+        "nom": "Romano Schmid",
+        "poste": "Midfield",
+        "nationalite": "Austria",
+        "naissance": "2000-01-27",
+        "buts": 4
+      },
+      {
         "nom": "Tomáš Bobček",
         "poste": "Offence",
         "nationalite": "Slovakia",
         "naissance": "2001-09-08",
         "buts": 4
-      },
-      {
-        "nom": "Romano Schmid",
-        "poste": "Midfield",
-        "nationalite": "Austria",
-        "naissance": "2000-01-27",
-        "buts": 3
       },
       {
         "nom": "Giorgi Kvernadze",

@@ -868,25 +868,25 @@
         "buts": 7
       },
       {
-        "nom": "Harry Kane",
-        "poste": "Offence",
-        "nationalite": "England",
-        "naissance": "1993-07-28",
-        "buts": 4
-      },
-      {
         "nom": "Luis Díaz",
         "poste": "Offence",
         "nationalite": "Colombia",
         "naissance": "1997-01-13",
-        "buts": 4
+        "buts": 5
       },
       {
         "nom": "Dayot Upamecano",
         "poste": "Defence",
         "nationalite": "France",
         "naissance": "1998-10-27",
-        "buts": 3
+        "buts": 4
+      },
+      {
+        "nom": "Harry Kane",
+        "poste": "Offence",
+        "nationalite": "England",
+        "naissance": "1993-07-28",
+        "buts": 4
       },
       {
         "nom": "Nathaniel Brown",
