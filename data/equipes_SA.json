@@ -11,6 +11,13 @@
     "entraineur": "Ruben Amorim",
     "effectif": [
       {
+        "nom": "Christian Pulisic",
+        "poste": "Offence",
+        "nationalite": "USA",
+        "naissance": "1998-09-18",
+        "buts": 7
+      },
+      {
         "nom": "Adrien Rabiot",
         "poste": "Midfield",
         "nationalite": "France",
@@ -22,13 +29,6 @@
         "poste": "Midfield",
         "nationalite": "Italy",
         "naissance": "2006-10-22",
-        "buts": 6
-      },
-      {
-        "nom": "Christian Pulisic",
-        "poste": "Offence",
-        "nationalite": "USA",
-        "naissance": "1998-09-18",
         "buts": 6
       },
       {
@@ -224,7 +224,7 @@
         "poste": "Offence",
         "nationalite": "Argentina",
         "naissance": "2001-10-22",
-        "buts": 6
+        "buts": 7
       },
       {
         "nom": "Franco Mastantuono",
@@ -1617,13 +1617,20 @@
         "poste": "Offence",
         "nationalite": "Germany",
         "naissance": "2002-02-14",
-        "buts": 4
+        "buts": 5
       },
       {
         "nom": "Bremer",
         "poste": "Defence",
         "nationalite": "Brazil",
         "naissance": "1997-03-18",
+        "buts": 3
+      },
+      {
+        "nom": "Randal Kolo Muani",
+        "poste": "Offence",
+        "nationalite": "France",
+        "naissance": "1998-12-05",
         "buts": 3
       },
       {
@@ -1641,17 +1648,17 @@
         "buts": 2
       },
       {
-        "nom": "Randal Kolo Muani",
-        "poste": "Offence",
-        "nationalite": "France",
-        "naissance": "1998-12-05",
-        "buts": 2
-      },
-      {
         "nom": "Edon Zhegrova",
         "poste": "Offence",
         "nationalite": "Kosovo",
         "naissance": "1999-03-31",
+        "buts": 2
+      },
+      {
+        "nom": "Francisco Conceição",
+        "poste": "Offence",
+        "nationalite": "Portugal",
+        "naissance": "2002-12-14",
         "buts": 2
       },
       {
@@ -1792,13 +1799,6 @@
         "poste": "Offence",
         "nationalite": "Argentina",
         "naissance": "1998-04-06",
-        "buts": 0
-      },
-      {
-        "nom": "Francisco Conceição",
-        "poste": "Offence",
-        "nationalite": "Portugal",
-        "naissance": "2002-12-14",
         "buts": 0
       },
       {
@@ -3164,13 +3164,20 @@
         "poste": "Midfield",
         "nationalite": "Norway",
         "naissance": "1999-03-13",
-        "buts": 3
+        "buts": 4
       },
       {
         "nom": "Vasilije Adzic",
         "poste": "Midfield",
         "nationalite": "Montenegro",
         "naissance": "2006-05-12",
+        "buts": 3
+      },
+      {
+        "nom": "Sebastiano Esposito",
+        "poste": "Offence",
+        "nationalite": "Italy",
+        "naissance": "2002-07-02",
         "buts": 3
       },
       {
@@ -3188,24 +3195,10 @@
         "buts": 2
       },
       {
-        "nom": "Armand Lauriente",
-        "poste": "Offence",
-        "nationalite": "France",
-        "naissance": "1998-12-04",
-        "buts": 2
-      },
-      {
         "nom": "Kieron Bowie",
         "poste": "Offence",
         "nationalite": "Scotland",
         "naissance": "2002-09-21",
-        "buts": 2
-      },
-      {
-        "nom": "Sebastiano Esposito",
-        "poste": "Offence",
-        "nationalite": "Italy",
-        "naissance": "2002-07-02",
         "buts": 2
       },
       {
@@ -3360,6 +3353,13 @@
         "poste": "Offence",
         "nationalite": "Italy",
         "naissance": "1998-08-06",
+        "buts": 0
+      },
+      {
+        "nom": "Armand Lauriente",
+        "poste": "Offence",
+        "nationalite": "France",
+        "naissance": "1998-12-04",
         "buts": 0
       },
       {
@@ -4080,17 +4080,17 @@
         "buts": 7
       },
       {
-        "nom": "Jacobo Ramón",
-        "poste": "Defence",
-        "nationalite": "Spain",
-        "naissance": "2005-06-06",
-        "buts": 4
-      },
-      {
         "nom": "Nico Paz",
         "poste": "Midfield",
         "nationalite": "Argentina",
         "naissance": "2004-09-08",
+        "buts": 5
+      },
+      {
+        "nom": "Jacobo Ramón",
+        "poste": "Defence",
+        "nationalite": "Spain",
+        "naissance": "2005-06-06",
         "buts": 4
       },
       {

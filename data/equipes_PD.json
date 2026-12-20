@@ -401,6 +401,13 @@
         "buts": 10
       },
       {
+        "nom": "Aimar Oroz",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "2001-11-27",
+        "buts": 2
+      },
+      {
         "nom": "Sergio Herrera",
         "poste": "Goalkeeper",
         "nationalite": "Spain",
@@ -499,13 +506,6 @@
         "buts": 0
       },
       {
-        "nom": "Aimar Oroz",
-        "poste": "Midfield",
-        "nationalite": "Spain",
-        "naissance": "2001-11-27",
-        "buts": 0
-      },
-      {
         "nom": "Iker Munoz",
         "poste": "Midfield",
         "nationalite": "Spain",
@@ -586,14 +586,7 @@
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "2002-07-03",
-        "buts": 8
-      },
-      {
-        "nom": "Álex Calatrava",
-        "poste": "Midfield",
-        "nationalite": "Spain",
-        "naissance": "2000-06-22",
-        "buts": 1
+        "buts": 9
       },
       {
         "nom": "Tyrhys Dolan",
@@ -701,6 +694,13 @@
         "buts": 0
       },
       {
+        "nom": "Álex Calatrava",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "2000-06-22",
+        "buts": 0
+      },
+      {
         "nom": "Rafael Bauzà",
         "poste": "Midfield",
         "nationalite": "Spain",
@@ -774,7 +774,7 @@
         "poste": "Offence",
         "nationalite": "Brazil",
         "naissance": "1996-12-14",
-        "buts": 22
+        "buts": 24
       },
       {
         "nom": "Lamine Yamal",
@@ -812,6 +812,13 @@
         "buts": 3
       },
       {
+        "nom": "João Cancelo",
+        "poste": "Defence",
+        "nationalite": "Portugal",
+        "naissance": "1994-05-27",
+        "buts": 2
+      },
+      {
         "nom": "Dani Olmo",
         "poste": "Midfield",
         "nationalite": "Spain",
@@ -837,13 +844,6 @@
         "poste": "Goalkeeper",
         "nationalite": "Spain",
         "naissance": "2001-05-04",
-        "buts": 0
-      },
-      {
-        "nom": "João Cancelo",
-        "poste": "Defence",
-        "nationalite": "Portugal",
-        "naissance": "1994-05-27",
         "buts": 0
       },
       {
@@ -1167,13 +1167,6 @@
         "buts": 2
       },
       {
-        "nom": "Chupete",
-        "poste": "Offence",
-        "nationalite": "Spain",
-        "naissance": "2004-08-24",
-        "buts": 1
-      },
-      {
         "nom": "Alfonso Herrero",
         "poste": "Goalkeeper",
         "nationalite": "Spain",
@@ -1353,6 +1346,13 @@
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "2004-06-19",
+        "buts": 0
+      },
+      {
+        "nom": "Chupete",
+        "poste": "Offence",
+        "nationalite": "Spain",
+        "naissance": "2004-08-24",
         "buts": 0
       }
     ]
@@ -2341,7 +2341,7 @@
         "poste": "Offence",
         "nationalite": "Georgia",
         "naissance": "2000-10-31",
-        "buts": 6
+        "buts": 8
       },
       {
         "nom": "Pape Gueye",
@@ -2351,18 +2351,18 @@
         "buts": 4
       },
       {
+        "nom": "Carlos Romero",
+        "poste": "Defence",
+        "nationalite": "Spain",
+        "naissance": "2001-10-29",
+        "buts": 3
+      },
+      {
         "nom": "Nicolas Pépé",
         "poste": "Offence",
         "nationalite": "Ivory Coast",
         "naissance": "1995-05-29",
         "buts": 3
-      },
-      {
-        "nom": "Carlos Romero",
-        "poste": "Defence",
-        "nationalite": "Spain",
-        "naissance": "2001-10-29",
-        "buts": 2
       },
       {
         "nom": "Ayoze Pérez",
@@ -3347,17 +3347,17 @@
         "buts": 5
       },
       {
-        "nom": "Youssouf Fofana",
-        "poste": "Midfield",
-        "nationalite": "France",
-        "naissance": "1999-01-10",
-        "buts": 3
-      },
-      {
         "nom": "Ruben Vargas",
         "poste": "Offence",
         "nationalite": "Switzerland",
         "naissance": "1998-08-05",
+        "buts": 4
+      },
+      {
+        "nom": "Youssouf Fofana",
+        "poste": "Midfield",
+        "nationalite": "France",
+        "naissance": "1999-01-10",
         "buts": 3
       },
       {
@@ -3382,6 +3382,13 @@
         "buts": 2
       },
       {
+        "nom": "Robbie Ure",
+        "poste": "Offence",
+        "nationalite": "Scotland",
+        "naissance": "2004-02-26",
+        "buts": 2
+      },
+      {
         "nom": "Miguel Ángel Sierra",
         "poste": "Offence",
         "nationalite": "Spain",
@@ -3393,13 +3400,6 @@
         "poste": "Midfield",
         "nationalite": "Spain",
         "naissance": "1995-02-28",
-        "buts": 1
-      },
-      {
-        "nom": "Chidera Ejuke",
-        "poste": "Offence",
-        "nationalite": "Nigeria",
-        "naissance": "1998-01-02",
         "buts": 1
       },
       {
@@ -3508,10 +3508,10 @@
         "buts": 0
       },
       {
-        "nom": "Robbie Ure",
+        "nom": "Chidera Ejuke",
         "poste": "Offence",
-        "nationalite": "Scotland",
-        "naissance": "2004-02-26",
+        "nationalite": "Nigeria",
+        "naissance": "1998-01-02",
         "buts": 0
       },
       {

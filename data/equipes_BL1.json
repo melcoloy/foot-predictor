@@ -15,7 +15,7 @@
         "poste": "Offence",
         "nationalite": "Germany",
         "naissance": "2006-08-26",
-        "buts": 6
+        "buts": 7
       },
       {
         "nom": "Marius Bülter",
@@ -276,13 +276,6 @@
         "buts": 1
       },
       {
-        "nom": "Leon Avdullahu",
-        "poste": "Midfield",
-        "nationalite": "Kosovo",
-        "naissance": "1991-03-20",
-        "buts": 1
-      },
-      {
         "nom": "Oliver Baumann",
         "poste": "Goalkeeper",
         "nationalite": "Germany",
@@ -374,6 +367,13 @@
         "buts": 0
       },
       {
+        "nom": "Leon Avdullahu",
+        "poste": "Midfield",
+        "nationalite": "Kosovo",
+        "naissance": "1991-03-20",
+        "buts": 0
+      },
+      {
         "nom": "Luis Engelns",
         "poste": "Midfield",
         "nationalite": "Germany",
@@ -433,7 +433,14 @@
         "poste": "Offence",
         "nationalite": "Czech Republic",
         "naissance": "1996-01-24",
-        "buts": 13
+        "buts": 14
+      },
+      {
+        "nom": "Afonso Moreira",
+        "poste": "Offence",
+        "nationalite": "Portugal",
+        "naissance": "2005-03-19",
+        "buts": 5
       },
       {
         "nom": "Ibrahim Maza",
@@ -443,25 +450,11 @@
         "buts": 3
       },
       {
-        "nom": "Afonso Moreira",
-        "poste": "Offence",
-        "nationalite": "Portugal",
-        "naissance": "2005-03-19",
-        "buts": 3
-      },
-      {
         "nom": "Christian Kofane",
         "poste": "Offence",
         "nationalite": "Cameroon",
         "naissance": "2006-07-26",
         "buts": 3
-      },
-      {
-        "nom": "Facundo Medina",
-        "poste": "Defence",
-        "nationalite": "Argentina",
-        "naissance": "1999-05-28",
-        "buts": 1
       },
       {
         "nom": "Niklas Lomb",
@@ -489,6 +482,13 @@
         "poste": "Defence",
         "nationalite": "Spain",
         "naissance": "1991-07-01",
+        "buts": 0
+      },
+      {
+        "nom": "Facundo Medina",
+        "poste": "Defence",
+        "nationalite": "Argentina",
+        "naissance": "1999-05-28",
         "buts": 0
       },
       {
@@ -1272,6 +1272,13 @@
         "buts": 2
       },
       {
+        "nom": "Albert Gronbaek Erlykke",
+        "poste": "Midfield",
+        "nationalite": "Denmark",
+        "naissance": "2001-05-23",
+        "buts": 2
+      },
+      {
         "nom": "Yussuf Poulsen",
         "poste": "Offence",
         "nationalite": "Denmark",
@@ -1402,13 +1409,6 @@
         "poste": "Midfield",
         "nationalite": "Suriname",
         "naissance": "2001-04-25",
-        "buts": 0
-      },
-      {
-        "nom": "Albert Gronbaek Erlykke",
-        "poste": "Midfield",
-        "nationalite": "Denmark",
-        "naissance": "2001-05-23",
         "buts": 0
       },
       {
@@ -1924,7 +1924,7 @@
         "poste": "Offence",
         "nationalite": "Germany",
         "naissance": "1997-07-09",
-        "buts": 8
+        "buts": 9
       },
       {
         "nom": "Anthony Caci",
@@ -1953,13 +1953,6 @@
         "nationalite": "Germany",
         "naissance": "2001-05-17",
         "buts": 2
-      },
-      {
-        "nom": "Philipp Mwene",
-        "poste": "Defence",
-        "nationalite": "Austria",
-        "naissance": "1994-01-29",
-        "buts": 1
       },
       {
         "nom": "Robin Zentner",
@@ -2001,6 +1994,13 @@
         "poste": "Defence",
         "nationalite": "Switzerland",
         "naissance": "1993-03-05",
+        "buts": 0
+      },
+      {
+        "nom": "Philipp Mwene",
+        "poste": "Defence",
+        "nationalite": "Austria",
+        "naissance": "1994-01-29",
         "buts": 0
       },
       {
@@ -2126,7 +2126,7 @@
         "poste": "Offence",
         "nationalite": "Austria",
         "naissance": "1994-04-18",
-        "buts": 7
+        "buts": 8
       },
       {
         "nom": "Fabian Rieder",
@@ -2148,6 +2148,13 @@
         "nationalite": "Germany",
         "naissance": "2004-01-17",
         "buts": 3
+      },
+      {
+        "nom": "Alexis Claude Maurice",
+        "poste": "Midfield",
+        "nationalite": "France",
+        "naissance": "1998-06-06",
+        "buts": 2
       },
       {
         "nom": "Mert Kömür",
@@ -2238,13 +2245,6 @@
         "poste": "Defence",
         "nationalite": "Sierra Leone",
         "naissance": "2006-04-11",
-        "buts": 0
-      },
-      {
-        "nom": "Alexis Claude Maurice",
-        "poste": "Midfield",
-        "nationalite": "France",
-        "naissance": "1998-06-06",
         "buts": 0
       },
       {
@@ -3192,7 +3192,14 @@
         "poste": "Offence",
         "nationalite": "Germany",
         "naissance": "1998-07-31",
-        "buts": 3
+        "buts": 4
+      },
+      {
+        "nom": "Marvin Pieringer",
+        "poste": "Offence",
+        "nationalite": "Germany",
+        "naissance": "1999-10-04",
+        "buts": 2
       },
       {
         "nom": "Deniz Zeitler",
@@ -3370,13 +3377,6 @@
         "buts": 0
       },
       {
-        "nom": "Marvin Pieringer",
-        "poste": "Offence",
-        "nationalite": "Germany",
-        "naissance": "1999-10-04",
-        "buts": 0
-      },
-      {
         "nom": "Rayan Philippe",
         "poste": "Offence",
         "nationalite": "France",
@@ -3418,18 +3418,18 @@
     "entraineur": "Vincent Wagner",
     "effectif": [
       {
+        "nom": "Francis Onyeka",
+        "poste": "Midfield",
+        "nationalite": "Germany",
+        "naissance": "2007-04-29",
+        "buts": 5
+      },
+      {
         "nom": "Maurice Krattenmacher",
         "poste": "Offence",
         "nationalite": "Germany",
         "naissance": "2005-08-11",
         "buts": 5
-      },
-      {
-        "nom": "Francis Onyeka",
-        "poste": "Midfield",
-        "nationalite": "Germany",
-        "naissance": "2007-04-29",
-        "buts": 4
       },
       {
         "nom": "Noel Futkeu",
@@ -3624,7 +3624,7 @@
         "poste": "Offence",
         "nationalite": "France",
         "naissance": "1997-11-14",
-        "buts": 6
+        "buts": 8
       },
       {
         "nom": "Romulo Cruz",

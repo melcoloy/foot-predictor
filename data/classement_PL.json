@@ -15,13 +15,25 @@
     "equipe": "Manchester City FC",
     "court": "Man City",
     "logo": "https://crests.football-data.org/65.png",
-    "j": 15,
-    "g": 8,
+    "j": 16,
+    "g": 9,
     "n": 4,
     "p": 3,
-    "pts": 28,
-    "bp": 30,
-    "bc": 20
+    "pts": 31,
+    "bp": 32,
+    "bc": 21
+  },
+  {
+    "equipe": "Liverpool FC",
+    "court": "Liverpool",
+    "logo": "https://crests.football-data.org/64.png",
+    "j": 16,
+    "g": 8,
+    "n": 5,
+    "p": 3,
+    "pts": 29,
+    "bp": 23,
+    "bc": 16
   },
   {
     "equipe": "Brighton & Hove Albion FC",
@@ -36,52 +48,52 @@
     "bc": 11
   },
   {
-    "equipe": "Liverpool FC",
-    "court": "Liverpool",
-    "logo": "https://crests.football-data.org/64.png",
-    "j": 15,
+    "equipe": "Leeds United FC",
+    "court": "Leeds United",
+    "logo": "https://crests.football-data.org/341.png",
+    "j": 16,
     "g": 7,
-    "n": 5,
+    "n": 6,
     "p": 3,
-    "pts": 26,
-    "bp": 21,
-    "bc": 15
+    "pts": 27,
+    "bp": 22,
+    "bc": 12
   },
   {
     "equipe": "Brentford FC",
     "court": "Brentford",
     "logo": "https://crests.football-data.org/402.png",
-    "j": 15,
+    "j": 16,
     "g": 6,
     "n": 7,
-    "p": 2,
+    "p": 3,
     "pts": 25,
-    "bp": 28,
-    "bc": 13
+    "bp": 29,
+    "bc": 17
+  },
+  {
+    "equipe": "Newcastle United FC",
+    "court": "Newcastle",
+    "logo": "https://crests.football-data.org/67.png",
+    "j": 16,
+    "g": 7,
+    "n": 4,
+    "p": 5,
+    "pts": 25,
+    "bp": 25,
+    "bc": 21
   },
   {
     "equipe": "Hull City AFC",
     "court": "Hull City",
     "logo": "https://crests.football-data.org/322.png",
-    "j": 15,
+    "j": 16,
     "g": 6,
     "n": 6,
-    "p": 3,
+    "p": 4,
     "pts": 24,
-    "bp": 21,
-    "bc": 14
-  },
-  {
-    "equipe": "Leeds United FC",
-    "court": "Leeds United",
-    "logo": "https://crests.football-data.org/341.png",
-    "j": 15,
-    "g": 6,
-    "n": 6,
-    "p": 3,
-    "pts": 24,
-    "bp": 19,
-    "bc": 12
+    "bp": 22,
+    "bc": 16
   },
   {
     "equipe": "Chelsea FC",
@@ -96,6 +108,18 @@
     "bc": 27
   },
   {
+    "equipe": "AFC Bournemouth",
+    "court": "Bournemouth",
+    "logo": "https://crests.football-data.org/bournemouth.png",
+    "j": 16,
+    "g": 6,
+    "n": 5,
+    "p": 5,
+    "pts": 23,
+    "bp": 22,
+    "bc": 22
+  },
+  {
     "equipe": "Aston Villa FC",
     "court": "Aston Villa",
     "logo": "https://crests.football-data.org/58.png",
@@ -108,40 +132,16 @@
     "bc": 23
   },
   {
-    "equipe": "Newcastle United FC",
-    "court": "Newcastle",
-    "logo": "https://crests.football-data.org/67.png",
-    "j": 15,
-    "g": 6,
-    "n": 4,
-    "p": 5,
-    "pts": 22,
-    "bp": 21,
-    "bc": 20
-  },
-  {
-    "equipe": "AFC Bournemouth",
-    "court": "Bournemouth",
-    "logo": "https://crests.football-data.org/bournemouth.png",
-    "j": 15,
-    "g": 6,
-    "n": 4,
-    "p": 5,
-    "pts": 22,
-    "bp": 21,
-    "bc": 21
-  },
-  {
     "equipe": "Tottenham Hotspur FC",
     "court": "Tottenham",
     "logo": "https://crests.football-data.org/73.png",
-    "j": 15,
+    "j": 16,
     "g": 5,
     "n": 5,
-    "p": 5,
+    "p": 6,
     "pts": 20,
-    "bp": 16,
-    "bc": 15
+    "bp": 17,
+    "bc": 17
   },
   {
     "equipe": "Everton FC",
@@ -156,6 +156,18 @@
     "bc": 21
   },
   {
+    "equipe": "Coventry City FC",
+    "court": "Coventry City",
+    "logo": "https://crests.football-data.org/1076.png",
+    "j": 16,
+    "g": 5,
+    "n": 1,
+    "p": 10,
+    "pts": 16,
+    "bp": 17,
+    "bc": 34
+  },
+  {
     "equipe": "Nottingham Forest FC",
     "court": "Nottingham",
     "logo": "https://crests.football-data.org/351.png",
@@ -168,28 +180,16 @@
     "bc": 20
   },
   {
-    "equipe": "Coventry City FC",
-    "court": "Coventry City",
-    "logo": "https://crests.football-data.org/1076.png",
-    "j": 15,
-    "g": 5,
-    "n": 0,
-    "p": 10,
-    "pts": 15,
-    "bp": 16,
-    "bc": 33
-  },
-  {
     "equipe": "Fulham FC",
     "court": "Fulham",
     "logo": "https://crests.football-data.org/63.png",
-    "j": 15,
+    "j": 16,
     "g": 2,
     "n": 7,
-    "p": 6,
+    "p": 7,
     "pts": 13,
     "bp": 15,
-    "bc": 20
+    "bc": 23
   },
   {
     "equipe": "Sunderland AFC",

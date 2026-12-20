@@ -2282,7 +2282,7 @@
   {
     "id": 558480,
     "date": "2026-12-19T14:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "US Sassuolo Calcio",
@@ -2291,13 +2291,13 @@
     "court_ext": "Parma",
     "logo_dom": "https://crests.football-data.org/471.png",
     "logo_ext": "https://crests.football-data.org/112.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 4,
+    "buts_ext": 1
   },
   {
     "id": 558479,
     "date": "2026-12-19T17:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "AC Milan",
@@ -2306,13 +2306,13 @@
     "court_ext": "Como 1907",
     "logo_dom": "https://crests.football-data.org/98.png",
     "logo_ext": "https://crests.football-data.org/7397.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 1
   },
   {
     "id": 558481,
     "date": "2026-12-19T19:45:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "AS Roma",
@@ -2321,13 +2321,13 @@
     "court_ext": "Juventus",
     "logo_dom": "https://crests.football-data.org/100.png",
     "logo_ext": "https://crests.football-data.org/109.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 3
   },
   {
     "id": 558484,
     "date": "2026-12-20T11:30:00Z",
-    "statut": "TIMED",
+    "statut": "IN_PLAY",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "ACF Fiorentina",
@@ -2336,8 +2336,8 @@
     "court_ext": "Bologna",
     "logo_dom": "https://crests.football-data.org/99.png",
     "logo_ext": "https://crests.football-data.org/103.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 0
   },
   {
     "id": 558487,

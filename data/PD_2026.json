@@ -2432,7 +2432,7 @@
   {
     "id": 564797,
     "date": "2026-12-19T13:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 17,
     "phase": "REGULAR_SEASON",
     "dom": "Sevilla FC",
@@ -2441,13 +2441,13 @@
     "court_ext": "Santander",
     "logo_dom": "https://crests.football-data.org/559.png",
     "logo_ext": "https://crests.football-data.org/5335.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 4,
+    "buts_ext": 0
   },
   {
     "id": 564791,
     "date": "2026-12-19T15:15:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 17,
     "phase": "REGULAR_SEASON",
     "dom": "Valencia CF",
@@ -2456,13 +2456,13 @@
     "court_ext": "Espanyol",
     "logo_dom": "https://crests.football-data.org/95.png",
     "logo_ext": "https://crests.football-data.org/80.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 2
   },
   {
     "id": 564792,
     "date": "2026-12-19T17:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 17,
     "phase": "REGULAR_SEASON",
     "dom": "CA Osasuna",
@@ -2471,13 +2471,13 @@
     "court_ext": "Villarreal",
     "logo_dom": "https://crests.football-data.org/79.png",
     "logo_ext": "https://crests.football-data.org/94.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 3
   },
   {
     "id": 564793,
     "date": "2026-12-19T20:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 17,
     "phase": "REGULAR_SEASON",
     "dom": "FC Barcelona",
@@ -2486,8 +2486,8 @@
     "court_ext": "Real Sociedad",
     "logo_dom": "https://crests.football-data.org/81.png",
     "logo_ext": "https://crests.football-data.org/92.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 3,
+    "buts_ext": 0
   },
   {
     "id": 564795,

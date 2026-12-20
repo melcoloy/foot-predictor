@@ -2252,7 +2252,7 @@
   {
     "id": 560695,
     "date": "2026-12-19T12:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "Brentford FC",
@@ -2261,13 +2261,13 @@
     "court_ext": "Newcastle",
     "logo_dom": "https://crests.football-data.org/402.png",
     "logo_ext": "https://crests.football-data.org/67.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 4
   },
   {
     "id": 560692,
     "date": "2026-12-19T15:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "Leeds United FC",
@@ -2276,13 +2276,13 @@
     "court_ext": "Fulham",
     "logo_dom": "https://crests.football-data.org/341.png",
     "logo_ext": "https://crests.football-data.org/63.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 3,
+    "buts_ext": 0
   },
   {
     "id": 560696,
     "date": "2026-12-19T15:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "Manchester City FC",
@@ -2291,13 +2291,13 @@
     "court_ext": "Hull City",
     "logo_dom": "https://crests.football-data.org/65.png",
     "logo_ext": "https://crests.football-data.org/322.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 2,
+    "buts_ext": 1
   },
   {
     "id": 560698,
     "date": "2026-12-19T15:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "AFC Bournemouth",
@@ -2306,13 +2306,13 @@
     "court_ext": "Coventry City",
     "logo_dom": "https://crests.football-data.org/bournemouth.png",
     "logo_ext": "https://crests.football-data.org/1076.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 1
   },
   {
     "id": 560700,
     "date": "2026-12-19T17:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "Liverpool FC",
@@ -2321,8 +2321,8 @@
     "court_ext": "Tottenham",
     "logo_dom": "https://crests.football-data.org/64.png",
     "logo_ext": "https://crests.football-data.org/73.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 2,
+    "buts_ext": 1
   },
   {
     "id": 560693,

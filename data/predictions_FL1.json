@@ -10,7 +10,7 @@
     "logo_ext": "https://crests.football-data.org/516.png",
     "lambda_dom": 1.46,
     "lambda_ext": 1.69,
-    "p1": 0.332,
+    "p1": 0.333,
     "pN": 0.235,
     "p2": 0.432,
     "score_probable": "1-1"
@@ -169,7 +169,7 @@
     "logo_dom": "https://crests.football-data.org/532.png",
     "logo_ext": "https://crests.football-data.org/524.png",
     "lambda_dom": 0.65,
-    "lambda_ext": 2.27,
+    "lambda_ext": 2.26,
     "p1": 0.091,
     "pN": 0.169,
     "p2": 0.74,
@@ -764,7 +764,7 @@
     "lambda_ext": 2.15,
     "p1": 0.136,
     "pN": 0.192,
-    "p2": 0.672,
+    "p2": 0.671,
     "score_probable": "0-2"
   },
   {
@@ -876,7 +876,7 @@
     "lambda_ext": 1.51,
     "p1": 0.216,
     "pN": 0.261,
-    "p2": 0.523,
+    "p2": 0.522,
     "score_probable": "0-1"
   },
   {
@@ -956,7 +956,7 @@
     "lambda_ext": 1.44,
     "p1": 0.245,
     "pN": 0.267,
-    "p2": 0.488,
+    "p2": 0.487,
     "score_probable": "0-1"
   },
   {
@@ -970,7 +970,7 @@
     "logo_ext": "https://crests.football-data.org/535.png",
     "lambda_dom": 2.09,
     "lambda_ext": 1.1,
-    "p1": 0.6,
+    "p1": 0.601,
     "pN": 0.207,
     "p2": 0.193,
     "score_probable": "2-1"
@@ -1258,7 +1258,7 @@
     "logo_ext": "https://crests.football-data.org/523.png",
     "lambda_dom": 1.53,
     "lambda_ext": 1.35,
-    "p1": 0.415,
+    "p1": 0.416,
     "pN": 0.248,
     "p2": 0.336,
     "score_probable": "1-1"
@@ -2264,7 +2264,7 @@
     "court_ext": "Olympique Lyon",
     "logo_dom": "https://crests.football-data.org/519.png",
     "logo_ext": "https://crests.football-data.org/523.png",
-    "lambda_dom": 1.01,
+    "lambda_dom": 1.02,
     "lambda_ext": 1.43,
     "p1": 0.268,
     "pN": 0.267,
@@ -2314,7 +2314,7 @@
     "logo_ext": "https://crests.football-data.org/521.png",
     "lambda_dom": 1.14,
     "lambda_ext": 0.99,
-    "p1": 0.39,
+    "p1": 0.391,
     "pN": 0.296,
     "p2": 0.314,
     "score_probable": "1-0"
@@ -2620,7 +2620,7 @@
     "lambda_ext": 1.5,
     "p1": 0.266,
     "pN": 0.26,
-    "p2": 0.475,
+    "p2": 0.474,
     "score_probable": "1-1"
   },
   {
