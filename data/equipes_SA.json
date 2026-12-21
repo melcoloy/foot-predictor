@@ -593,7 +593,14 @@
         "poste": "Offence",
         "nationalite": "Montenegro",
         "naissance": "2000-04-05",
-        "buts": 10
+        "buts": 11
+      },
+      {
+        "nom": "Franck Kessié",
+        "poste": "Midfield",
+        "nationalite": "Ivory Coast",
+        "naissance": "1996-12-19",
+        "buts": 4
       },
       {
         "nom": "Eljif Elmas",
@@ -601,13 +608,6 @@
         "nationalite": "North Macedonia",
         "naissance": "1999-09-24",
         "buts": 4
-      },
-      {
-        "nom": "Franck Kessié",
-        "poste": "Midfield",
-        "nationalite": "Ivory Coast",
-        "naissance": "1996-12-19",
-        "buts": 3
       },
       {
         "nom": "Charles De Ketelaere",
@@ -805,6 +805,13 @@
         "buts": 2
       },
       {
+        "nom": "Roberto Piccoli",
+        "poste": "Offence",
+        "nationalite": "Italy",
+        "naissance": "2001-01-27",
+        "buts": 2
+      },
+      {
         "nom": "Łukasz Skorupski",
         "poste": "Goalkeeper",
         "nationalite": "Poland",
@@ -949,13 +956,6 @@
         "poste": "Offence",
         "nationalite": "Ukraine",
         "naissance": "1997-06-21",
-        "buts": 0
-      },
-      {
-        "nom": "Roberto Piccoli",
-        "poste": "Offence",
-        "nationalite": "Italy",
-        "naissance": "2001-01-27",
         "buts": 0
       },
       {
@@ -1641,13 +1641,6 @@
         "buts": 2
       },
       {
-        "nom": "Jérémie Boga",
-        "poste": "Offence",
-        "nationalite": "Ivory Coast",
-        "naissance": "1997-01-03",
-        "buts": 2
-      },
-      {
         "nom": "Edon Zhegrova",
         "poste": "Offence",
         "nationalite": "Kosovo",
@@ -1659,13 +1652,6 @@
         "poste": "Offence",
         "nationalite": "Portugal",
         "naissance": "2002-12-14",
-        "buts": 2
-      },
-      {
-        "nom": "Kerim Alajbegović",
-        "poste": "Offence",
-        "nationalite": "Bosnia-Herzegovina",
-        "naissance": "2007-09-21",
         "buts": 2
       },
       {
@@ -1795,6 +1781,13 @@
         "buts": 0
       },
       {
+        "nom": "Jérémie Boga",
+        "poste": "Offence",
+        "nationalite": "Ivory Coast",
+        "naissance": "1997-01-03",
+        "buts": 0
+      },
+      {
         "nom": "Nicolás González",
         "poste": "Offence",
         "nationalite": "Argentina",
@@ -1813,6 +1806,13 @@
         "poste": "Offence",
         "nationalite": "Italy",
         "naissance": "2006-11-11",
+        "buts": 0
+      },
+      {
+        "nom": "Kerim Alajbegović",
+        "poste": "Offence",
+        "nationalite": "Bosnia-Herzegovina",
+        "naissance": "2007-09-21",
         "buts": 0
       }
     ]
@@ -2275,6 +2275,13 @@
     "entraineur": "Massimiliano Allegri",
     "effectif": [
       {
+        "nom": "Scott McTominay",
+        "poste": "Midfield",
+        "nationalite": "Scotland",
+        "naissance": "1996-12-08",
+        "buts": 5
+      },
+      {
         "nom": "Kevin De Bruyne",
         "poste": "Midfield",
         "nationalite": "Belgium",
@@ -2282,18 +2289,11 @@
         "buts": 4
       },
       {
-        "nom": "Scott McTominay",
-        "poste": "Midfield",
-        "nationalite": "Scotland",
-        "naissance": "1996-12-08",
-        "buts": 4
-      },
-      {
         "nom": "Rasmus Højlund",
         "poste": "Offence",
         "nationalite": "Denmark",
         "naissance": "2003-02-04",
-        "buts": 3
+        "buts": 4
       },
       {
         "nom": "Matteo Politano",
@@ -2505,6 +2505,13 @@
         "buts": 2
       },
       {
+        "nom": "Idrissa Guèye",
+        "poste": "Offence",
+        "nationalite": "Senegal",
+        "naissance": "2006-09-16",
+        "buts": 2
+      },
+      {
         "nom": "Daniele Padelli",
         "poste": "Goalkeeper",
         "nationalite": "Italy",
@@ -2659,13 +2666,6 @@
         "buts": 0
       },
       {
-        "nom": "Idrissa Guèye",
-        "poste": "Offence",
-        "nationalite": "Senegal",
-        "naissance": "2006-09-16",
-        "buts": 0
-      },
-      {
         "nom": "Giulio Vinciati",
         "poste": "Offence",
         "nationalite": "Italy",
@@ -2686,17 +2686,17 @@
     "entraineur": "Davide  Nicola",
     "effectif": [
       {
-        "nom": "Antoine Hainaut",
-        "poste": "Midfield",
-        "nationalite": "France",
-        "naissance": "2002-02-18",
-        "buts": 2
-      },
-      {
         "nom": "Akor Adams",
         "poste": "Offence",
         "nationalite": "Nigeria",
         "naissance": "2000-01-29",
+        "buts": 3
+      },
+      {
+        "nom": "Antoine Hainaut",
+        "poste": "Midfield",
+        "nationalite": "France",
+        "naissance": "2002-02-18",
         "buts": 2
       },
       {
@@ -3404,18 +3404,18 @@
         "buts": 6
       },
       {
+        "nom": "Rolando Mandragora",
+        "poste": "Midfield",
+        "nationalite": "Italy",
+        "naissance": "1997-06-29",
+        "buts": 3
+      },
+      {
         "nom": "Giovanni Simeone",
         "poste": "Offence",
         "nationalite": "Argentina",
         "naissance": "1995-07-05",
         "buts": 3
-      },
-      {
-        "nom": "Rolando Mandragora",
-        "poste": "Midfield",
-        "nationalite": "Italy",
-        "naissance": "1997-06-29",
-        "buts": 2
       },
       {
         "nom": "Sandro Kulenović",
@@ -3847,7 +3847,7 @@
         "poste": "Offence",
         "nationalite": "Portugal",
         "naissance": "2005-01-30",
-        "buts": 12
+        "buts": 13
       },
       {
         "nom": "Jay Robinson",

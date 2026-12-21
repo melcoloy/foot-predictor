@@ -972,18 +972,18 @@
     "entraineur": "Pepe Bordalás",
     "effectif": [
       {
+        "nom": "Enes Ünal",
+        "poste": "Offence",
+        "nationalite": "Turkey",
+        "naissance": "1997-05-10",
+        "buts": 3
+      },
+      {
         "nom": "Martin Satriano",
         "poste": "Offence",
         "nationalite": "Uruguay",
         "naissance": "2001-02-20",
         "buts": 3
-      },
-      {
-        "nom": "Enes Ünal",
-        "poste": "Offence",
-        "nationalite": "Turkey",
-        "naissance": "1997-05-10",
-        "buts": 2
       },
       {
         "nom": "David Soria",
@@ -1354,6 +1354,13 @@
         "nationalite": "Spain",
         "naissance": "2004-08-24",
         "buts": 0
+      },
+      {
+        "nom": "Adri López",
+        "poste": null,
+        "nationalite": "Spain",
+        "naissance": "2005-02-23",
+        "buts": 0
       }
     ]
   },
@@ -1373,14 +1380,14 @@
         "poste": "Offence",
         "nationalite": "France",
         "naissance": "1998-12-20",
-        "buts": 15
+        "buts": 17
       },
       {
         "nom": "Jude Bellingham",
         "poste": "Midfield",
         "nationalite": "England",
         "naissance": "2003-06-29",
-        "buts": 5
+        "buts": 6
       },
       {
         "nom": "Arda Guler",
@@ -1571,17 +1578,17 @@
         "buts": 7
       },
       {
-        "nom": "Álvaro García",
-        "poste": "Offence",
-        "nationalite": "Spain",
-        "naissance": "1992-10-27",
-        "buts": 4
-      },
-      {
         "nom": "Jorge de Frutos",
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "1997-02-20",
+        "buts": 5
+      },
+      {
+        "nom": "Álvaro García",
+        "poste": "Offence",
+        "nationalite": "Spain",
+        "naissance": "1992-10-27",
         "buts": 4
       },
       {
@@ -2752,14 +2759,14 @@
         "poste": "Offence",
         "nationalite": "Argentina",
         "naissance": "1996-02-28",
-        "buts": 7
+        "buts": 8
       },
       {
         "nom": "Toni Martínez",
         "poste": "Offence",
         "nationalite": "Spain",
         "naissance": "1997-06-30",
-        "buts": 5
+        "buts": 6
       },
       {
         "nom": "Mariano Díaz",

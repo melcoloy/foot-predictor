@@ -2327,7 +2327,7 @@
   {
     "id": 560693,
     "date": "2026-12-20T14:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "Brighton & Hove Albion FC",
@@ -2336,13 +2336,13 @@
     "court_ext": "Ipswich Town",
     "logo_dom": "https://crests.football-data.org/397.png",
     "logo_ext": "https://crests.football-data.org/349.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 4,
+    "buts_ext": 0
   },
   {
     "id": 560694,
     "date": "2026-12-20T14:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "Nottingham Forest FC",
@@ -2351,13 +2351,13 @@
     "court_ext": "Everton",
     "logo_dom": "https://crests.football-data.org/351.png",
     "logo_ext": "https://crests.football-data.org/62.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 2,
+    "buts_ext": 1
   },
   {
     "id": 560697,
     "date": "2026-12-20T14:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "Sunderland AFC",
@@ -2366,13 +2366,13 @@
     "court_ext": "Crystal Palace",
     "logo_dom": "https://crests.football-data.org/71.png",
     "logo_ext": "https://crests.football-data.org/354.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 2,
+    "buts_ext": 2
   },
   {
     "id": 560699,
     "date": "2026-12-20T16:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "Arsenal FC",
@@ -2381,8 +2381,8 @@
     "court_ext": "Man United",
     "logo_dom": "https://crests.football-data.org/57.png",
     "logo_ext": "https://crests.football-data.org/66.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 3,
+    "buts_ext": 2
   },
   {
     "id": 560701,

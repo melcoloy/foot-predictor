@@ -11,17 +11,17 @@
     "entraineur": null,
     "effectif": [
       {
-        "nom": "Martin Ødegaard",
-        "poste": "Midfield",
-        "nationalite": "Norway",
-        "naissance": "1998-12-17",
-        "buts": 5
-      },
-      {
         "nom": "Kai Havertz",
         "poste": "Offence",
         "nationalite": "Germany",
         "naissance": "1999-06-11",
+        "buts": 6
+      },
+      {
+        "nom": "Martin Ødegaard",
+        "poste": "Midfield",
+        "nationalite": "Norway",
+        "naissance": "1998-12-17",
         "buts": 5
       },
       {
@@ -624,13 +624,6 @@
         "buts": 4
       },
       {
-        "nom": "James Tarkowski",
-        "poste": "Defence",
-        "nationalite": "England",
-        "naissance": "1992-11-19",
-        "buts": 1
-      },
-      {
         "nom": "Jordan Pickford",
         "poste": "Goalkeeper",
         "nationalite": "England",
@@ -649,6 +642,13 @@
         "poste": "Goalkeeper",
         "nationalite": "Ireland",
         "naissance": "1999-05-18",
+        "buts": 0
+      },
+      {
+        "nom": "James Tarkowski",
+        "poste": "Defence",
+        "nationalite": "England",
+        "naissance": "1992-11-19",
         "buts": 0
       },
       {
@@ -1401,7 +1401,7 @@
         "poste": "Midfield",
         "nationalite": "Portugal",
         "naissance": "1994-09-08",
-        "buts": 5
+        "buts": 7
       },
       {
         "nom": "Bryan Mbeumo",
@@ -2871,6 +2871,13 @@
         "poste": "Offence",
         "nationalite": "England",
         "naissance": "2003-02-08",
+        "buts": 5
+      },
+      {
+        "nom": "Dan Ndoye",
+        "poste": "Offence",
+        "nationalite": "Switzerland",
+        "naissance": "2000-10-25",
         "buts": 4
       },
       {
@@ -2878,13 +2885,6 @@
         "poste": "Midfield",
         "nationalite": "England",
         "naissance": "2000-01-27",
-        "buts": 3
-      },
-      {
-        "nom": "Dan Ndoye",
-        "poste": "Offence",
-        "nationalite": "Switzerland",
-        "naissance": "2000-10-25",
         "buts": 3
       },
       {
@@ -3076,6 +3076,13 @@
         "buts": 2
       },
       {
+        "nom": "Darío Osorio",
+        "poste": "Offence",
+        "nationalite": "Chile",
+        "naissance": "2004-01-24",
+        "buts": 2
+      },
+      {
         "nom": "Dean Henderson",
         "poste": "Goalkeeper",
         "nationalite": "England",
@@ -3230,13 +3237,6 @@
         "buts": 0
       },
       {
-        "nom": "Darío Osorio",
-        "poste": "Offence",
-        "nationalite": "Chile",
-        "naissance": "2004-01-24",
-        "buts": 0
-      },
-      {
         "nom": "Zavier Gozo",
         "poste": "Offence",
         "nationalite": "USA",
@@ -3261,7 +3261,14 @@
         "poste": "Midfield",
         "nationalite": "Germany",
         "naissance": "1991-06-15",
-        "buts": 5
+        "buts": 6
+      },
+      {
+        "nom": "Diego Gómez",
+        "poste": "Midfield",
+        "nationalite": "Paraguay",
+        "naissance": "2003-03-27",
+        "buts": 4
       },
       {
         "nom": "Charalampos Kostoulas",
@@ -3289,13 +3296,6 @@
         "poste": "Midfield",
         "nationalite": "Belgium",
         "naissance": "2000-12-22",
-        "buts": 2
-      },
-      {
-        "nom": "Diego Gómez",
-        "poste": "Midfield",
-        "nationalite": "Paraguay",
-        "naissance": "2003-03-27",
         "buts": 2
       },
       {

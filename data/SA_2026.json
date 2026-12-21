@@ -2327,7 +2327,7 @@
   {
     "id": 558484,
     "date": "2026-12-20T11:30:00Z",
-    "statut": "IN_PLAY",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "ACF Fiorentina",
@@ -2337,12 +2337,12 @@
     "logo_dom": "https://crests.football-data.org/99.png",
     "logo_ext": "https://crests.football-data.org/103.png",
     "buts_dom": 1,
-    "buts_ext": 0
+    "buts_ext": 3
   },
   {
     "id": 558487,
     "date": "2026-12-20T14:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "Torino FC",
@@ -2351,13 +2351,13 @@
     "court_ext": "Cagliari",
     "logo_dom": "https://crests.football-data.org/586.png",
     "logo_ext": "https://crests.football-data.org/104.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 0
   },
   {
     "id": 558488,
     "date": "2026-12-20T14:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "Venezia FC",
@@ -2366,13 +2366,13 @@
     "court_ext": "Monza",
     "logo_dom": "https://crests.football-data.org/454.png",
     "logo_ext": "https://crests.football-data.org/5911.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 2
   },
   {
     "id": 558485,
     "date": "2026-12-20T17:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "Genoa CFC",
@@ -2381,13 +2381,13 @@
     "court_ext": "Udinese",
     "logo_dom": "https://crests.football-data.org/107.png",
     "logo_ext": "https://crests.football-data.org/115.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 2
   },
   {
     "id": 558483,
     "date": "2026-12-20T19:45:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 16,
     "phase": "REGULAR_SEASON",
     "dom": "Atalanta BC",
@@ -2396,8 +2396,8 @@
     "court_ext": "Napoli",
     "logo_dom": "https://crests.football-data.org/102.png",
     "logo_ext": "https://crests.football-data.org/113.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 2,
+    "buts_ext": 2
   },
   {
     "id": 558473,
