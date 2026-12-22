@@ -72,6 +72,18 @@
     "bc": 17
   },
   {
+    "equipe": "Aston Villa FC",
+    "court": "Aston Villa",
+    "logo": "https://crests.football-data.org/58.png",
+    "j": 16,
+    "g": 6,
+    "n": 7,
+    "p": 3,
+    "pts": 25,
+    "bp": 29,
+    "bc": 23
+  },
+  {
     "equipe": "Newcastle United FC",
     "court": "Newcastle",
     "logo": "https://crests.football-data.org/67.png",
@@ -99,13 +111,13 @@
     "equipe": "Chelsea FC",
     "court": "Chelsea",
     "logo": "https://crests.football-data.org/61.png",
-    "j": 15,
+    "j": 16,
     "g": 7,
     "n": 2,
-    "p": 6,
+    "p": 7,
     "pts": 23,
     "bp": 30,
-    "bc": 27
+    "bc": 29
   },
   {
     "equipe": "AFC Bournemouth",
@@ -118,18 +130,6 @@
     "pts": 23,
     "bp": 22,
     "bc": 22
-  },
-  {
-    "equipe": "Aston Villa FC",
-    "court": "Aston Villa",
-    "logo": "https://crests.football-data.org/58.png",
-    "j": 15,
-    "g": 5,
-    "n": 7,
-    "p": 3,
-    "pts": 22,
-    "bp": 27,
-    "bc": 23
   },
   {
     "equipe": "Tottenham Hotspur FC",

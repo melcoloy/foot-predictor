@@ -18,6 +18,13 @@
         "buts": 6
       },
       {
+        "nom": "Nico Williams",
+        "poste": "Offence",
+        "nationalite": "Spain",
+        "naissance": "2002-07-12",
+        "buts": 4
+      },
+      {
         "nom": "Oihan Sancet",
         "poste": "Midfield",
         "nationalite": "Spain",
@@ -32,10 +39,10 @@
         "buts": 3
       },
       {
-        "nom": "Nico Williams",
+        "nom": "Roberto Navarro",
         "poste": "Offence",
         "nationalite": "Spain",
-        "naissance": "2002-07-12",
+        "naissance": "2002-04-12",
         "buts": 3
       },
       {
@@ -50,13 +57,6 @@
         "poste": "Defence",
         "nationalite": "Spain",
         "naissance": "2000-04-29",
-        "buts": 2
-      },
-      {
-        "nom": "Roberto Navarro",
-        "poste": "Offence",
-        "nationalite": "Spain",
-        "naissance": "2002-04-12",
         "buts": 2
       },
       {
@@ -1989,6 +1989,13 @@
         "buts": 3
       },
       {
+        "nom": "Nelson Deossa",
+        "poste": "Midfield",
+        "nationalite": "Colombia",
+        "naissance": "2000-02-06",
+        "buts": 2
+      },
+      {
         "nom": "Troy Parrott",
         "poste": "Offence",
         "nationalite": "Ireland",
@@ -2098,13 +2105,6 @@
         "poste": "Midfield",
         "nationalite": "Spain",
         "naissance": "2001-08-01",
-        "buts": 0
-      },
-      {
-        "nom": "Nelson Deossa",
-        "poste": "Midfield",
-        "nationalite": "Colombia",
-        "naissance": "2000-02-06",
         "buts": 0
       },
       {
@@ -2957,13 +2957,6 @@
         "buts": 2
       },
       {
-        "nom": "Marc Aguado",
-        "poste": "Midfield",
-        "nationalite": "Spain",
-        "naissance": "2000-02-22",
-        "buts": 1
-      },
-      {
         "nom": "Matías Dituro",
         "poste": "Goalkeeper",
         "nationalite": "Argentina",
@@ -3038,6 +3031,13 @@
         "poste": "Midfield",
         "nationalite": "Spain",
         "naissance": "1998-03-23",
+        "buts": 0
+      },
+      {
+        "nom": "Marc Aguado",
+        "poste": "Midfield",
+        "nationalite": "Spain",
+        "naissance": "2000-02-22",
         "buts": 0
       },
       {

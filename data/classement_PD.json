@@ -39,13 +39,13 @@
     "equipe": "Real Betis Balompié",
     "court": "Real Betis",
     "logo": "https://crests.football-data.org/90.png",
-    "j": 16,
+    "j": 17,
     "g": 9,
     "n": 4,
-    "p": 3,
+    "p": 4,
     "pts": 31,
-    "bp": 28,
-    "bc": 23
+    "bp": 29,
+    "bc": 25
   },
   {
     "equipe": "Sevilla FC",
@@ -58,6 +58,18 @@
     "pts": 29,
     "bp": 32,
     "bc": 23
+  },
+  {
+    "equipe": "Athletic Club",
+    "court": "Athletic",
+    "logo": "https://crests.football-data.org/77.png",
+    "j": 17,
+    "g": 7,
+    "n": 6,
+    "p": 4,
+    "pts": 27,
+    "bp": 28,
+    "bc": 18
   },
   {
     "equipe": "Villarreal CF",
@@ -82,18 +94,6 @@
     "pts": 25,
     "bp": 28,
     "bc": 37
-  },
-  {
-    "equipe": "Athletic Club",
-    "court": "Athletic",
-    "logo": "https://crests.football-data.org/77.png",
-    "j": 16,
-    "g": 6,
-    "n": 6,
-    "p": 4,
-    "pts": 24,
-    "bp": 26,
-    "bc": 17
   },
   {
     "equipe": "Deportivo Alavés",

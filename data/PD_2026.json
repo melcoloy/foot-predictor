@@ -2567,7 +2567,7 @@
   {
     "id": 564788,
     "date": "2026-12-21T20:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 17,
     "phase": "REGULAR_SEASON",
     "dom": "Athletic Club",
@@ -2576,8 +2576,8 @@
     "court_ext": "Real Betis",
     "logo_dom": "https://crests.football-data.org/77.png",
     "logo_ext": "https://crests.football-data.org/90.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 2,
+    "buts_ext": 1
   },
   {
     "id": 564807,
