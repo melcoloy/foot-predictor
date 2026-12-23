@@ -74,7 +74,7 @@
     "logo_ext": "https://crests.football-data.org/402.png",
     "lambda_dom": 1.13,
     "lambda_ext": 2.03,
-    "p1": 0.194,
+    "p1": 0.195,
     "pN": 0.238,
     "p2": 0.567,
     "score_probable": "1-1"
@@ -106,7 +106,7 @@
     "logo_ext": "https://crests.football-data.org/65.png",
     "lambda_dom": 1.29,
     "lambda_ext": 1.74,
-    "p1": 0.269,
+    "p1": 0.27,
     "pN": 0.264,
     "p2": 0.467,
     "score_probable": "1-1"
@@ -169,10 +169,10 @@
     "logo_dom": "https://crests.football-data.org/322.png",
     "logo_ext": "https://crests.football-data.org/341.png",
     "lambda_dom": 1.16,
-    "lambda_ext": 1.1,
+    "lambda_ext": 1.11,
     "p1": 0.353,
     "pN": 0.321,
-    "p2": 0.325,
+    "p2": 0.326,
     "score_probable": "1-1"
   },
   {
@@ -186,7 +186,7 @@
     "logo_ext": "https://crests.football-data.org/397.png",
     "lambda_dom": 0.94,
     "lambda_ext": 1.34,
-    "p1": 0.245,
+    "p1": 0.246,
     "pN": 0.312,
     "p2": 0.443,
     "score_probable": "1-1"
@@ -376,10 +376,10 @@
     "court_ext": "Ipswich Town",
     "logo_dom": "https://crests.football-data.org/57.png",
     "logo_ext": "https://crests.football-data.org/349.png",
-    "lambda_dom": 2.74,
+    "lambda_dom": 2.73,
     "lambda_ext": 0.61,
     "p1": 0.809,
-    "pN": 0.139,
+    "pN": 0.14,
     "p2": 0.051,
     "score_probable": "2-0"
   },
@@ -524,7 +524,7 @@
     "lambda_ext": 1.07,
     "p1": 0.389,
     "pN": 0.315,
-    "p2": 0.297,
+    "p2": 0.296,
     "score_probable": "1-1"
   },
   {
@@ -810,7 +810,7 @@
     "logo_ext": "https://crests.football-data.org/322.png",
     "lambda_dom": 1.16,
     "lambda_ext": 1.58,
-    "p1": 0.264,
+    "p1": 0.265,
     "pN": 0.281,
     "p2": 0.454,
     "score_probable": "1-1"
@@ -843,7 +843,7 @@
     "lambda_dom": 1.97,
     "lambda_ext": 0.78,
     "p1": 0.641,
-    "pN": 0.232,
+    "pN": 0.233,
     "p2": 0.126,
     "score_probable": "2-0"
   },
@@ -860,7 +860,7 @@
     "lambda_ext": 1.26,
     "p1": 0.381,
     "pN": 0.293,
-    "p2": 0.325,
+    "p2": 0.326,
     "score_probable": "1-1"
   },
   {
@@ -1178,7 +1178,7 @@
     "logo_ext": "https://crests.football-data.org/1076.png",
     "lambda_dom": 1.88,
     "lambda_ext": 1.29,
-    "p1": 0.5,
+    "p1": 0.499,
     "pN": 0.252,
     "p2": 0.249,
     "score_probable": "1-1"
@@ -1481,7 +1481,7 @@
     "logo_dom": "https://crests.football-data.org/402.png",
     "logo_ext": "https://crests.football-data.org/1076.png",
     "lambda_dom": 2.44,
-    "lambda_ext": 0.9,
+    "lambda_ext": 0.91,
     "p1": 0.7,
     "pN": 0.189,
     "p2": 0.11,
@@ -1514,7 +1514,7 @@
     "logo_ext": "https://crests.football-data.org/322.png",
     "lambda_dom": 1.59,
     "lambda_ext": 1.02,
-    "p1": 0.491,
+    "p1": 0.492,
     "pN": 0.282,
     "p2": 0.226,
     "score_probable": "1-1"
@@ -1612,7 +1612,7 @@
     "lambda_ext": 1.23,
     "p1": 0.382,
     "pN": 0.297,
-    "p2": 0.32,
+    "p2": 0.321,
     "score_probable": "1-1"
   },
   {
@@ -1660,7 +1660,7 @@
     "lambda_ext": 1.8,
     "p1": 0.247,
     "pN": 0.26,
-    "p2": 0.494,
+    "p2": 0.493,
     "score_probable": "1-1"
   },
   {
@@ -1722,7 +1722,7 @@
     "logo_ext": "https://crests.football-data.org/64.png",
     "lambda_dom": 1.16,
     "lambda_ext": 1.35,
-    "p1": 0.304,
+    "p1": 0.305,
     "pN": 0.302,
     "p2": 0.394,
     "score_probable": "1-1"
@@ -1963,7 +1963,7 @@
     "lambda_dom": 1.33,
     "lambda_ext": 1.27,
     "p1": 0.366,
-    "pN": 0.297,
+    "pN": 0.296,
     "p2": 0.337,
     "score_probable": "1-1"
   },
@@ -2028,7 +2028,7 @@
     "lambda_ext": 1.81,
     "p1": 0.212,
     "pN": 0.26,
-    "p2": 0.529,
+    "p2": 0.528,
     "score_probable": "1-1"
   },
   {
@@ -2106,7 +2106,7 @@
     "logo_ext": "https://crests.football-data.org/1076.png",
     "lambda_dom": 2.35,
     "lambda_ext": 0.73,
-    "p1": 0.725,
+    "p1": 0.724,
     "pN": 0.187,
     "p2": 0.088,
     "score_probable": "2-0"
@@ -2188,7 +2188,7 @@
     "lambda_ext": 1.36,
     "p1": 0.41,
     "pN": 0.275,
-    "p2": 0.315,
+    "p2": 0.316,
     "score_probable": "1-1"
   },
   {
@@ -2284,7 +2284,7 @@
     "lambda_ext": 1.33,
     "p1": 0.431,
     "pN": 0.272,
-    "p2": 0.298,
+    "p2": 0.297,
     "score_probable": "1-1"
   },
   {
@@ -2332,7 +2332,7 @@
     "lambda_ext": 2.18,
     "p1": 0.101,
     "pN": 0.206,
-    "p2": 0.693,
+    "p2": 0.692,
     "score_probable": "0-2"
   },
   {
@@ -2843,7 +2843,7 @@
     "lambda_dom": 1.88,
     "lambda_ext": 0.63,
     "p1": 0.661,
-    "pN": 0.235,
+    "pN": 0.236,
     "p2": 0.104,
     "score_probable": "2-0"
   },
@@ -2924,7 +2924,7 @@
     "lambda_ext": 0.99,
     "p1": 0.525,
     "pN": 0.271,
-    "p2": 0.204,
+    "p2": 0.205,
     "score_probable": "1-1"
   },
   {
@@ -2940,7 +2940,7 @@
     "lambda_ext": 1.06,
     "p1": 0.521,
     "pN": 0.265,
-    "p2": 0.214,
+    "p2": 0.215,
     "score_probable": "1-1"
   },
   {
@@ -3419,7 +3419,7 @@
     "lambda_dom": 1.17,
     "lambda_ext": 1.52,
     "p1": 0.277,
-    "pN": 0.286,
+    "pN": 0.287,
     "p2": 0.437,
     "score_probable": "1-1"
   },

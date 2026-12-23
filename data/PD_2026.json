@@ -2775,21 +2775,6 @@
     "buts_ext": null
   },
   {
-    "id": 564817,
-    "date": "2027-01-09T17:30:00Z",
-    "statut": "TIMED",
-    "journee": 19,
-    "phase": "REGULAR_SEASON",
-    "dom": "Valencia CF",
-    "ext": "Málaga CF",
-    "court_dom": "Valencia",
-    "court_ext": "Málaga",
-    "logo_dom": "https://crests.football-data.org/95.png",
-    "logo_ext": "https://crests.football-data.org/84.png",
-    "buts_dom": null,
-    "buts_ext": null
-  },
-  {
     "id": 564810,
     "date": "2027-01-09T20:00:00Z",
     "statut": "TIMED",
@@ -2831,6 +2816,21 @@
     "court_ext": "Real Betis",
     "logo_dom": "https://crests.football-data.org/80.png",
     "logo_ext": "https://crests.football-data.org/90.png",
+    "buts_dom": null,
+    "buts_ext": null
+  },
+  {
+    "id": 564817,
+    "date": "2027-01-10T15:15:00Z",
+    "statut": "TIMED",
+    "journee": 19,
+    "phase": "REGULAR_SEASON",
+    "dom": "Valencia CF",
+    "ext": "Málaga CF",
+    "court_dom": "Valencia",
+    "court_ext": "Málaga",
+    "logo_dom": "https://crests.football-data.org/95.png",
+    "logo_ext": "https://crests.football-data.org/84.png",
     "buts_dom": null,
     "buts_ext": null
   },

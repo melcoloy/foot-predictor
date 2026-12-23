@@ -200,7 +200,7 @@
     "court_ext": "Dortmund",
     "logo_dom": "https://crests.football-data.org/1.png",
     "logo_ext": "https://crests.football-data.org/4.png",
-    "lambda_dom": 1.04,
+    "lambda_dom": 1.05,
     "lambda_ext": 1.57,
     "p1": 0.248,
     "pN": 0.263,
@@ -218,7 +218,7 @@
     "logo_ext": "https://crests.football-data.org/19.png",
     "lambda_dom": 2.19,
     "lambda_ext": 1.72,
-    "p1": 0.487,
+    "p1": 0.486,
     "pN": 0.211,
     "p2": 0.303,
     "score_probable": "2-1"
@@ -460,7 +460,7 @@
     "lambda_ext": 1.42,
     "p1": 0.444,
     "pN": 0.243,
-    "p2": 0.313,
+    "p2": 0.314,
     "score_probable": "1-1"
   },
   {
@@ -522,7 +522,7 @@
     "logo_ext": "https://crests.football-data.org/4.png",
     "lambda_dom": 0.83,
     "lambda_ext": 1.64,
-    "p1": 0.183,
+    "p1": 0.184,
     "pN": 0.255,
     "p2": 0.562,
     "score_probable": "0-1"
@@ -1385,7 +1385,7 @@
     "logo_dom": "https://crests.football-data.org/28.png",
     "logo_ext": "https://crests.football-data.org/16.png",
     "lambda_dom": 1.46,
-    "lambda_ext": 1.84,
+    "lambda_ext": 1.83,
     "p1": 0.304,
     "pN": 0.235,
     "p2": 0.461,
@@ -1417,7 +1417,7 @@
     "logo_dom": "https://crests.football-data.org/18.png",
     "logo_ext": "https://crests.football-data.org/10.png",
     "lambda_dom": 1.47,
-    "lambda_ext": 1.88,
+    "lambda_ext": 1.87,
     "p1": 0.299,
     "pN": 0.232,
     "p2": 0.469,
@@ -1434,7 +1434,7 @@
     "logo_ext": "https://crests.football-data.org/29.png",
     "lambda_dom": 1.41,
     "lambda_ext": 1.26,
-    "p1": 0.401,
+    "p1": 0.402,
     "pN": 0.269,
     "p2": 0.329,
     "score_probable": "1-1"
@@ -1739,7 +1739,7 @@
     "lambda_dom": 1.16,
     "lambda_ext": 2.54,
     "p1": 0.152,
-    "pN": 0.178,
+    "pN": 0.179,
     "p2": 0.67,
     "score_probable": "1-2"
   },
@@ -2073,7 +2073,7 @@
     "logo_dom": "https://crests.football-data.org/15.png",
     "logo_ext": "https://crests.football-data.org/721.png",
     "lambda_dom": 1.64,
-    "lambda_ext": 2.07,
+    "lambda_ext": 2.06,
     "p1": 0.307,
     "pN": 0.218,
     "p2": 0.475,
@@ -2204,7 +2204,7 @@
     "lambda_ext": 1.95,
     "p1": 0.245,
     "pN": 0.228,
-    "p2": 0.528,
+    "p2": 0.527,
     "score_probable": "1-1"
   },
   {
@@ -2504,7 +2504,7 @@
     "court_ext": "Dortmund",
     "logo_dom": "https://crests.football-data.org/15.png",
     "logo_ext": "https://crests.football-data.org/4.png",
-    "lambda_dom": 1.09,
+    "lambda_dom": 1.1,
     "lambda_ext": 1.71,
     "p1": 0.239,
     "pN": 0.249,
@@ -2554,7 +2554,7 @@
     "logo_ext": "https://crests.football-data.org/2.png",
     "lambda_dom": 1.9,
     "lambda_ext": 1.85,
-    "p1": 0.399,
+    "p1": 0.398,
     "pN": 0.221,
     "p2": 0.38,
     "score_probable": "1-1"
@@ -2600,7 +2600,7 @@
     "court_ext": "Elversberg",
     "logo_dom": "https://crests.football-data.org/19.png",
     "logo_ext": "https://crests.football-data.org/719.png",
-    "lambda_dom": 2.27,
+    "lambda_dom": 2.26,
     "lambda_ext": 1.67,
     "p1": 0.512,
     "pN": 0.207,
@@ -2860,7 +2860,7 @@
     "lambda_ext": 1.35,
     "p1": 0.326,
     "pN": 0.276,
-    "p2": 0.398,
+    "p2": 0.397,
     "score_probable": "1-1"
   },
   {
@@ -2876,7 +2876,7 @@
     "lambda_ext": 1.2,
     "p1": 0.506,
     "pN": 0.242,
-    "p2": 0.253,
+    "p2": 0.252,
     "score_probable": "1-1"
   }
 ]

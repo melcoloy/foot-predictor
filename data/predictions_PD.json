@@ -58,7 +58,7 @@
     "logo_ext": "https://crests.football-data.org/81.png",
     "lambda_dom": 0.93,
     "lambda_ext": 2.37,
-    "p1": 0.124,
+    "p1": 0.125,
     "pN": 0.189,
     "p2": 0.686,
     "score_probable": "0-2"
@@ -208,22 +208,6 @@
     "score_probable": "1-1"
   },
   {
-    "date": "2027-01-09T17:30:00Z",
-    "journee": 19,
-    "dom": "Valencia CF",
-    "ext": "Málaga CF",
-    "court_dom": "Valencia",
-    "court_ext": "Málaga",
-    "logo_dom": "https://crests.football-data.org/95.png",
-    "logo_ext": "https://crests.football-data.org/84.png",
-    "lambda_dom": 1.98,
-    "lambda_ext": 0.91,
-    "p1": 0.614,
-    "pN": 0.227,
-    "p2": 0.158,
-    "score_probable": "2-0"
-  },
-  {
     "date": "2027-01-09T20:00:00Z",
     "journee": 19,
     "dom": "Real Madrid CF",
@@ -270,6 +254,22 @@
     "pN": 0.291,
     "p2": 0.368,
     "score_probable": "1-1"
+  },
+  {
+    "date": "2027-01-10T15:15:00Z",
+    "journee": 19,
+    "dom": "Valencia CF",
+    "ext": "Málaga CF",
+    "court_dom": "Valencia",
+    "court_ext": "Málaga",
+    "logo_dom": "https://crests.football-data.org/95.png",
+    "logo_ext": "https://crests.football-data.org/84.png",
+    "lambda_dom": 1.98,
+    "lambda_ext": 0.91,
+    "p1": 0.614,
+    "pN": 0.227,
+    "p2": 0.158,
+    "score_probable": "2-0"
   },
   {
     "date": "2027-01-10T17:30:00Z",
@@ -444,7 +444,7 @@
     "lambda_ext": 1.31,
     "p1": 0.369,
     "pN": 0.281,
-    "p2": 0.351,
+    "p2": 0.35,
     "score_probable": "1-1"
   },
   {
@@ -506,7 +506,7 @@
     "logo_ext": "https://crests.football-data.org/79.png",
     "lambda_dom": 0.94,
     "lambda_ext": 0.83,
-    "p1": 0.353,
+    "p1": 0.354,
     "pN": 0.354,
     "p2": 0.293,
     "score_probable": "0-0"
@@ -524,7 +524,7 @@
     "lambda_ext": 1.29,
     "p1": 0.37,
     "pN": 0.283,
-    "p2": 0.348,
+    "p2": 0.347,
     "score_probable": "1-1"
   },
   {
@@ -633,7 +633,7 @@
     "logo_dom": "https://crests.football-data.org/560.png",
     "logo_ext": "https://crests.football-data.org/78.png",
     "lambda_dom": 1.09,
-    "lambda_ext": 1.88,
+    "lambda_ext": 1.89,
     "p1": 0.208,
     "pN": 0.241,
     "p2": 0.551,
@@ -905,9 +905,9 @@
     "logo_dom": "https://crests.football-data.org/560.png",
     "logo_ext": "https://crests.football-data.org/84.png",
     "lambda_dom": 1.97,
-    "lambda_ext": 1.05,
+    "lambda_ext": 1.06,
     "p1": 0.577,
-    "pN": 0.232,
+    "pN": 0.233,
     "p2": 0.19,
     "score_probable": "1-1"
   },
@@ -1048,7 +1048,7 @@
     "court_ext": "Málaga",
     "logo_dom": "https://crests.football-data.org/88.png",
     "logo_ext": "https://crests.football-data.org/84.png",
-    "lambda_dom": 2.23,
+    "lambda_dom": 2.22,
     "lambda_ext": 1.09,
     "p1": 0.622,
     "pN": 0.209,
@@ -1290,7 +1290,7 @@
     "logo_ext": "https://crests.football-data.org/78.png",
     "lambda_dom": 1.0,
     "lambda_ext": 2.51,
-    "p1": 0.123,
+    "p1": 0.124,
     "pN": 0.179,
     "p2": 0.697,
     "score_probable": "0-2"
@@ -1641,7 +1641,7 @@
     "logo_dom": "https://crests.football-data.org/90.png",
     "logo_ext": "https://crests.football-data.org/88.png",
     "lambda_dom": 2.15,
-    "lambda_ext": 1.08,
+    "lambda_ext": 1.09,
     "p1": 0.61,
     "pN": 0.215,
     "p2": 0.175,
@@ -2186,7 +2186,7 @@
     "logo_ext": "https://crests.football-data.org/86.png",
     "lambda_dom": 0.8,
     "lambda_ext": 2.14,
-    "p1": 0.119,
+    "p1": 0.12,
     "pN": 0.204,
     "p2": 0.676,
     "score_probable": "0-2"
@@ -2280,11 +2280,11 @@
     "court_ext": "Valencia",
     "logo_dom": "https://crests.football-data.org/84.png",
     "logo_ext": "https://crests.football-data.org/95.png",
-    "lambda_dom": 1.16,
+    "lambda_dom": 1.17,
     "lambda_ext": 1.55,
     "p1": 0.277,
     "pN": 0.272,
-    "p2": 0.452,
+    "p2": 0.451,
     "score_probable": "1-1"
   },
   {
@@ -2458,7 +2458,7 @@
     "logo_ext": "https://crests.football-data.org/560.png",
     "lambda_dom": 1.8,
     "lambda_ext": 0.96,
-    "p1": 0.561,
+    "p1": 0.562,
     "pN": 0.248,
     "p2": 0.19,
     "score_probable": "1-1"
@@ -2812,7 +2812,7 @@
     "lambda_ext": 1.66,
     "p1": 0.408,
     "pN": 0.239,
-    "p2": 0.353,
+    "p2": 0.354,
     "score_probable": "1-1"
   },
   {
@@ -2938,7 +2938,7 @@
     "logo_ext": "https://crests.football-data.org/263.png",
     "lambda_dom": 1.32,
     "lambda_ext": 1.39,
-    "p1": 0.344,
+    "p1": 0.345,
     "pN": 0.277,
     "p2": 0.378,
     "score_probable": "1-1"
