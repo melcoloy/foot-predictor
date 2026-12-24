@@ -90,7 +90,7 @@
     "logo_ext": "https://crests.football-data.org/471.png",
     "lambda_dom": 3.27,
     "lambda_ext": 1.16,
-    "p1": 0.783,
+    "p1": 0.782,
     "pN": 0.118,
     "p2": 0.1,
     "score_probable": "3-1"
@@ -122,7 +122,7 @@
     "logo_ext": "https://crests.football-data.org/5890.png",
     "lambda_dom": 1.99,
     "lambda_ext": 0.53,
-    "p1": 0.728,
+    "p1": 0.727,
     "pN": 0.18,
     "p2": 0.092,
     "score_probable": "1-0"
@@ -172,7 +172,7 @@
     "lambda_ext": 1.41,
     "p1": 0.384,
     "pN": 0.238,
-    "p2": 0.379,
+    "p2": 0.378,
     "score_probable": "1-1"
   },
   {
@@ -232,7 +232,7 @@
     "court_ext": "Bologna",
     "logo_dom": "https://crests.football-data.org/470.png",
     "logo_ext": "https://crests.football-data.org/103.png",
-    "lambda_dom": 1.68,
+    "lambda_dom": 1.67,
     "lambda_ext": 1.73,
     "p1": 0.381,
     "pN": 0.215,
@@ -634,7 +634,7 @@
     "logo_ext": "https://crests.football-data.org/470.png",
     "lambda_dom": 1.41,
     "lambda_ext": 1.99,
-    "p1": 0.277,
+    "p1": 0.278,
     "pN": 0.207,
     "p2": 0.516,
     "score_probable": "1-2"
@@ -674,18 +674,18 @@
   {
     "date": "2027-01-23T14:00:00Z",
     "journee": 21,
-    "dom": "Genoa CFC",
-    "ext": "Parma Calcio 1913",
-    "court_dom": "Genoa",
-    "court_ext": "Parma",
-    "logo_dom": "https://crests.football-data.org/107.png",
-    "logo_ext": "https://crests.football-data.org/112.png",
-    "lambda_dom": 1.17,
-    "lambda_ext": 0.81,
-    "p1": 0.45,
-    "pN": 0.289,
-    "p2": 0.261,
-    "score_probable": "1-0"
+    "dom": "ACF Fiorentina",
+    "ext": "US Sassuolo Calcio",
+    "court_dom": "Fiorentina",
+    "court_ext": "Sassuolo",
+    "logo_dom": "https://crests.football-data.org/99.png",
+    "logo_ext": "https://crests.football-data.org/471.png",
+    "lambda_dom": 1.54,
+    "lambda_ext": 1.43,
+    "p1": 0.409,
+    "pN": 0.231,
+    "p2": 0.36,
+    "score_probable": "1-1"
   },
   {
     "date": "2027-01-23T17:00:00Z",
@@ -722,18 +722,18 @@
   {
     "date": "2027-01-24T11:30:00Z",
     "journee": 21,
-    "dom": "ACF Fiorentina",
-    "ext": "US Sassuolo Calcio",
-    "court_dom": "Fiorentina",
-    "court_ext": "Sassuolo",
-    "logo_dom": "https://crests.football-data.org/99.png",
-    "logo_ext": "https://crests.football-data.org/471.png",
-    "lambda_dom": 1.54,
-    "lambda_ext": 1.43,
-    "p1": 0.409,
-    "pN": 0.231,
-    "p2": 0.36,
-    "score_probable": "1-1"
+    "dom": "Genoa CFC",
+    "ext": "Parma Calcio 1913",
+    "court_dom": "Genoa",
+    "court_ext": "Parma",
+    "logo_dom": "https://crests.football-data.org/107.png",
+    "logo_ext": "https://crests.football-data.org/112.png",
+    "lambda_dom": 1.17,
+    "lambda_ext": 0.81,
+    "p1": 0.45,
+    "pN": 0.289,
+    "p2": 0.261,
+    "score_probable": "1-0"
   },
   {
     "date": "2027-01-24T14:00:00Z",
@@ -955,7 +955,7 @@
     "lambda_dom": 1.45,
     "lambda_ext": 1.83,
     "p1": 0.313,
-    "pN": 0.215,
+    "pN": 0.216,
     "p2": 0.472,
     "score_probable": "1-1"
   },
@@ -1066,7 +1066,7 @@
     "logo_ext": "https://crests.football-data.org/110.png",
     "lambda_dom": 1.33,
     "lambda_ext": 1.5,
-    "p1": 0.342,
+    "p1": 0.343,
     "pN": 0.237,
     "p2": 0.421,
     "score_probable": "1-1"
@@ -1404,7 +1404,7 @@
     "lambda_ext": 1.05,
     "p1": 0.35,
     "pN": 0.286,
-    "p2": 0.365,
+    "p2": 0.364,
     "score_probable": "0-1"
   },
   {
@@ -1641,7 +1641,7 @@
     "logo_dom": "https://crests.football-data.org/113.png",
     "logo_ext": "https://crests.football-data.org/112.png",
     "lambda_dom": 1.61,
-    "lambda_ext": 0.58,
+    "lambda_ext": 0.59,
     "p1": 0.629,
     "pN": 0.232,
     "p2": 0.139,
@@ -1804,7 +1804,7 @@
     "lambda_ext": 0.93,
     "p1": 0.639,
     "pN": 0.194,
-    "p2": 0.167,
+    "p2": 0.168,
     "score_probable": "1-0"
   },
   {
@@ -1820,7 +1820,7 @@
     "lambda_ext": 1.95,
     "p1": 0.159,
     "pN": 0.2,
-    "p2": 0.641,
+    "p2": 0.64,
     "score_probable": "0-1"
   },
   {
@@ -2522,7 +2522,7 @@
     "logo_ext": "https://crests.football-data.org/109.png",
     "lambda_dom": 0.78,
     "lambda_ext": 1.8,
-    "p1": 0.163,
+    "p1": 0.164,
     "pN": 0.214,
     "p2": 0.622,
     "score_probable": "0-1"
@@ -2618,7 +2618,7 @@
     "logo_ext": "https://crests.football-data.org/102.png",
     "lambda_dom": 0.84,
     "lambda_ext": 1.53,
-    "p1": 0.213,
+    "p1": 0.214,
     "pN": 0.244,
     "p2": 0.542,
     "score_probable": "0-1"
@@ -3016,7 +3016,7 @@
     "court_ext": "Atalanta",
     "logo_dom": "https://crests.football-data.org/470.png",
     "logo_ext": "https://crests.football-data.org/102.png",
-    "lambda_dom": 1.85,
+    "lambda_dom": 1.84,
     "lambda_ext": 2.02,
     "p1": 0.366,
     "pN": 0.201,
@@ -3100,7 +3100,7 @@
     "lambda_ext": 1.48,
     "p1": 0.493,
     "pN": 0.208,
-    "p2": 0.299,
+    "p2": 0.298,
     "score_probable": "2-1"
   },
   {
@@ -3164,7 +3164,7 @@
     "lambda_ext": 0.97,
     "p1": 0.522,
     "pN": 0.238,
-    "p2": 0.239,
+    "p2": 0.24,
     "score_probable": "1-0"
   },
   {
@@ -3228,7 +3228,7 @@
     "lambda_ext": 1.58,
     "p1": 0.159,
     "pN": 0.237,
-    "p2": 0.604,
+    "p2": 0.603,
     "score_probable": "0-1"
   },
   {
@@ -3308,7 +3308,7 @@
     "lambda_ext": 1.22,
     "p1": 0.537,
     "pN": 0.212,
-    "p2": 0.25,
+    "p2": 0.251,
     "score_probable": "2-1"
   },
   {
