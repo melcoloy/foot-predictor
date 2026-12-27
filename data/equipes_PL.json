@@ -196,7 +196,7 @@
         "poste": "Offence",
         "nationalite": "Senegal",
         "naissance": "2001-06-20",
-        "buts": 9
+        "buts": 10
       },
       {
         "nom": "Alysson",
@@ -791,13 +791,6 @@
         "buts": 2
       },
       {
-        "nom": "Gonzalo García",
-        "poste": "Offence",
-        "nationalite": "Spain",
-        "naissance": "2004-03-24",
-        "buts": 1
-      },
-      {
         "nom": "Bernd Leno",
         "poste": "Goalkeeper",
         "nationalite": "Germany",
@@ -957,6 +950,13 @@
         "nationalite": "Sweden",
         "naissance": "2007-07-04",
         "buts": 0
+      },
+      {
+        "nom": "Gonzalo García",
+        "poste": "Offence",
+        "nationalite": "Spain",
+        "naissance": "2004-03-24",
+        "buts": 0
       }
     ]
   },
@@ -1005,6 +1005,13 @@
         "nationalite": "Spain",
         "naissance": "2003-07-13",
         "buts": 3
+      },
+      {
+        "nom": "Alexis Mac Allister",
+        "poste": "Midfield",
+        "nationalite": "Argentina",
+        "naissance": "1998-12-24",
+        "buts": 2
       },
       {
         "nom": "Alisson Becker",
@@ -1119,13 +1126,6 @@
         "buts": 0
       },
       {
-        "nom": "Alexis Mac Allister",
-        "poste": "Midfield",
-        "nationalite": "Argentina",
-        "naissance": "1998-12-24",
-        "buts": 0
-      },
-      {
         "nom": "Ryan Gravenberch",
         "poste": "Midfield",
         "nationalite": "Netherlands",
@@ -1206,7 +1206,7 @@
         "poste": "Offence",
         "nationalite": "Norway",
         "naissance": "2000-07-21",
-        "buts": 15
+        "buts": 16
       },
       {
         "nom": "Rayan Cherki",
@@ -1230,17 +1230,17 @@
         "buts": 2
       },
       {
+        "nom": "Jeremy Doku",
+        "poste": "Offence",
+        "nationalite": "Belgium",
+        "naissance": "2002-05-27",
+        "buts": 2
+      },
+      {
         "nom": "Marc Guéhi",
         "poste": "Defence",
         "nationalite": "England",
         "naissance": "2000-07-13",
-        "buts": 1
-      },
-      {
-        "nom": "Joško Gvardiol",
-        "poste": "Defence",
-        "nationalite": "Croatia",
-        "naissance": "2002-01-23",
         "buts": 1
       },
       {
@@ -1283,6 +1283,13 @@
         "poste": "Defence",
         "nationalite": "Portugal",
         "naissance": "1998-08-27",
+        "buts": 0
+      },
+      {
+        "nom": "Joško Gvardiol",
+        "poste": "Defence",
+        "nationalite": "Croatia",
+        "naissance": "2002-01-23",
         "buts": 0
       },
       {
@@ -1360,13 +1367,6 @@
         "poste": "Offence",
         "nationalite": "Senegal",
         "naissance": "2000-03-06",
-        "buts": 0
-      },
-      {
-        "nom": "Jeremy Doku",
-        "poste": "Offence",
-        "nationalite": "Belgium",
-        "naissance": "2002-05-27",
         "buts": 0
       },
       {
@@ -1634,6 +1634,13 @@
         "buts": 2
       },
       {
+        "nom": "Jacob Murphy",
+        "poste": "Offence",
+        "nationalite": "England",
+        "naissance": "1995-02-24",
+        "buts": 2
+      },
+      {
         "nom": "Anthony Elanga",
         "poste": "Offence",
         "nationalite": "Sweden",
@@ -1767,13 +1774,6 @@
         "buts": 0
       },
       {
-        "nom": "Jacob Murphy",
-        "poste": "Offence",
-        "nationalite": "England",
-        "naissance": "1995-02-24",
-        "buts": 0
-      },
-      {
         "nom": "William Osula",
         "poste": "Offence",
         "nationalite": "Denmark",
@@ -1826,7 +1826,7 @@
         "poste": "Offence",
         "nationalite": "Ecuador",
         "naissance": "2003-06-19",
-        "buts": 1
+        "buts": 2
       },
       {
         "nom": "Simon Moore",
@@ -2021,7 +2021,7 @@
         "poste": "Midfield",
         "nationalite": "England",
         "naissance": "1996-11-23",
-        "buts": 4
+        "buts": 5
       },
       {
         "nom": "Jan Paul van Hecke",
@@ -3271,32 +3271,32 @@
         "buts": 6
       },
       {
-        "nom": "Diego Gómez",
+        "nom": "Jack Hinshelwood",
         "poste": "Midfield",
-        "nationalite": "Paraguay",
-        "naissance": "2003-03-27",
-        "buts": 4
+        "nationalite": "England",
+        "naissance": "2005-04-11",
+        "buts": 5
       },
       {
         "nom": "Charalampos Kostoulas",
         "poste": "Offence",
         "nationalite": "Greece",
         "naissance": "2007-05-30",
-        "buts": 4
+        "buts": 5
       },
       {
         "nom": "Yasin Ayari",
         "poste": "Midfield",
         "nationalite": "Sweden",
         "naissance": "2003-10-06",
-        "buts": 3
+        "buts": 4
       },
       {
-        "nom": "Jack Hinshelwood",
+        "nom": "Diego Gómez",
         "poste": "Midfield",
-        "nationalite": "England",
-        "naissance": "2005-04-11",
-        "buts": 3
+        "nationalite": "Paraguay",
+        "naissance": "2003-03-27",
+        "buts": 4
       },
       {
         "nom": "Maxim De Cuyper",
@@ -3724,13 +3724,6 @@
         "buts": 3
       },
       {
-        "nom": "Alex Scott",
-        "poste": "Midfield",
-        "nationalite": "England",
-        "naissance": "2003-08-21",
-        "buts": 1
-      },
-      {
         "nom": "Fraser Forster",
         "poste": "Goalkeeper",
         "nationalite": "England",
@@ -3840,6 +3833,13 @@
         "poste": "Midfield",
         "nationalite": "USA",
         "naissance": "1999-02-14",
+        "buts": 0
+      },
+      {
+        "nom": "Alex Scott",
+        "poste": "Midfield",
+        "nationalite": "England",
+        "naissance": "2003-08-21",
         "buts": 0
       },
       {
