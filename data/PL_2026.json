@@ -2507,7 +2507,7 @@
   {
     "id": 560706,
     "date": "2026-12-27T14:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 17,
     "phase": "REGULAR_SEASON",
     "dom": "Coventry City FC",
@@ -2516,13 +2516,13 @@
     "court_ext": "Chelsea",
     "logo_dom": "https://crests.football-data.org/1076.png",
     "logo_ext": "https://crests.football-data.org/61.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 3
   },
   {
     "id": 560703,
     "date": "2026-12-27T16:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 17,
     "phase": "REGULAR_SEASON",
     "dom": "Manchester United FC",
@@ -2531,13 +2531,13 @@
     "court_ext": "Nottingham",
     "logo_dom": "https://crests.football-data.org/66.png",
     "logo_ext": "https://crests.football-data.org/351.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 2,
+    "buts_ext": 0
   },
   {
     "id": 560704,
     "date": "2026-12-27T19:00:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 17,
     "phase": "REGULAR_SEASON",
     "dom": "Crystal Palace FC",
@@ -2546,8 +2546,8 @@
     "court_ext": "Arsenal",
     "logo_dom": "https://crests.football-data.org/354.png",
     "logo_ext": "https://crests.football-data.org/57.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 1
   },
   {
     "id": 560716,

@@ -15,7 +15,7 @@
         "poste": "Offence",
         "nationalite": "Germany",
         "naissance": "1999-06-11",
-        "buts": 6
+        "buts": 7
       },
       {
         "nom": "Martin Ødegaard",
@@ -401,18 +401,18 @@
     "entraineur": null,
     "effectif": [
       {
+        "nom": "João Pedro",
+        "poste": "Offence",
+        "nationalite": "Brazil",
+        "naissance": "2001-09-26",
+        "buts": 8
+      },
+      {
         "nom": "Morgan Rogers",
         "poste": "Offence",
         "nationalite": "England",
         "naissance": "2002-07-26",
         "buts": 6
-      },
-      {
-        "nom": "João Pedro",
-        "poste": "Offence",
-        "nationalite": "Brazil",
-        "naissance": "2001-09-26",
-        "buts": 5
       },
       {
         "nom": "Cole Palmer",
@@ -1237,13 +1237,6 @@
         "buts": 2
       },
       {
-        "nom": "Marc Guéhi",
-        "poste": "Defence",
-        "nationalite": "England",
-        "naissance": "2000-07-13",
-        "buts": 1
-      },
-      {
         "nom": "Géronimo Rulli",
         "poste": "Goalkeeper",
         "nationalite": "Argentina",
@@ -1283,6 +1276,13 @@
         "poste": "Defence",
         "nationalite": "Portugal",
         "naissance": "1998-08-27",
+        "buts": 0
+      },
+      {
+        "nom": "Marc Guéhi",
+        "poste": "Defence",
+        "nationalite": "England",
+        "naissance": "2000-07-13",
         "buts": 0
       },
       {
@@ -1418,6 +1418,13 @@
         "buts": 3
       },
       {
+        "nom": "Youri Tielemans",
+        "poste": "Midfield",
+        "nationalite": "Belgium",
+        "naissance": "1997-05-07",
+        "buts": 2
+      },
+      {
         "nom": "Karl Darlow",
         "poste": "Goalkeeper",
         "nationalite": "Wales",
@@ -1506,13 +1513,6 @@
         "poste": "Defence",
         "nationalite": "England",
         "naissance": "2006-09-22",
-        "buts": 0
-      },
-      {
-        "nom": "Youri Tielemans",
-        "poste": "Midfield",
-        "nationalite": "Belgium",
-        "naissance": "1997-05-07",
         "buts": 0
       },
       {

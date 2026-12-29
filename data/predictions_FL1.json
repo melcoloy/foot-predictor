@@ -140,7 +140,7 @@
     "lambda_ext": 1.69,
     "p1": 0.295,
     "pN": 0.239,
-    "p2": 0.467,
+    "p2": 0.466,
     "score_probable": "1-1"
   },
   {
@@ -364,7 +364,7 @@
     "lambda_ext": 0.94,
     "p1": 0.526,
     "pN": 0.252,
-    "p2": 0.222,
+    "p2": 0.223,
     "score_probable": "1-0"
   },
   {
@@ -440,7 +440,7 @@
     "court_ext": "Strasbourg",
     "logo_dom": "https://crests.football-data.org/512.png",
     "logo_ext": "https://crests.football-data.org/576.png",
-    "lambda_dom": 1.74,
+    "lambda_dom": 1.73,
     "lambda_ext": 1.48,
     "p1": 0.438,
     "pN": 0.232,
@@ -602,8 +602,8 @@
     "logo_ext": "https://crests.football-data.org/532.png",
     "lambda_dom": 2.43,
     "lambda_ext": 0.74,
-    "p1": 0.747,
-    "pN": 0.159,
+    "p1": 0.746,
+    "pN": 0.16,
     "p2": 0.094,
     "score_probable": "2-0"
   },
@@ -1004,7 +1004,7 @@
     "lambda_ext": 0.87,
     "p1": 0.705,
     "pN": 0.174,
-    "p2": 0.121,
+    "p2": 0.122,
     "score_probable": "2-0"
   },
   {
@@ -1371,7 +1371,7 @@
     "lambda_dom": 1.13,
     "lambda_ext": 1.2,
     "p1": 0.343,
-    "pN": 0.282,
+    "pN": 0.281,
     "p2": 0.375,
     "score_probable": "1-1"
   },
@@ -1884,7 +1884,7 @@
     "lambda_ext": 1.21,
     "p1": 0.307,
     "pN": 0.288,
-    "p2": 0.406,
+    "p2": 0.405,
     "score_probable": "1-1"
   },
   {
@@ -2362,9 +2362,9 @@
     "logo_ext": "https://crests.football-data.org/531.png",
     "lambda_dom": 1.55,
     "lambda_ext": 1.11,
-    "p1": 0.474,
+    "p1": 0.473,
     "pN": 0.254,
-    "p2": 0.272,
+    "p2": 0.273,
     "score_probable": "1-1"
   },
   {
@@ -2410,7 +2410,7 @@
     "logo_ext": "https://crests.football-data.org/511.png",
     "lambda_dom": 0.99,
     "lambda_ext": 1.52,
-    "p1": 0.246,
+    "p1": 0.247,
     "pN": 0.259,
     "p2": 0.495,
     "score_probable": "0-1"
@@ -2587,8 +2587,8 @@
     "lambda_dom": 2.07,
     "lambda_ext": 1.1,
     "p1": 0.597,
-    "pN": 0.208,
-    "p2": 0.194,
+    "pN": 0.209,
+    "p2": 0.195,
     "score_probable": "2-1"
   },
   {
@@ -2729,7 +2729,7 @@
     "logo_dom": "https://crests.football-data.org/546.png",
     "logo_ext": "https://crests.football-data.org/529.png",
     "lambda_dom": 2.52,
-    "lambda_ext": 1.58,
+    "lambda_ext": 1.57,
     "p1": 0.582,
     "pN": 0.186,
     "p2": 0.232,

@@ -3,13 +3,13 @@
     "equipe": "Arsenal FC",
     "court": "Arsenal",
     "logo": "https://crests.football-data.org/57.png",
-    "j": 16,
+    "j": 17,
     "g": 11,
-    "n": 4,
+    "n": 5,
     "p": 1,
-    "pts": 37,
-    "bp": 28,
-    "bc": 14
+    "pts": 38,
+    "bp": 29,
+    "bc": 15
   },
   {
     "equipe": "Manchester City FC",
@@ -84,6 +84,18 @@
     "bc": 17
   },
   {
+    "equipe": "Chelsea FC",
+    "court": "Chelsea",
+    "logo": "https://crests.football-data.org/61.png",
+    "j": 17,
+    "g": 8,
+    "n": 2,
+    "p": 7,
+    "pts": 26,
+    "bp": 33,
+    "bc": 30
+  },
+  {
     "equipe": "Hull City AFC",
     "court": "Hull City",
     "logo": "https://crests.football-data.org/322.png",
@@ -106,18 +118,6 @@
     "pts": 25,
     "bp": 26,
     "bc": 23
-  },
-  {
-    "equipe": "Chelsea FC",
-    "court": "Chelsea",
-    "logo": "https://crests.football-data.org/61.png",
-    "j": 16,
-    "g": 7,
-    "n": 2,
-    "p": 7,
-    "pts": 23,
-    "bp": 30,
-    "bc": 29
   },
   {
     "equipe": "Tottenham Hotspur FC",
@@ -147,13 +147,13 @@
     "equipe": "Nottingham Forest FC",
     "court": "Nottingham",
     "logo": "https://crests.football-data.org/351.png",
-    "j": 16,
+    "j": 17,
     "g": 4,
     "n": 6,
-    "p": 6,
+    "p": 7,
     "pts": 18,
     "bp": 17,
-    "bc": 21
+    "bc": 23
   },
   {
     "equipe": "Everton FC",
@@ -183,13 +183,25 @@
     "equipe": "Coventry City FC",
     "court": "Coventry City",
     "logo": "https://crests.football-data.org/1076.png",
-    "j": 16,
+    "j": 17,
     "g": 5,
     "n": 1,
-    "p": 10,
+    "p": 11,
     "pts": 16,
-    "bp": 17,
-    "bc": 34
+    "bp": 18,
+    "bc": 37
+  },
+  {
+    "equipe": "Manchester United FC",
+    "court": "Man United",
+    "logo": "https://crests.football-data.org/66.png",
+    "j": 17,
+    "g": 3,
+    "n": 5,
+    "p": 9,
+    "pts": 14,
+    "bp": 23,
+    "bc": 35
   },
   {
     "equipe": "Fulham FC",
@@ -204,6 +216,18 @@
     "bc": 27
   },
   {
+    "equipe": "Crystal Palace FC",
+    "court": "Crystal Palace",
+    "logo": "https://crests.football-data.org/354.png",
+    "j": 17,
+    "g": 3,
+    "n": 4,
+    "p": 10,
+    "pts": 13,
+    "bp": 23,
+    "bc": 39
+  },
+  {
     "equipe": "Ipswich Town FC",
     "court": "Ipswich Town",
     "logo": "https://crests.football-data.org/349.png",
@@ -213,30 +237,6 @@
     "p": 10,
     "pts": 13,
     "bp": 18,
-    "bc": 35
-  },
-  {
-    "equipe": "Crystal Palace FC",
-    "court": "Crystal Palace",
-    "logo": "https://crests.football-data.org/354.png",
-    "j": 16,
-    "g": 3,
-    "n": 3,
-    "p": 10,
-    "pts": 12,
-    "bp": 22,
-    "bc": 38
-  },
-  {
-    "equipe": "Manchester United FC",
-    "court": "Man United",
-    "logo": "https://crests.football-data.org/66.png",
-    "j": 16,
-    "g": 2,
-    "n": 5,
-    "p": 9,
-    "pts": 11,
-    "bp": 21,
     "bc": 35
   }
 ]

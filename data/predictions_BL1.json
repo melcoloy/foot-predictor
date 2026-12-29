@@ -12,7 +12,7 @@
     "lambda_ext": 0.83,
     "p1": 0.691,
     "pN": 0.189,
-    "p2": 0.12,
+    "p2": 0.121,
     "score_probable": "2-0"
   },
   {
@@ -108,7 +108,7 @@
     "lambda_ext": 2.92,
     "p1": 0.104,
     "pN": 0.145,
-    "p2": 0.752,
+    "p2": 0.751,
     "score_probable": "1-2"
   },
   {
@@ -314,7 +314,7 @@
     "logo_ext": "https://crests.football-data.org/1.png",
     "lambda_dom": 1.58,
     "lambda_ext": 1.35,
-    "p1": 0.424,
+    "p1": 0.423,
     "pN": 0.254,
     "p2": 0.323,
     "score_probable": "1-1"
@@ -474,7 +474,7 @@
     "logo_ext": "https://crests.football-data.org/16.png",
     "lambda_dom": 1.42,
     "lambda_ext": 1.59,
-    "p1": 0.336,
+    "p1": 0.337,
     "pN": 0.251,
     "p2": 0.412,
     "score_probable": "1-1"
@@ -665,7 +665,7 @@
     "logo_dom": "https://crests.football-data.org/5.png",
     "logo_ext": "https://crests.football-data.org/6.png",
     "lambda_dom": 3.47,
-    "lambda_ext": 0.67,
+    "lambda_ext": 0.68,
     "p1": 0.879,
     "pN": 0.084,
     "p2": 0.037,
@@ -697,7 +697,7 @@
     "logo_dom": "https://crests.football-data.org/4.png",
     "logo_ext": "https://crests.football-data.org/2.png",
     "lambda_dom": 2.07,
-    "lambda_ext": 0.98,
+    "lambda_ext": 0.99,
     "p1": 0.619,
     "pN": 0.213,
     "p2": 0.168,
@@ -840,7 +840,7 @@
     "court_ext": "Elversberg",
     "logo_dom": "https://crests.football-data.org/5.png",
     "logo_ext": "https://crests.football-data.org/719.png",
-    "lambda_dom": 3.9,
+    "lambda_dom": 3.89,
     "lambda_ext": 0.99,
     "p1": 0.869,
     "pN": 0.083,
@@ -1080,7 +1080,7 @@
     "court_ext": "Union Berlin",
     "logo_dom": "https://crests.football-data.org/719.png",
     "logo_ext": "https://crests.football-data.org/28.png",
-    "lambda_dom": 2.27,
+    "lambda_dom": 2.26,
     "lambda_ext": 1.18,
     "p1": 0.615,
     "pN": 0.201,
@@ -1530,7 +1530,7 @@
     "logo_ext": "https://crests.football-data.org/6.png",
     "lambda_dom": 2.59,
     "lambda_ext": 0.91,
-    "p1": 0.732,
+    "p1": 0.731,
     "pN": 0.162,
     "p2": 0.107,
     "score_probable": "2-0"
@@ -1548,7 +1548,7 @@
     "lambda_ext": 1.23,
     "p1": 0.508,
     "pN": 0.239,
-    "p2": 0.253,
+    "p2": 0.254,
     "score_probable": "1-1"
   },
   {
@@ -1690,7 +1690,7 @@
     "logo_ext": "https://crests.football-data.org/2.png",
     "lambda_dom": 1.29,
     "lambda_ext": 1.65,
-    "p1": 0.296,
+    "p1": 0.297,
     "pN": 0.251,
     "p2": 0.453,
     "score_probable": "1-1"
@@ -1740,7 +1740,7 @@
     "lambda_ext": 2.54,
     "p1": 0.152,
     "pN": 0.179,
-    "p2": 0.67,
+    "p2": 0.669,
     "score_probable": "1-2"
   },
   {
@@ -2008,7 +2008,7 @@
     "court_ext": "SC Paderborn",
     "logo_dom": "https://crests.football-data.org/6.png",
     "logo_ext": "https://crests.football-data.org/29.png",
-    "lambda_dom": 1.36,
+    "lambda_dom": 1.37,
     "lambda_ext": 1.24,
     "p1": 0.392,
     "pN": 0.273,
@@ -2028,7 +2028,7 @@
     "lambda_ext": 1.38,
     "p1": 0.617,
     "pN": 0.189,
-    "p2": 0.195,
+    "p2": 0.194,
     "score_probable": "2-1"
   },
   {
@@ -2076,7 +2076,7 @@
     "lambda_ext": 2.06,
     "p1": 0.307,
     "pN": 0.218,
-    "p2": 0.475,
+    "p2": 0.474,
     "score_probable": "1-1"
   },
   {
@@ -2251,7 +2251,7 @@
     "lambda_dom": 2.0,
     "lambda_ext": 1.4,
     "p1": 0.511,
-    "pN": 0.224,
+    "pN": 0.225,
     "p2": 0.264,
     "score_probable": "1-1"
   },
@@ -2348,7 +2348,7 @@
     "lambda_ext": 1.5,
     "p1": 0.387,
     "pN": 0.249,
-    "p2": 0.364,
+    "p2": 0.363,
     "score_probable": "1-1"
   },
   {
@@ -2427,7 +2427,7 @@
     "lambda_dom": 1.59,
     "lambda_ext": 1.13,
     "p1": 0.475,
-    "pN": 0.26,
+    "pN": 0.259,
     "p2": 0.266,
     "score_probable": "1-1"
   },
@@ -2684,7 +2684,7 @@
     "lambda_ext": 2.19,
     "p1": 0.297,
     "pN": 0.211,
-    "p2": 0.492,
+    "p2": 0.491,
     "score_probable": "1-2"
   },
   {
