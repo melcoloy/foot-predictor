@@ -2552,7 +2552,7 @@
   {
     "id": 560716,
     "date": "2026-12-29T19:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 18,
     "phase": "REGULAR_SEASON",
     "dom": "Hull City AFC",
@@ -2561,13 +2561,13 @@
     "court_ext": "Leeds United",
     "logo_dom": "https://crests.football-data.org/322.png",
     "logo_ext": "https://crests.football-data.org/341.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 5
   },
   {
     "id": 560719,
     "date": "2026-12-29T19:30:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 18,
     "phase": "REGULAR_SEASON",
     "dom": "Tottenham Hotspur FC",
@@ -2576,13 +2576,13 @@
     "court_ext": "Brighton Hove",
     "logo_dom": "https://crests.football-data.org/73.png",
     "logo_ext": "https://crests.football-data.org/397.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 1,
+    "buts_ext": 1
   },
   {
     "id": 560720,
     "date": "2026-12-29T20:15:00Z",
-    "statut": "TIMED",
+    "statut": "FINISHED",
     "journee": 18,
     "phase": "REGULAR_SEASON",
     "dom": "Everton FC",
@@ -2591,8 +2591,8 @@
     "court_ext": "Man City",
     "logo_dom": "https://crests.football-data.org/62.png",
     "logo_ext": "https://crests.football-data.org/65.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 0
   },
   {
     "id": 560712,
