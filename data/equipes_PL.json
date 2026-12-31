@@ -206,18 +206,18 @@
         "buts": 8
       },
       {
+        "nom": "John McGinn",
+        "poste": "Midfield",
+        "nationalite": "Scotland",
+        "naissance": "1994-10-18",
+        "buts": 3
+      },
+      {
         "nom": "Johan Manzambi",
         "poste": "Midfield",
         "nationalite": "Switzerland",
         "naissance": "2005-10-14",
         "buts": 3
-      },
-      {
-        "nom": "John McGinn",
-        "poste": "Midfield",
-        "nationalite": "Scotland",
-        "naissance": "1994-10-18",
-        "buts": 2
       },
       {
         "nom": "João Gomes",
@@ -405,14 +405,14 @@
         "poste": "Offence",
         "nationalite": "Brazil",
         "naissance": "2001-09-26",
-        "buts": 8
+        "buts": 9
       },
       {
         "nom": "Morgan Rogers",
         "poste": "Offence",
         "nationalite": "England",
         "naissance": "2002-07-26",
-        "buts": 6
+        "buts": 7
       },
       {
         "nom": "Cole Palmer",
@@ -427,6 +427,13 @@
         "nationalite": "Netherlands",
         "naissance": "2003-02-03",
         "buts": 4
+      },
+      {
+        "nom": "Moisés Caicedo",
+        "poste": "Midfield",
+        "nationalite": "Ecuador",
+        "naissance": "2001-11-02",
+        "buts": 3
       },
       {
         "nom": "Pedro Neto",
@@ -548,13 +555,6 @@
         "buts": 0
       },
       {
-        "nom": "Moisés Caicedo",
-        "poste": "Midfield",
-        "nationalite": "Ecuador",
-        "naissance": "2001-11-02",
-        "buts": 0
-      },
-      {
         "nom": "Valentin Barco",
         "poste": "Midfield",
         "nationalite": "Argentina",
@@ -594,6 +594,13 @@
         "poste": "Offence",
         "nationalite": "Guinea-Bissau",
         "naissance": "2007-04-30",
+        "buts": 0
+      },
+      {
+        "nom": "Chizzy Ezenwata",
+        "poste": null,
+        "nationalite": "England",
+        "naissance": "2008-09-05",
         "buts": 0
       }
     ]
@@ -979,6 +986,13 @@
         "buts": 7
       },
       {
+        "nom": "Florian Wirtz",
+        "poste": "Midfield",
+        "nationalite": "Germany",
+        "naissance": "2003-05-03",
+        "buts": 4
+      },
+      {
         "nom": "Dominik Szoboszlai",
         "poste": "Midfield",
         "nationalite": "Hungary",
@@ -986,10 +1000,10 @@
         "buts": 3
       },
       {
-        "nom": "Florian Wirtz",
+        "nom": "Alexis Mac Allister",
         "poste": "Midfield",
-        "nationalite": "Germany",
-        "naissance": "2003-05-03",
+        "nationalite": "Argentina",
+        "naissance": "1998-12-24",
         "buts": 3
       },
       {
@@ -1005,13 +1019,6 @@
         "nationalite": "Spain",
         "naissance": "2003-07-13",
         "buts": 3
-      },
-      {
-        "nom": "Alexis Mac Allister",
-        "poste": "Midfield",
-        "nationalite": "Argentina",
-        "naissance": "1998-12-24",
-        "buts": 2
       },
       {
         "nom": "Alisson Becker",
@@ -1401,7 +1408,7 @@
         "poste": "Midfield",
         "nationalite": "Portugal",
         "naissance": "1994-09-08",
-        "buts": 7
+        "buts": 8
       },
       {
         "nom": "Bryan Mbeumo",
@@ -1617,7 +1624,7 @@
         "poste": "Offence",
         "nationalite": "England",
         "naissance": "1997-12-09",
-        "buts": 8
+        "buts": 10
       },
       {
         "nom": "Matias Fernandez-Pardo",
@@ -2002,6 +2009,13 @@
         "nationalite": "Ivory Coast",
         "naissance": "2005-02-09",
         "buts": 0
+      },
+      {
+        "nom": "Ben Kindon",
+        "poste": null,
+        "nationalite": "England",
+        "naissance": "2007-03-13",
+        "buts": 0
       }
     ]
   },
@@ -2247,13 +2261,6 @@
         "buts": 4
       },
       {
-        "nom": "Semi Ajayi",
-        "poste": "Defence",
-        "nationalite": "Nigeria",
-        "naissance": "1993-11-09",
-        "buts": 1
-      },
-      {
         "nom": "Jack Butland",
         "poste": "Goalkeeper",
         "nationalite": "England",
@@ -2300,6 +2307,13 @@
         "poste": "Defence",
         "nationalite": "England",
         "naissance": "1995-10-15",
+        "buts": 0
+      },
+      {
+        "nom": "Semi Ajayi",
+        "poste": "Defence",
+        "nationalite": "Nigeria",
+        "naissance": "1993-11-09",
         "buts": 0
       },
       {
@@ -2885,7 +2899,14 @@
         "poste": "Offence",
         "nationalite": "England",
         "naissance": "2003-02-08",
-        "buts": 5
+        "buts": 6
+      },
+      {
+        "nom": "Morgan Gibbs-White",
+        "poste": "Midfield",
+        "nationalite": "England",
+        "naissance": "2000-01-27",
+        "buts": 4
       },
       {
         "nom": "Dan Ndoye",
@@ -2893,13 +2914,6 @@
         "nationalite": "Switzerland",
         "naissance": "2000-10-25",
         "buts": 4
-      },
-      {
-        "nom": "Morgan Gibbs-White",
-        "poste": "Midfield",
-        "nationalite": "England",
-        "naissance": "2000-01-27",
-        "buts": 3
       },
       {
         "nom": "Igor Jesus",
@@ -3508,6 +3522,13 @@
         "buts": 4
       },
       {
+        "nom": "Thiago",
+        "poste": "Offence",
+        "nationalite": "Brazil",
+        "naissance": "2001-06-26",
+        "buts": 4
+      },
+      {
         "nom": "Vitaly Janelt",
         "poste": "Midfield",
         "nationalite": "Germany",
@@ -3515,10 +3536,17 @@
         "buts": 3
       },
       {
-        "nom": "Thiago",
+        "nom": "Fabio Carvalho",
+        "poste": "Midfield",
+        "nationalite": "Portugal",
+        "naissance": "2002-08-30",
+        "buts": 3
+      },
+      {
+        "nom": "Jaidon Anthony",
         "poste": "Offence",
-        "nationalite": "Brazil",
-        "naissance": "2001-06-26",
+        "nationalite": "England",
+        "naissance": "1999-12-01",
         "buts": 3
       },
       {
@@ -3536,24 +3564,10 @@
         "buts": 2
       },
       {
-        "nom": "Fabio Carvalho",
-        "poste": "Midfield",
-        "nationalite": "Portugal",
-        "naissance": "2002-08-30",
-        "buts": 2
-      },
-      {
         "nom": "Callum Wilson",
         "poste": "Offence",
         "nationalite": "England",
         "naissance": "1992-02-27",
-        "buts": 2
-      },
-      {
-        "nom": "Jaidon Anthony",
-        "poste": "Offence",
-        "nationalite": "England",
-        "naissance": "1999-12-01",
         "buts": 2
       },
       {
@@ -3728,7 +3742,7 @@
         "poste": "Midfield",
         "nationalite": "Netherlands",
         "naissance": "1999-05-05",
-        "buts": 3
+        "buts": 4
       },
       {
         "nom": "Fraser Forster",
@@ -3923,7 +3937,7 @@
         "poste": "Midfield",
         "nationalite": "England",
         "naissance": "2001-06-14",
-        "buts": 4
+        "buts": 5
       },
       {
         "nom": "Tatsuhiro Sakamoto",
