@@ -44,7 +44,7 @@
     "lambda_ext": 1.8,
     "p1": 0.219,
     "pN": 0.218,
-    "p2": 0.563,
+    "p2": 0.562,
     "score_probable": "0-1"
   },
   {
@@ -124,7 +124,7 @@
     "lambda_ext": 0.53,
     "p1": 0.727,
     "pN": 0.18,
-    "p2": 0.092,
+    "p2": 0.093,
     "score_probable": "1-0"
   },
   {
@@ -634,9 +634,9 @@
     "logo_ext": "https://crests.football-data.org/470.png",
     "lambda_dom": 1.41,
     "lambda_ext": 1.98,
-    "p1": 0.278,
+    "p1": 0.279,
     "pN": 0.207,
-    "p2": 0.515,
+    "p2": 0.514,
     "score_probable": "1-2"
   },
   {
@@ -858,7 +858,7 @@
     "logo_ext": "https://crests.football-data.org/103.png",
     "lambda_dom": 1.13,
     "lambda_ext": 1.43,
-    "p1": 0.303,
+    "p1": 0.304,
     "pN": 0.248,
     "p2": 0.448,
     "score_probable": "0-1"
@@ -1082,7 +1082,7 @@
     "logo_ext": "https://crests.football-data.org/470.png",
     "lambda_dom": 1.19,
     "lambda_ext": 1.75,
-    "p1": 0.266,
+    "p1": 0.267,
     "pN": 0.223,
     "p2": 0.51,
     "score_probable": "1-1"
@@ -1147,8 +1147,8 @@
     "lambda_dom": 1.73,
     "lambda_ext": 1.06,
     "p1": 0.538,
-    "pN": 0.224,
-    "p2": 0.237,
+    "pN": 0.225,
+    "p2": 0.238,
     "score_probable": "1-0"
   },
   {
@@ -1176,7 +1176,7 @@
     "court_ext": "Fiorentina",
     "logo_dom": "https://crests.football-data.org/470.png",
     "logo_ext": "https://crests.football-data.org/99.png",
-    "lambda_dom": 2.21,
+    "lambda_dom": 2.2,
     "lambda_ext": 1.55,
     "p1": 0.531,
     "pN": 0.195,
@@ -1292,7 +1292,7 @@
     "lambda_ext": 0.77,
     "p1": 0.675,
     "pN": 0.189,
-    "p2": 0.136,
+    "p2": 0.137,
     "score_probable": "1-0"
   },
   {
@@ -1356,7 +1356,7 @@
     "lambda_ext": 2.8,
     "p1": 0.142,
     "pN": 0.149,
-    "p2": 0.709,
+    "p2": 0.708,
     "score_probable": "1-2"
   },
   {
@@ -1386,7 +1386,7 @@
     "logo_ext": "https://crests.football-data.org/107.png",
     "lambda_dom": 1.79,
     "lambda_ext": 0.75,
-    "p1": 0.628,
+    "p1": 0.627,
     "pN": 0.214,
     "p2": 0.158,
     "score_probable": "1-0"
@@ -1612,7 +1612,7 @@
     "lambda_ext": 2.73,
     "p1": 0.148,
     "pN": 0.153,
-    "p2": 0.699,
+    "p2": 0.698,
     "score_probable": "1-2"
   },
   {
@@ -1818,7 +1818,7 @@
     "logo_ext": "https://crests.football-data.org/100.png",
     "lambda_dom": 0.84,
     "lambda_ext": 1.95,
-    "p1": 0.159,
+    "p1": 0.16,
     "pN": 0.2,
     "p2": 0.64,
     "score_probable": "0-1"
@@ -1881,7 +1881,7 @@
     "logo_dom": "https://crests.football-data.org/7397.png",
     "logo_ext": "https://crests.football-data.org/115.png",
     "lambda_dom": 1.98,
-    "lambda_ext": 0.71,
+    "lambda_ext": 0.72,
     "p1": 0.678,
     "pN": 0.192,
     "p2": 0.131,
@@ -1960,9 +1960,9 @@
     "court_ext": "Como 1907",
     "logo_dom": "https://crests.football-data.org/109.png",
     "logo_ext": "https://crests.football-data.org/7397.png",
-    "lambda_dom": 1.08,
+    "lambda_dom": 1.09,
     "lambda_ext": 1.17,
-    "p1": 0.343,
+    "p1": 0.344,
     "pN": 0.272,
     "p2": 0.385,
     "score_probable": "0-1"
@@ -2234,7 +2234,7 @@
     "logo_ext": "https://crests.football-data.org/115.png",
     "lambda_dom": 2.15,
     "lambda_ext": 1.55,
-    "p1": 0.521,
+    "p1": 0.52,
     "pN": 0.198,
     "p2": 0.282,
     "score_probable": "2-1"
@@ -2362,7 +2362,7 @@
     "logo_ext": "https://crests.football-data.org/107.png",
     "lambda_dom": 1.99,
     "lambda_ext": 1.36,
-    "p1": 0.527,
+    "p1": 0.526,
     "pN": 0.207,
     "p2": 0.267,
     "score_probable": "2-1"
@@ -2380,7 +2380,7 @@
     "lambda_ext": 1.75,
     "p1": 0.453,
     "pN": 0.203,
-    "p2": 0.345,
+    "p2": 0.344,
     "score_probable": "2-1"
   },
   {
@@ -2794,7 +2794,7 @@
     "logo_ext": "https://crests.football-data.org/470.png",
     "lambda_dom": 1.9,
     "lambda_ext": 2.02,
-    "p1": 0.377,
+    "p1": 0.378,
     "pN": 0.2,
     "p2": 0.422,
     "score_probable": "1-2"
@@ -3034,7 +3034,7 @@
     "logo_ext": "https://crests.football-data.org/100.png",
     "lambda_dom": 0.95,
     "lambda_ext": 2.16,
-    "p1": 0.16,
+    "p1": 0.161,
     "pN": 0.185,
     "p2": 0.654,
     "score_probable": "0-2"
@@ -3291,7 +3291,7 @@
     "lambda_dom": 1.54,
     "lambda_ext": 1.4,
     "p1": 0.415,
-    "pN": 0.232,
+    "pN": 0.233,
     "p2": 0.352,
     "score_probable": "1-1"
   },
