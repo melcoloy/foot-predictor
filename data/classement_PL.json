@@ -36,6 +36,18 @@
     "bc": 12
   },
   {
+    "equipe": "Leeds United FC",
+    "court": "Leeds United",
+    "logo": "https://crests.football-data.org/341.png",
+    "j": 19,
+    "g": 9,
+    "n": 6,
+    "p": 4,
+    "pts": 33,
+    "bp": 30,
+    "bc": 15
+  },
+  {
     "equipe": "Liverpool FC",
     "court": "Liverpool",
     "logo": "https://crests.football-data.org/64.png",
@@ -46,18 +58,6 @@
     "pts": 33,
     "bp": 29,
     "bc": 19
-  },
-  {
-    "equipe": "Leeds United FC",
-    "court": "Leeds United",
-    "logo": "https://crests.football-data.org/341.png",
-    "j": 18,
-    "g": 8,
-    "n": 6,
-    "p": 4,
-    "pts": 30,
-    "bp": 27,
-    "bc": 14
   },
   {
     "equipe": "Brentford FC",
@@ -159,13 +159,13 @@
     "equipe": "Everton FC",
     "court": "Everton",
     "logo": "https://crests.football-data.org/62.png",
-    "j": 18,
+    "j": 19,
     "g": 4,
     "n": 7,
-    "p": 7,
+    "p": 8,
     "pts": 19,
-    "bp": 18,
-    "bc": 25
+    "bp": 19,
+    "bc": 28
   },
   {
     "equipe": "Manchester United FC",

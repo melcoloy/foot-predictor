@@ -2502,14 +2502,21 @@
         "poste": "Offence",
         "nationalite": "England",
         "naissance": "1997-03-16",
-        "buts": 10
+        "buts": 11
       },
       {
         "nom": "Noah Okafor",
         "poste": "Offence",
         "nationalite": "Switzerland",
         "naissance": "2000-05-24",
-        "buts": 4
+        "buts": 5
+      },
+      {
+        "nom": "Sean Longstaff",
+        "poste": "Midfield",
+        "nationalite": "England",
+        "naissance": "1997-10-30",
+        "buts": 3
       },
       {
         "nom": "Anton Stach",
@@ -2530,13 +2537,6 @@
         "poste": "Defence",
         "nationalite": "England",
         "naissance": "1998-02-23",
-        "buts": 2
-      },
-      {
-        "nom": "Sean Longstaff",
-        "poste": "Midfield",
-        "nationalite": "England",
-        "naissance": "1997-10-30",
         "buts": 2
       },
       {
@@ -3324,7 +3324,7 @@
         "poste": "Midfield",
         "nationalite": "Belgium",
         "naissance": "2000-12-22",
-        "buts": 2
+        "buts": 3
       },
       {
         "nom": "Malick Yalcouyé",

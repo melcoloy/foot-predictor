@@ -2582,7 +2582,7 @@
   {
     "id": 564807,
     "date": "2027-01-02T13:00:00Z",
-    "statut": "TIMED",
+    "statut": "IN_PLAY",
     "journee": 18,
     "phase": "REGULAR_SEASON",
     "dom": "Rayo Vallecano de Madrid",
@@ -2591,8 +2591,8 @@
     "court_ext": "Atleti",
     "logo_dom": "https://crests.football-data.org/87.png",
     "logo_ext": "https://crests.football-data.org/78.png",
-    "buts_dom": null,
-    "buts_ext": null
+    "buts_dom": 0,
+    "buts_ext": 0
   },
   {
     "id": 564800,
